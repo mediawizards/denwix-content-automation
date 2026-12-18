@@ -1,0 +1,23 @@
+2026-12-18T18:51:18Z INFO    [main] Run started (dry_run=False) log=run-20261218-185118.log
+2026-12-18T18:51:18Z ERROR   [common] Corrupt JSON in /home/runner/work/denwix-content-automation/denwix-content-automation/data/tools.json; using default
+2026-12-18T18:51:46Z INFO    [scanner] No sitemap URLs found; falling back to homepage links
+2026-12-18T18:51:48Z INFO    [scanner] Discovered 13 relevant URLs
+2026-12-18T18:52:15Z INFO    [scanner] Scan done: 13 pages fetched, 12 tools, 1 site articles
+2026-12-18T18:52:15Z ERROR   [main] Own article for tumblr failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 423, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 439, in publish_variant
+    raise RuntimeError("tool no longer in the site scan")
+RuntimeError: tool no longer in the site scan
+2026-12-18T18:52:35Z ERROR   [main] Own article for tumblr failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 423, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 439, in publish_variant
+    raise RuntimeError("tool no longer in the site scan")
+RuntimeError: tool no longer in the site scan
+2026-12-18T18:52:55Z INFO    [scheduler] Articles to create this run: 0
+2026-12-18T18:52:55Z INFO    [main] Nothing to do this run

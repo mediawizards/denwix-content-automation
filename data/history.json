@@ -4070,9 +4070,9 @@
         },
         "tumblr": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 2,
-          "at": "2026-12-18T14:28:35+00:00"
+          "reason": "RuntimeError: tool no longer in the site scan",
+          "tries": 3,
+          "at": "2026-12-18T18:52:15+00:00"
         },
         "netlify": {
           "status": "published",
@@ -4226,9 +4226,9 @@
         },
         "tumblr": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph",
-          "tries": 1,
-          "at": "2026-12-18T15:10:40+00:00"
+          "reason": "RuntimeError: tool no longer in the site scan",
+          "tries": 2,
+          "at": "2026-12-18T18:52:35+00:00"
         },
         "netlify": {
           "status": "published",
