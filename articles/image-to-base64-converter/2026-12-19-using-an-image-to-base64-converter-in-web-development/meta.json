@@ -1,0 +1,77 @@
+{
+  "title": "Using an Image to Base64 Converter in Web Development",
+  "subtitle": "Learn how web developers embed icons, inspect encoded strings, and reduce HTTP requests directly in the browser.",
+  "description": "Use an image to base64 converter to generate data URIs, HTML tags, and CSS code directly in your browser without uploading files.",
+  "tags": [
+    "web development",
+    "base64",
+    "data uri",
+    "html",
+    "css"
+  ],
+  "tool": "Image To Base64 Converter",
+  "tool_url": "https://denwix.com/image-to-base64-converter/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "image to base64 converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "image to base64 converter",
+    "density": 0.62,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "generated_at": "2026-12-18T21:26:10+00:00",
+  "words": 1585,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "image to base64 converter",
+        "url": "https://denwix.com/image-to-base64-converter/"
+      },
+      {
+        "anchor": "Image To Base64 Converter",
+        "url": "https://denwix.com/image-to-base64-converter/"
+      },
+      {
+        "anchor": "Image Converter",
+        "url": "https://denwix.com/image-converter/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "image to base64 converter",
+        "url": "https://denwix.com/image-to-base64-converter/",
+        "reason": "repeated link"
+      }
+    ]
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Image To Base64 Converter on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Image To Base64 Converter working area on Denwix with the upload area highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Image To Base64 Converter guide section on Denwix with the \"How the Image to Base64 Converter Works, Step by Step\"..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Image To Base64 Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
