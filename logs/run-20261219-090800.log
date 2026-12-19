@@ -1,0 +1,145 @@
+2026-12-19T09:08:00Z INFO    [main] Run started (dry_run=False) log=run-20261219-090800.log
+2026-12-19T09:08:17Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-19T09:08:17Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-19T09:08:17Z INFO    [main] Platform articles wait until today's dev.to articles are published (Gemini quota)
+2026-12-19T09:08:17Z INFO    [scheduler] Articles to create this run: 2
+2026-12-19T09:08:18Z INFO    [main] === Website Crawler Tools: | angle: common mistakes and how to avoid them
+2026-12-19T09:09:33Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:09:33Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 6 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-19T09:09:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-19T09:10:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:10:17Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 4 uses)
+2026-12-19T09:11:12Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:11:12Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 47 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T09:13:39Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:13:39Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T09:13:39Z INFO    [gemini] Readability pass 1/5: readability: Flesch Reading Ease 47 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T09:13:43Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-19T09:14:26Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:14:26Z INFO    [gemini] Readability pass 2/5: readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2026-12-19T09:15:13Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:15:26Z INFO    [screenshots] Saved tool-interface.png (163 KB)
+2026-12-19T09:15:27Z INFO    [screenshots] Saved page-guide.png (218 KB)
+2026-12-19T09:15:29Z INFO    [screenshots] Saved full-page.png (1498 KB)
+2026-12-19T09:15:29Z INFO    [cover] Cover image saved (77 KB)
+2026-12-19T09:15:37Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T09:15:37Z INFO    [devto] dev.to confirmed article 5310705 (public)
+2026-12-19T09:15:57Z INFO    [main] === Reverse Text Generator | angle: workflow guide: where this tool fits in a bigger task
+2026-12-19T09:16:32Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:16:32Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T09:16:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-19T09:19:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:19:17Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.49%, 7 uses); readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T09:20:28Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:20:28Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 6 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T09:21:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:21:27Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T09:21:27Z INFO    [gemini] Readability pass 1/5: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T09:21:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:21:54Z INFO    [screenshots] Tool area: input target (-)
+2026-12-19T09:21:55Z INFO    [screenshots] Saved tool-interface.png (100 KB)
+2026-12-19T09:21:55Z INFO    [screenshots] Saved tool-panel.png (89 KB)
+2026-12-19T09:21:56Z INFO    [screenshots] Saved page-guide.png (232 KB)
+2026-12-19T09:21:57Z INFO    [screenshots] Saved full-page.png (1136 KB)
+2026-12-19T09:21:57Z INFO    [cover] Cover image saved (52 KB)
+2026-12-19T09:22:06Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T09:22:06Z INFO    [devto] dev.to confirmed article 5310751 (public)
+2026-12-19T09:22:06Z INFO    [main] === Own zyvop article for CPM Calculator | angle: quick checklist for getting good results
+2026-12-19T09:23:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:23:46Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 3 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-19T09:24:39Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:24:39Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.44%, 5 uses)
+2026-12-19T09:26:19Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:26:19Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.47%, 6 uses); readability: Flesch Reading Ease 50 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-19T09:26:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-19T09:27:38Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:27:38Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T09:27:38Z INFO    [gemini] Readability pass 1/5: readability: Flesch Reading Ease 50 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-19T09:28:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:28:30Z INFO    [cover] Cover image saved (54 KB)
+2026-12-19T09:28:38Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T09:28:46Z INFO    [main] Own article on zyvop: https://zyvop.com/how-to-calculate-ad-metrics-a-practical-checklist-usmsf
+2026-12-19T09:29:06Z INFO    [main] === Own zyvop article for Redirect www To Non www | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-19T09:30:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:30:44Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.32%, 4 uses); readability: Flesch Reading Ease 36 (Hard), needs 60+; 23% of words have 3+ syllables; avoid phrases: seamless
+2026-12-19T09:31:31Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:31:32Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 47 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T09:31:35Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-19T09:31:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-19T09:33:40Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-19T09:33:40Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 3 uses); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T09:35:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:35:23Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T09:35:23Z INFO    [gemini] Readability pass 1/5: readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T09:37:37Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:37:37Z INFO    [gemini] Readability pass 2/5: readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T09:38:37Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:38:37Z WARNING [main] Draft 'Canonical Host Redirect: Clean Setup for SEO' too similar to 'Canonical Host Redirects: Common Setup Mistakes to Avoid' (attempt 1)
+2026-12-19T09:39:36Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:39:36Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 4 uses); readability: Flesch Reading Ease 45 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-19T09:39:37Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-19T09:40:18Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:40:18Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T09:40:20Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-19T09:41:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:41:27Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 3 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-19T09:43:00Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:43:00Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T09:43:00Z INFO    [gemini] Readability pass 1/5: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 6 sentences run past 25 words (max 3)
+2026-12-19T09:43:00Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-19T09:46:14Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link http://example.com`, (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link https://example.com`, (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link http://www.example.com`, (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link https://www.example.com`. (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link http://www.example.com` (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link https://`, (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link http://example.com` (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link https://example.com` (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link http://www.example.com` (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link https://www.example.com` (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [backlinks] Removed link https://`, (bare non-Denwix URL)
+2026-12-19T09:46:17Z INFO    [cover] Cover image saved (62 KB)
+2026-12-19T09:46:25Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T09:46:33Z INFO    [main] Own article on zyvop: https://zyvop.com/set-up-a-canonical-www-redirect-on-apache-or-nginx-4sk5d
+2026-12-19T09:46:53Z INFO    [main] === Own zyvop article for QR Code with Logo: Full Video Tutorial | angle: workflow guide: where this tool fits in a bigger task
+2026-12-19T09:46:55Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-19T09:59:01Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T09:59:01Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 3 uses); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T09:59:26Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:59:26Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T09:59:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T09:59:55Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 5 uses)
+2026-12-19T10:00:15Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:00:15Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T10:00:20Z INFO    [cover] Cover image saved (68 KB)
+2026-12-19T10:00:28Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T10:00:35Z INFO    [main] Own article on zyvop: https://zyvop.com/branded-qr-code-design-workflow-guide-8duk7
+2026-12-19T10:00:58Z INFO    [syndication] Cross-posted to mastodon: https://mastodon.social/@denwix/117812393311703021
+2026-12-19T10:01:00Z INFO    [syndication] Cross-posted to bluesky: https://bsky.app/profile/denwix.bsky.social/post/3n4zattylxz2e
+2026-12-19T10:01:00Z INFO    [main] === Own telegraph article for Website Crawler Tools: | angle: troubleshooting guide for typical problems
+2026-12-19T10:02:36Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:02:36Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 3 uses)
+2026-12-19T10:02:47Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-19T10:03:02Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-19T10:03:33Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-19T10:07:30Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2026-12-19T10:07:30Z INFO    [gemini] Readability pass 1/5: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T10:12:07Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:12:07Z WARNING [main] Draft 'Crawler Troubleshooting Guide: Fix Common Site Audit Errors' too similar to '2026-12-19-7-website-crawl-mistakes-and-how-to-avoid-them (a long passage repeated word for word)' (attempt 1)
+2026-12-19T10:14:19Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:14:19Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.18%, 3 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 12% of words have 3+ syllables; readability: 7 sentences run past 25 words (max 3)
+2026-12-19T10:14:19Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T10:15:54Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T10:15:54Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.47%, 7 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T10:15:54Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-19T10:16:05Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-19T10:16:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:16:49Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.35%, 5 uses); readability: 4 sentences run past 25 words (max 3)
+2026-12-19T10:18:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:18:55Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T10:18:55Z INFO    [gemini] Readability pass 1/5: readability: 4 sentences run past 25 words (max 3)
+2026-12-19T10:18:56Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T10:19:08Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-19T10:19:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T10:19:19Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 21s

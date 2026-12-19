@@ -1,0 +1,126 @@
+2026-12-19T10:05:13Z INFO    [main] Run started (dry_run=False) log=run-20261219-100513.log
+2026-12-19T10:05:13Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/7-website-crawl-mistakes-and-how-to-avoid-them-357k
+2026-12-19T10:05:13Z WARNING [devto] dev.to PUT -> 429, waiting 1s
+2026-12-19T10:05:15Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/reverse-text-generator-guide-flip-text-cleanly-2abi
+2026-12-19T10:05:16Z INFO    [syndication] Cross-posted to mastodon: https://mastodon.social/@denwix/117812410226393868
+2026-12-19T10:05:18Z INFO    [syndication] Cross-posted to bluesky: https://bsky.app/profile/denwix.bsky.social/post/3n4zb3k36we2x
+2026-12-19T10:05:20Z INFO    [syndication] Cross-posted to mastodon: https://mastodon.social/@denwix/117812393311703021
+2026-12-19T10:05:21Z INFO    [syndication] Cross-posted to bluesky: https://bsky.app/profile/denwix.bsky.social/post/3n4zb3mtq262o
+2026-12-19T10:05:21Z INFO    [main] Platform articles waiting: 13, this run writes up to 3
+2026-12-19T10:05:21Z INFO    [main] === Own telegraph article for Reverse Text Generator | angle: troubleshooting guide for typical problems
+2026-12-19T10:06:20Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:06:20Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 4 uses); readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T10:08:39Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:08:39Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-19T10:08:40Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-19T10:08:55Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-19T10:12:42Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-19T10:12:42Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.23%, 4 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 17% of words have 3+ syllables
+2026-12-19T10:13:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:13:23Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T10:13:23Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 49 (Hard), needs 60+; 17% of words have 3+ syllables
+2026-12-19T10:13:52Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:13:57Z INFO    [cover] Cover image saved (52 KB)
+2026-12-19T10:14:05Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T10:14:12Z INFO    [main] Own article on telegraph: https://telegra.ph/Fix-Reverse-Text-Generator-Errors-A-Plain-Guide-12-19
+2026-12-19T10:14:32Z INFO    [main] === Own wordpress article for Reverse Text Generator | angle: common mistakes and how to avoid them
+2026-12-19T10:14:32Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T10:15:18Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T10:15:18Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 3 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T10:16:09Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:16:10Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.2%, 3 uses); readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T10:16:38Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:16:38Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.32%, 5 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 17% of words have 3+ syllables
+2026-12-19T10:16:39Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T10:17:39Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T10:17:39Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T10:17:39Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 48 (Hard), needs 60+; 17% of words have 3+ syllables
+2026-12-19T10:18:35Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:18:35Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 49 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T10:18:35Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T10:18:46Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-19T10:18:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T10:18:59Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-19T10:20:04Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T10:20:05Z INFO    [cover] Cover image saved (59 KB)
+2026-12-19T10:20:13Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T10:20:20Z INFO    [main] Own article on wordpress: https://mediawizards8.wordpress.com/2026/12/19/why-your-reverse-text-generator-breaks-emoji-and-fixes/
+2026-12-19T10:20:40Z INFO    [main] === Own tumblr article for Reverse Text Generator | angle: step-by-step beginner tutorial
+2026-12-19T10:20:40Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T10:20:53Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-19T10:20:53Z ERROR   [main] Own article for tumblr failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 314, in _call_models
+    resp = self.client.models.generate_content(model=model, contents=prompt, config=self._config())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/genai/models.py", line 6331, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/genai/models.py", line 4767, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/genai/_api_client.py", line 1605, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/genai/_api_client.py", line 1398, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/genai/_api_client.py", line 1375, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/genai/errors.py", line 155, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/google/genai/errors.py", line 184, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 21h39m6.856134364s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.8-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '77946s'}]}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 437, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 480, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 366, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 355, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 259, in _call
+    return self._call_rotating(prompt, keys)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 288, in _call_rotating
+    raise last or GeminiError("all Gemini keys are out of quota for this run")
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call_rotating
+    return self._call_main(prompt)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 293, in _call_main
+    return self._call_models(models, prompt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 337, in _call_models
+    raise GeminiError(f"429 quota on {getattr(self, '_key_name', 'key')}") from exc
+src.gemini_writer.GeminiError: 429 quota on GEMINI_API_KEY
+2026-12-19T10:21:13Z INFO    [scheduler] Articles to create this run: 0
+2026-12-19T10:21:13Z INFO    [main] Nothing to do this run
