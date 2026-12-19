@@ -5242,6 +5242,15 @@
           "tries": 1,
           "at": "2026-12-19T14:08:37.590452+00:00",
           "style": 4
+        },
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/Image-to-Base64-Misconceptions-and-Practical-Guide-12-19",
+          "id": "Image-to-Base64-Misconceptions-and-Practical-Guide-12-19",
+          "reason": null,
+          "path": "articles/image-to-base64-converter/2026-12-19-image-to-base64-misconceptions-and-practical-guide",
+          "tries": 1,
+          "at": "2026-12-19T18:29:02+00:00"
         }
       }
     },
@@ -5595,8 +5604,8 @@
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: 429 quota on GEMINI_API_KEY_5",
-          "tries": 1,
-          "at": "2026-12-19T14:28:34+00:00"
+          "tries": 2,
+          "at": "2026-12-19T18:33:06+00:00"
         }
       }
     },
@@ -5945,6 +5954,106 @@
       },
       "urls": {
         "wordpress": "https://mediawizards8.wordpress.com/2026/12/19/why-your-reverse-text-generator-breaks-emoji-and-fixes/"
+      }
+    },
+    {
+      "id": "0be1f6828f61",
+      "tool_url": "https://denwix.com/image-to-base64-converter/",
+      "tool_name": "Image To Base64 Converter",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-19T18:28:55+00:00",
+      "published_at": "2026-12-19T18:28:55+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Image to Base64: Misconceptions and Practical Guide",
+      "path": "articles/image-to-base64-converter/2026-12-19-image-to-base64-misconceptions-and-practical-guide",
+      "words": 1487,
+      "screenshots": 4,
+      "tags": [
+        "Base64",
+        "Web Development",
+        "HTML",
+        "Images"
+      ],
+      "minhash": [
+        769398871308045,
+        13955773408261517,
+        2923229845370794,
+        3023740507048318,
+        4975103974573439,
+        3097636708862588,
+        4158317791582842,
+        19609214893129364,
+        11695228293720114,
+        8370948673286112,
+        9743389417412259,
+        1349400571679126,
+        2798703051654146,
+        6633167100585448,
+        3946591883289102,
+        6145351967850927,
+        39031226648375438,
+        8098393731241497,
+        2899488201170156,
+        3207992657951397,
+        6021346142874656,
+        17126663425777544,
+        2095577868167031,
+        12327836091721374,
+        2060612731457474,
+        35027923233036709,
+        6300236589937647,
+        146236403567778,
+        24001626050301445,
+        3617001930347388,
+        3312331293196142,
+        33672060319387912,
+        13853410313408514,
+        5289234736382248,
+        1735390535971226,
+        19174635834744166,
+        19542077816739716,
+        1399142357257242,
+        1003431559024481,
+        8411443722136850,
+        3033765229344542,
+        6465414227962283,
+        498210835826056,
+        7908367389697360,
+        11574538202150561,
+        3103449928074893,
+        9546948586784129,
+        5536863639623799,
+        6475515717849608,
+        12704776242033871,
+        24595176215161939,
+        3140852907477937,
+        4672180729159242,
+        7192753523323814,
+        9623622831993532,
+        624013424794766,
+        36734929377696778,
+        67194473221153671,
+        47190013431336458,
+        3368029513180950,
+        9351027866696146,
+        598354782590596,
+        8304309177660128,
+        21790477515252765
+      ],
+      "variant_of": "49fb3c3b8b1f",
+      "platform": "telegraph",
+      "destinations": {
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/Image-to-Base64-Misconceptions-and-Practical-Guide-12-19",
+          "id": "Image-to-Base64-Misconceptions-and-Practical-Guide-12-19",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "telegraph": "https://telegra.ph/Image-to-Base64-Misconceptions-and-Practical-Guide-12-19"
       }
     }
   ],
