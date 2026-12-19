@@ -1,0 +1,236 @@
+2026-12-19T02:10:20Z INFO    [main] Run started (dry_run=False) log=run-20261219-021020.log
+2026-12-19T02:10:36Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-19T02:12:54Z INFO    [scanner] Scan done: 69 pages fetched, 178 tools, 54 site articles
+2026-12-19T02:12:54Z INFO    [main] Self-repair: retrying publish of 'Using an Image to Base64 Converter in Web Development' (attempt 1)
+2026-12-19T02:12:55Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-19T02:12:58Z ERROR   [checker] Check failed: image file missing: data:...
+2026-12-19T02:12:58Z INFO    [checker] Pre-publish check FAILED (1 errors, 0 warnings)
+2026-12-19T02:12:58Z WARNING [main] Not published to devto: pre-publish check failed: image file missing: data:...
+2026-12-19T02:12:59Z INFO    [main] === Own zyvop article for Audio to Base64 Converter | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-19T02:13:02Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-19T02:13:15Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-19T02:15:01Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-19T02:15:01Z ERROR   [main] Own article for zyvop failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 110, in parse_article_json
+    data = json.loads(text)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 13 column 4283 (char 4821)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 423, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 444, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 360, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 315, in generate
+    article = normalize_article(parse_article_json(raw))
+                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 115, in parse_article_json
+    data = json.loads(text[start:end + 1])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 13 column 4283 (char 4821)
+2026-12-19T02:15:21Z INFO    [main] === Own zyvop article for Free Backlink Generator | angle: explain the underlying concept, then show how the tool applies it
+2026-12-19T02:15:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-19T02:15:31Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 22s
+2026-12-19T02:15:53Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 42s
+2026-12-19T02:16:35Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-19T02:17:56Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-19T02:17:56Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T02:18:08Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 2/5 in 21s
+2026-12-19T02:18:29Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 41s
+2026-12-19T02:19:13Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-19T02:20:35Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ClientError 429
+2026-12-19T02:20:35Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-19T02:20:48Z WARNING [gemini] Gemini gemini-3.5-flash transient error 429 (ClientError); retry 2/5 in 22s
+2026-12-19T02:25:10Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 3)
+2026-12-19T02:25:10Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 4 uses)
+2026-12-19T02:25:10Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T02:25:22Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 21s
+2026-12-19T02:25:43Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 43s
+2026-12-19T02:26:26Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 83s
+2026-12-19T02:27:49Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-19T02:27:49Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-19T02:27:59Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 2/5 in 23s
+2026-12-19T02:28:22Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 41s
+2026-12-19T02:29:03Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-19T02:30:24Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ClientError 429
+2026-12-19T02:32:04Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 1)
+2026-12-19T02:32:04Z ERROR   [main] Own article for zyvop failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 110, in parse_article_json
+    data = json.loads(text)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 13 column 3319 (char 3799)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 423, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 444, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 360, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 315, in generate
+    article = normalize_article(parse_article_json(raw))
+                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 115, in parse_article_json
+    data = json.loads(text[start:end + 1])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 13 column 3319 (char 3799)
+2026-12-19T02:32:24Z INFO    [main] === Own zyvop article for WebP to JPG Converter | angle: common mistakes and how to avoid them
+2026-12-19T02:32:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T02:32:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 22s
+2026-12-19T02:32:58Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 40s
+2026-12-19T02:33:38Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-19T02:34:59Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-19T02:34:59Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T02:35:12Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 2/5 in 21s
+2026-12-19T02:35:33Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 42s
+2026-12-19T02:36:15Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-19T02:37:36Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ClientError 429
+2026-12-19T02:37:37Z WARNING [gemini] Gemini gemini-3.5-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-19T02:37:47Z WARNING [gemini] Gemini gemini-3.5-flash transient error 429 (ClientError); retry 2/5 in 23s
+2026-12-19T02:38:09Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-19T02:38:52Z WARNING [gemini] Gemini gemini-3.5-flash transient error 429 (ClientError); retry 4/5 in 82s
+2026-12-19T02:40:14Z ERROR   [gemini] Gemini gemini-3.5-flash failed: ClientError 429
+2026-12-19T02:40:14Z WARNING [gemini] Gemini key failed; switching to the backup key GEMINI_API_KEY_2
+2026-12-19T02:41:50Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T02:41:50Z WARNING [main] Draft 'Convert WebP to JPG: Common Mistakes and Fixes' too similar to 'Troubleshooting WebP to JPG Conversions: Common Errors and Fixes' (attempt 1)
+2026-12-19T02:46:07Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T02:46:07Z WARNING [main] Draft 'How to Convert WebP to JPG: 5 Mistakes to Avoid' too similar to 'How to Convert WebP to JPG: A Complete Beginner Walkthrough' (attempt 2)
+2026-12-19T02:46:07Z ERROR   [main] Own article for zyvop failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 423, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 444, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 366, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-19T02:46:28Z INFO    [main] === Own zyvop article for QR Code Not Scanning? 6 Causes and How to Sort Them Out | angle: quick checklist for getting good results
+2026-12-19T02:47:43Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T02:47:43Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.19%, 3 uses)
+2026-12-19T02:49:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T02:49:44Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-19T02:52:03Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T02:52:03Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.17%, 3 uses)
+2026-12-19T02:52:03Z ERROR   [main] Own article for zyvop failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 423, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 444, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 360, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 326, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.17%, 3 uses)
+2026-12-19T02:52:23Z INFO    [main] === Own zyvop article for Decibel Meter | angle: quick checklist for getting good results
+2026-12-19T02:52:27Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-19T02:55:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T02:55:17Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 4 uses)
+2026-12-19T02:56:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T02:56:49Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.38%, 5 uses)
+2026-12-19T02:56:52Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-19T02:58:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T02:58:49Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 6 uses)
+2026-12-19T02:58:49Z ERROR   [main] Own article for zyvop failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 423, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 444, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 360, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 326, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 6 uses)
+2026-12-19T02:59:09Z INFO    [main] === Own zyvop article for 301 vs. 302 Redirects | angle: explain the underlying concept, then show how the tool applies it
+2026-12-19T02:59:13Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-19T02:59:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 22s
+2026-12-19T02:59:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-19T03:00:29Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 82s
+2026-12-19T03:01:52Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-19T03:01:53Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-19T03:02:06Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 2/5 in 22s
+2026-12-19T03:02:28Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 40s
+2026-12-19T03:03:09Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 4/5 in 83s
+2026-12-19T03:04:31Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ClientError 429
+2026-12-19T03:04:32Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-19T03:08:06Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 2)
+2026-12-19T03:08:06Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-19T03:08:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T03:08:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T03:08:55Z INFO    [backlinks] Removed link https://example.com/alternative-product`. (bare non-Denwix URL)
+2026-12-19T03:08:55Z INFO    [backlinks] Removed link https://newwebsite.com/$1 (bare non-Denwix URL)
+2026-12-19T03:08:55Z INFO    [backlinks] Removed link https://example.com/alternative-product (bare non-Denwix URL)
+2026-12-19T03:08:55Z INFO    [backlinks] Removed link https://www.example.com/alternative-page` (bare non-Denwix URL)
+2026-12-19T03:08:55Z INFO    [cover] Cover image saved (69 KB)
+2026-12-19T03:09:03Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T03:09:11Z INFO    [main] Own article on zyvop: https://zyvop.com/301-vs-302-redirect-how-to-pick-the-correct-http-code-uo641
+2026-12-19T03:09:31Z INFO    [scheduler] Articles to create this run: 0
+2026-12-19T03:09:31Z INFO    [main] Nothing to do this run

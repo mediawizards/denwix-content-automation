@@ -292,6 +292,12 @@
           "path": "articles/audio-to-base64-converter/2026-12-14-how-to-convert-audio-to-base64-online",
           "tries": 2,
           "at": "2026-12-14T02:34:33+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "JSONDecodeError: Invalid control character at: line 13 column 4283 (char 4821)",
+          "tries": 1,
+          "at": "2026-12-19T02:15:01+00:00"
         }
       },
       "syndication_old": {
@@ -811,6 +817,12 @@
           "path": "articles/backlink-maker/2026-12-14-avoiding-common-backlink-generator-mistakes",
           "tries": 1,
           "at": "2026-12-14T01:04:06+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "JSONDecodeError: Expecting ',' delimiter: line 13 column 3319 (char 3799)",
+          "tries": 1,
+          "at": "2026-12-19T02:32:04+00:00"
         }
       },
       "syndication_old": {
@@ -985,6 +997,12 @@
           "path": "articles/webp-to-jpg-converter/2026-12-14-convert-webp-to-jpg-for-business-use-a-plain-english-guide",
           "tries": 2,
           "at": "2026-12-14T02:52:26+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "RuntimeError: could not produce a non-duplicate article",
+          "tries": 1,
+          "at": "2026-12-19T02:46:07+00:00"
         }
       }
     },
@@ -1862,6 +1880,12 @@
           "path": "articles/blog-qr-code-not-scanning/2026-12-14-how-to-test-a-qr-code-before-printing-complete-workflow",
           "tries": 2,
           "at": "2026-12-14T05:20:22+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.17%, 3 uses)",
+          "tries": 1,
+          "at": "2026-12-19T02:52:03+00:00"
         }
       }
     },
@@ -3114,6 +3138,12 @@
           "reason": "RuntimeError: tool no longer in the site scan",
           "tries": 3,
           "at": "2026-12-16T09:14:31+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 6 uses)",
+          "tries": 1,
+          "at": "2026-12-19T02:58:49+00:00"
         }
       }
     },
@@ -3287,6 +3317,15 @@
           "reason": "RuntimeError: tool no longer in the site scan",
           "tries": 3,
           "at": "2026-12-16T10:24:36+00:00"
+        },
+        "zyvop": {
+          "status": "published",
+          "url": "https://zyvop.com/301-vs-302-redirect-how-to-pick-the-correct-http-code-uo641",
+          "id": "1b54efa5-1bec-4e29-83a3-20382518c39b",
+          "reason": null,
+          "path": "articles/blog-301-vs-302-redirect/2026-12-19-301-vs-302-redirect-how-to-pick-the-correct-http-code",
+          "tries": 1,
+          "at": "2026-12-19T03:09:11+00:00"
         }
       }
     },
@@ -5148,12 +5187,113 @@
           "id": null,
           "reason": "pre-publish check failed: image file missing: data:...",
           "publish_status": null,
-          "images": true,
+          "images": false,
           "check_ok": false
         }
       },
       "urls": {},
-      "publish_reason": "devto: pre-publish check failed: image file missing: data:..."
+      "publish_reason": "devto: pre-publish check failed: image file missing: data:...",
+      "retries": 1
+    },
+    {
+      "id": "84931a6ac83c",
+      "tool_url": "https://denwix.com/blog/301-vs-302-redirect/",
+      "tool_name": "301 vs. 302 Redirects",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-19T03:09:05+00:00",
+      "published_at": "2026-12-19T03:09:05+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "301 vs 302 Redirect: How to Pick the Correct HTTP Code",
+      "path": "articles/blog-301-vs-302-redirect/2026-12-19-301-vs-302-redirect-how-to-pick-the-correct-http-code",
+      "words": 1520,
+      "screenshots": 3,
+      "tags": [
+        "Web Development",
+        "SEO",
+        "HTTP Redirects",
+        "Apache Server"
+      ],
+      "minhash": [
+        6028572951411939,
+        7991482912286007,
+        2327469995936075,
+        9066458309632615,
+        4487944092870369,
+        7212682415378894,
+        10136689464884762,
+        29845844072250811,
+        11189312715000067,
+        202304204529673,
+        4549726890374746,
+        10909844600778239,
+        29081968774630065,
+        2433793592353855,
+        5642560203021777,
+        15528383102669834,
+        829279333868784,
+        6121993436790564,
+        660657247903652,
+        1032723822445282,
+        1854229478456790,
+        20665834704393920,
+        11652888441173871,
+        7067708065083346,
+        22893369600266876,
+        1146617699470201,
+        200215227905967,
+        647469516552125,
+        17799051720217472,
+        13149946688906764,
+        7308360425237976,
+        15823477487274030,
+        2898651369836910,
+        246948088779656,
+        9417406717767949,
+        32263967003006670,
+        9407905427691218,
+        4313715179386894,
+        12797813910053617,
+        7090614718731899,
+        5698474227222835,
+        14438337239864065,
+        26847682262355626,
+        2706988154792065,
+        14936439687878923,
+        40533128713085394,
+        3645342382452420,
+        9800428363420425,
+        28688307091669412,
+        6006052851547200,
+        12603397740641646,
+        6310417827958174,
+        18190172987662669,
+        22982921889307255,
+        30087505475686004,
+        1292841659429491,
+        2152338352284878,
+        3447152866214215,
+        3880515798326352,
+        9491811748065206,
+        32375425530093935,
+        835826747351601,
+        3862127943540798,
+        7568776573770489
+      ],
+      "variant_of": "fdba5139501e",
+      "platform": "zyvop",
+      "destinations": {
+        "zyvop": {
+          "status": "published",
+          "url": "https://zyvop.com/301-vs-302-redirect-how-to-pick-the-correct-http-code-uo641",
+          "id": "1b54efa5-1bec-4e29-83a3-20382518c39b",
+          "reason": null,
+          "style": 2
+        }
+      },
+      "urls": {
+        "zyvop": "https://zyvop.com/301-vs-302-redirect-how-to-pick-the-correct-http-code-uo641"
+      }
     }
   ],
   "daily_promos": [
