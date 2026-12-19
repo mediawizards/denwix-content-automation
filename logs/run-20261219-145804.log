@@ -1,0 +1,60 @@
+2026-12-19T14:58:04Z INFO    [main] Run started (dry_run=False) log=run-20261219-145804.log
+2026-12-19T14:58:21Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-19T14:58:21Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-19T14:58:21Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/using-an-image-to-base64-converter-in-web-development-ned
+2026-12-19T14:58:21Z INFO    [main] Platform articles waiting: 26, this run writes up to 5
+2026-12-19T14:58:22Z INFO    [main] === Own telegraph article for Website Crawler Tools: | angle: explain the underlying concept, then show how the tool applies it
+2026-12-19T15:00:57Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T15:00:57Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T15:00:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T15:01:10Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-19T15:01:10Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T15:03:03Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T15:03:03Z WARNING [main] Draft 'Understanding Website Crawler Tools: A Practical Guide' too similar to 'the Denwix page (13 words copied in a row)' (attempt 1)
+2026-12-19T15:04:57Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T15:04:57Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.44%, 7 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T15:06:37Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T15:06:37Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-19T15:08:51Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T15:08:51Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 4 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T15:08:51Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T15:09:03Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-19T15:09:04Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T15:09:17Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-19T15:09:17Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T15:09:29Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-19T15:09:29Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T15:09:41Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 23s
+2026-12-19T15:10:04Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 41s
+2026-12-19T15:10:45Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 82s
+2026-12-19T15:12:07Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-19T15:12:07Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T15:12:18Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 2/5 in 21s
+2026-12-19T15:12:40Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 41s
+2026-12-19T15:13:21Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-19T15:14:42Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ClientError 429
+2026-12-19T15:24:38Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 1)
+2026-12-19T15:24:38Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T15:24:38Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T15:24:38Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-19T15:24:48Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-19T15:24:48Z WARNING [gemini] Readability pass 1 failed: 429 quota on GEMINI_API_KEY_5
+2026-12-19T15:24:48Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T15:24:48Z WARNING [gemini] Readability pass 2 failed: all Gemini keys are out of quota for this run
+2026-12-19T15:24:48Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T15:24:49Z WARNING [main] Draft 'How to Audit Your Site with a Desktop SEO Crawler' too similar to 'the Denwix page (13 words copied in a row)' (attempt 2)
+2026-12-19T15:24:49Z ERROR   [main] Own article for telegraph failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 375, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-19T15:25:09Z INFO    [main] === Own wordpress article for Website Crawler Tools: | angle: step-by-step beginner tutorial
+2026-12-19T15:25:09Z WARNING [main] Gemini quota is used up; the remaining platform articles wait for the next run
+2026-12-19T15:25:09Z INFO    [scheduler] Articles to create this run: 0
+2026-12-19T15:25:09Z INFO    [main] Nothing to do this run

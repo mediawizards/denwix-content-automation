@@ -5211,8 +5211,10 @@
           "id": "5312520",
           "reason": null,
           "publish_status": "public",
-          "images": false,
-          "check_ok": true
+          "images": true,
+          "check_ok": true,
+          "body_hash": "154e04631cd96892",
+          "checked_hash": true
         }
       },
       "urls": {
@@ -5587,8 +5589,8 @@
         "telegraph": {
           "status": "failed",
           "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 2,
-          "at": "2026-12-19T14:26:14+00:00"
+          "tries": 3,
+          "at": "2026-12-19T15:24:49+00:00"
         },
         "wordpress": {
           "status": "failed",
