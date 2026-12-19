@@ -877,6 +877,22 @@ def build_post(meta: dict, body_markdown: str, devto_url: str, image_url: str, d
             "takeaways": takeaways(body_markdown)}
 
 
+def gave_up(rec: dict, max_tries: int = 3, rest_hours: int = 48) -> bool:
+    """Self-repair: after max_tries failures a platform rests for rest_hours, then its tries reset and it is
+    tried again (an expired token, a site outage or a full quota is usually fixed by then). Never gives up for good."""
+    if rec.get("tries", 0) < max_tries:
+        return False
+    at = rec.get("at")
+    try:
+        last = datetime.fromisoformat(str(at).replace("Z", "+00:00"))
+    except ValueError:
+        last = None
+    if last is None or (datetime.now(timezone.utc) - last).total_seconds() >= rest_hours * 3600:
+        rec["tries"] = 0
+        return False
+    return True
+
+
 def syndicate(entry: dict, post: dict, platforms: list[Platform], max_tries: int = 3) -> None:
     """Publish to every enabled platform that does not have this article yet; result kept in entry."""
     done = entry.setdefault("syndication", {})
@@ -884,7 +900,7 @@ def syndicate(entry: dict, post: dict, platforms: list[Platform], max_tries: int
         rec = done.get(p.name, {})
         restyle = (rec.get("status") == "published" and not p.full_article and hasattr(p, "update")
                    and rec.get("id") and rec.get("style", 1) < POST_STYLE)
-        if not restyle and (rec.get("status") == "published" or rec.get("tries", 0) >= max_tries):
+        if not restyle and (rec.get("status") == "published" or gave_up(rec, max_tries)):
             continue
         try:
             res = p.update(rec["id"], post) if restyle else p.publish(post)

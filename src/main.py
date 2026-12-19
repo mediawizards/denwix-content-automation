@@ -391,7 +391,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
     Full-article platforms each get their OWN article: Gemini writes a new piece about the same tool from a
     different angle, it passes the same originality and pre-publish checks, and only then goes out.
     Mastodon and Bluesky get a short post linking to the dev.to article. Failures retry on later runs."""
-    from .syndication import build_post, enabled_platforms, syndicate
+    from .syndication import build_post, enabled_platforms, gave_up, syndicate
 
     platforms = enabled_platforms(settings)
     if not platforms:
@@ -422,7 +422,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
             continue
         for platform in full:
             rec = (entry.get("syndication") or {}).get(platform.name, {})
-            if rec.get("status") != "published" and rec.get("tries", 0) < 3:
+            if rec.get("status") != "published" and not gave_up(rec):
                 pending[platform.name].append((entry, meta, platform))
     # Round-robin: one article per platform in turn, so every platform gets its share of the run's budget.
     jobs = []
@@ -612,12 +612,18 @@ def retry_unpublished(settings, history, publishers, links, max_retries: int = 3
                 or entry.get("variant_of")):
             continue
         created = parse_iso(entry.get("created_at"))
-        if not created or (now - created).days > 7 or entry.get("retries", 0) >= max_retries or not entry.get("path"):
+        if not created or (now - created).days > 7 or not entry.get("path"):
             continue
+        if entry.get("retries", 0) >= max_retries:  # rest 2 days, then try again (never give up for good)
+            last = parse_iso(entry.get("retry_at"))
+            if last and (now - last).total_seconds() < 48 * 3600:
+                continue
+            entry["retries"] = 0
         article_dir = ARTICLES_DIR.parent / entry["path"]
         if not (article_dir / "article.md").exists():
             continue
         entry["retries"] = entry.get("retries", 0) + 1
+        entry["retry_at"] = utc_now_iso()
         meta = read_json(article_dir / "meta.json", {})
         log.info("Self-repair: retrying publish of '%s' (attempt %d)", entry.get("title"), entry["retries"])
         try:

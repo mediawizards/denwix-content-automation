@@ -326,3 +326,12 @@ def test_zyvop_three_public_posts_a_day(monkeypatch, tmp_path):
     for _ in range(3):
         assert p.can_post_today() and p.publish(post()).success
     assert not p.can_post_today()
+
+
+def test_platform_never_given_up_for_good():
+    from datetime import datetime, timedelta, timezone
+    now = datetime.now(timezone.utc)
+    rec = {"tries": 3, "at": (now - timedelta(hours=5)).isoformat()}
+    assert sy.gave_up(rec)                       # resting after 3 failures
+    rec = {"tries": 3, "at": (now - timedelta(hours=49)).isoformat()}
+    assert not sy.gave_up(rec) and rec["tries"] == 0   # tried again after 2 days

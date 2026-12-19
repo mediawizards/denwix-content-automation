@@ -39,7 +39,22 @@ def read_json(path: Path, default: Any) -> Any:
     except FileNotFoundError:
         return default
     except json.JSONDecodeError:
-        logging.getLogger("common").error("Corrupt JSON in %s; using default", path)
+        # Self-repair: take the newest good copy from git history instead of starting from empty
+        # (an empty history would re-post old articles, an empty tools list would stop the run).
+        log = logging.getLogger("common")
+        import subprocess
+        for back in range(1, 20):
+            try:
+                old = subprocess.run(["git", "show", f"HEAD~{back}:{Path(path).resolve().relative_to(ROOT).as_posix()}"],
+                                     cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=30)
+                if old.returncode == 0:
+                    data = json.loads(old.stdout)
+                    write_json(path, data)
+                    log.warning("Corrupt JSON in %s; restored the copy from %d commits back", path, back)
+                    return data
+            except (ValueError, OSError, subprocess.SubprocessError):
+                continue
+        log.error("Corrupt JSON in %s and no good copy in git; using default", path)
         return default
 
 

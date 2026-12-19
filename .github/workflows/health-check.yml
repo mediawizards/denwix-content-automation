@@ -6,6 +6,7 @@ name: Health check
 # 60 days are paused by GitHub; the publisher commits every run, so that never happens while it works.
 on:
   schedule:
+    - cron: "30 4 * * *"
     - cron: "30 16 * * *"
   workflow_dispatch:
 
@@ -35,8 +36,19 @@ jobs:
                   last = max(last, t) if last else t
           hours = int((now - last).total_seconds() // 3600) if last else 9999
           print(f"hours={hours}")
-          print(f"stale={'true' if hours >= 48 else 'false'}")
+          print(f"stale={'true' if hours >= 30 else 'false'}")
           PY
+      - name: Restart a missed schedule
+        # GitHub sometimes skips a cron; if no publisher run started in 10 hours, start one now.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list --workflow daily-publisher.yml -L 1 --json createdAt --jq '.[0].createdAt' 2>/dev/null || true)
+          if [ -z "$last" ] || [ $(( $(date -u +%s) - $(date -u -d "$last" +%s) )) -gt 36000 ]; then
+            echo "No publisher run for 10 hours: starting one"; gh workflow run daily-publisher.yml || true
+          fi
+          # keep every workflow switched on (GitHub can disable schedules)
+          for w in daily-publisher.yml blog-pages.yml; do gh workflow enable "$w" >/dev/null 2>&1 || true; done
       - name: Self-repair run and alert
         if: steps.h.outputs.stale == 'true'
         env:

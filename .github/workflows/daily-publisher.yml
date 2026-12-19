@@ -56,11 +56,11 @@ jobs:
       - name: Install dependencies
         # Self-repair: network hiccups while installing are retried instead of stopping the day's run.
         run: |
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5 6; do
             python -m pip install --upgrade pip && pip install -r requirements.txt && break
             echo "pip install failed (try $i), retrying"; sleep 30
           done
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5 6; do
             python -m playwright install --with-deps chromium && break
             echo "browser install failed (try $i), retrying"; sleep 30
           done
@@ -206,11 +206,11 @@ jobs:
             exit 0
           fi
           git commit -m "Content run ${{ github.run_id }} ($(date -u +%Y-%m-%dT%H:%MZ))"
-          for i in 1 2 3; do
+          for i in 1 2 3 4 5 6; do
             # -X theirs: on a clash in generated files (tools.json, history.json) this run's newer copy wins
             git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             git rebase --abort 2>/dev/null || true
             sleep $((i * 10))
           done
-          echo "Push failed after 3 attempts" >&2
+          echo "Push failed after 6 attempts" >&2
           exit 1
