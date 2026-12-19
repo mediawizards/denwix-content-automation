@@ -10,8 +10,9 @@ needs_node = pytest.mark.skipif(not shutil.which("node"), reason="node not insta
 HARD = ("The implementation of the revised documentation standards, which was approved by the committee following "
         "an extended period of consultation with stakeholders across every department, is expected to result in a "
         "measurable improvement in the overall comprehensibility of technical material published on the intranet. ")
-EASY = ("Open the tool in your browser. Paste your text into the box and press the button. "
-        "The score shows up right away, so you can see how easy your words are to read. ")
+EASY = ("The readability checker counts the words, sentences and syllables in your draft. "
+        "It then shows five different scores, so you can see where long sentences slow readers down. "
+        "Most web writing reads well when the main score sits between sixty and seventy points. ")
 
 
 def on(settings):
