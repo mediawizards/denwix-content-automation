@@ -94,6 +94,9 @@ def fail(resp: requests.Response | None, what: str) -> PublishResult:
 
 class Platform:
     name = ""
+
+    def can_post_today(self) -> bool:  # platforms with a daily post limit override this
+        return True
     needs: tuple[str, ...] = ()
     full_article = True
 
@@ -461,8 +464,27 @@ class ZyVOP(Platform):
         d = data.get("data") or {}
         return PublishResult(True, "published", url=d.get("url"), post_id=str(d.get("id") or post_id))
 
+    per_day = 3  # ZyVOP allows 3 public posts a day ("Publishing integrity")
+
+    @staticmethod
+    def log_path():
+        from .common import DATA_DIR
+        return DATA_DIR / "zyvop-published.json"
+
+    def can_post_today(self) -> bool:
+        if self.status == "DRAFT":
+            return True
+        f, today = self.log_path(), datetime.now(timezone.utc).date().isoformat()
+        days = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+        return sum(1 for d in days if d.startswith(today)) < self.per_day
+
     def publish(self, post: dict) -> PublishResult:
-        return self.send(post)
+        res = self.send(post)
+        if res.success and self.status != "DRAFT":
+            f = self.log_path()
+            days = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+            f.write_text(json.dumps((days + [datetime.now(timezone.utc).isoformat()])[-50:], indent=1), encoding="utf-8")
+        return res
 
     def update(self, post_id: str, post: dict) -> PublishResult:
         return self.send(post, post_id)

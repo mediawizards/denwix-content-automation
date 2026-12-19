@@ -315,3 +315,14 @@ def test_zyvop_publish_and_update(monkeypatch):
     c2 = s.calls[1][1]["json"]["content"]
     assert 'id: "z1"' in c2 and "ai_review_confirmed: true" in c2 and "status: PUBLISHED" in c2
     assert not sy.ZyVOP(Session([FakeResponse(401, text="bad token")])).publish(post()).success
+
+
+def test_zyvop_three_public_posts_a_day(monkeypatch, tmp_path):
+    monkeypatch.setenv("ZYVOP_TOKEN", "zv_k")
+    monkeypatch.setattr(sy.ZyVOP, "log_path", staticmethod(lambda: tmp_path / "z.json"))
+    ok = {"success": True, "data": {"id": "z1", "url": "https://zyvop.com/u/a"}}
+    p = sy.ZyVOP(Session([FakeResponse(200, json_data=ok)] * 3))
+    p.status = "PUBLISHED"
+    for _ in range(3):
+        assert p.can_post_today() and p.publish(post()).success
+    assert not p.can_post_today()

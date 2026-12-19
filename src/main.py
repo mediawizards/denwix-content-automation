@@ -431,7 +431,12 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
                 jobs.append(pending[name].pop(0))
     if jobs:
         log.info("Platform articles waiting: %d, this run writes up to %d", len(jobs), budget)
-    for entry, meta, platform in jobs[:budget]:
+    for entry, meta, platform in jobs:
+        if budget <= 0:
+            return
+        if not getattr(platform, "can_post_today", lambda: True)():
+            continue  # daily limit of that platform reached: waits for tomorrow, costs no Gemini quota
+        budget -= 1
         done = entry.setdefault("syndication", {})
         rec = done.get(platform.name, {})
         try:
