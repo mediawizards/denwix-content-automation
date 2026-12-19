@@ -147,3 +147,8 @@ def test_keys_take_turns_and_quota_switches_at_once(settings):
     assert w._call("p") == "ok" and len(clients["k2"].models.calls) == 2  # next turn starts on k2
     w._call("p")                            # k3's turn; k1 is skipped as spent
     assert len(clients["k3"].models.calls) == 1 and len(clients["k1"].models.calls) == 2
+
+
+def test_raw_newline_inside_json_string_is_accepted():
+    from src.gemini_writer import parse_article_json
+    assert parse_article_json('{"title": "a", "markdown": "line one\nline two\tend"}')["markdown"].startswith("line one")

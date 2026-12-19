@@ -111,12 +111,12 @@ def parse_article_json(text: str) -> dict[str, Any]:
     text = text.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
     try:
-        data = json.loads(text)
+        data = json.loads(text, strict=False)  # raw newlines/tabs inside strings are common in Gemini output
     except json.JSONDecodeError:
         start, end = text.find("{"), text.rfind("}")
         if start < 0 or end <= start:
             raise GeminiError("Gemini response was not JSON")
-        data = json.loads(text[start:end + 1])
+        data = json.loads(text[start:end + 1], strict=False)
     if isinstance(data, list) and data:
         data = data[0]
     if not isinstance(data, dict):
