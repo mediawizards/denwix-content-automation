@@ -105,6 +105,7 @@ def run(argv=None) -> int:
         variants_ok = args.count == 0 or done_today(settings, history, today) >= daily_target(settings, today)
         if not variants_ok:
             log.info("Platform articles wait until today's dev.to articles are published (Gemini quota)")
+        safely("ZyVOP drafts", publish_zyvop_drafts, settings)
         safely("cross-posting", cross_post_recent, settings, history, tools_db, links, detector,
                lambda: lazy_writer(settings), 7, variants_ok)
         safely("daily tool post", post_daily_promo, settings, tools_db, history, lambda: lazy_writer(settings))
@@ -451,6 +452,35 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
             new = {"status": "failed", "reason": f"{exc.__class__.__name__}: {str(exc)[:200]}"}
         done[platform.name] = {**new, "tries": rec.get("tries", 0) + 1, "at": utc_now_iso()}
         time.sleep(settings["gemini"].get("request_spacing_seconds", 20))
+
+
+def publish_zyvop_drafts(settings: dict) -> None:
+    """Make earlier ZyVOP drafts live (data/zyvop-drafts.json), within ZyVOP's daily public-post limit.
+    Each is re-sent with its slug/id and status PUBLISHED; done ones leave the list."""
+    from .syndication import ZyVOP, build_post, enabled_platforms
+
+    from .common import DATA_DIR
+    f = DATA_DIR / "zyvop-drafts.json"
+    todo = read_json(f, [])
+    z = next((p for p in enabled_platforms(settings) if p.name == "zyvop"), None)
+    if not todo or z is None or z.status == "DRAFT":
+        return
+    left = []
+    for d in todo:
+        article_dir = ARTICLES_DIR.parent / d["path"]
+        if not z.can_post_today() or not (article_dir / "article.md").exists():
+            left.append(d)
+            continue
+        meta = read_json(article_dir / "meta.json", {})
+        image_url = image_dir_url(settings, article_dir) if (article_dir / "screenshots").exists() else ""
+        cover = f"{image_url}/screenshots/{COVER_NAME}" if image_url and (article_dir / "screenshots" / COVER_NAME).exists() else ""
+        post = build_post(meta, prepare_body(article_body_from_file(article_dir), image_url), "", image_url, None, cover)
+        res = z.publish(post, d.get("id", ""), d.get("slug", ""))
+        log.info("ZyVOP draft %s -> %s %s", d.get("slug") or d.get("id"), res.status, res.url or res.reason)
+        if not res.success:
+            left.append(d)
+        time.sleep(7)  # ZyVOP: 10 requests a minute
+    write_json(f, left)
 
 
 def variant_budget(settings: dict, platforms: int) -> int:

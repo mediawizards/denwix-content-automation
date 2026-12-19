@@ -440,13 +440,15 @@ class ZyVOP(Platform):
     name, needs = "zyvop", ("ZYVOP_TOKEN",)
     status = "DRAFT"  # settings publishing.syndication.zyvop_status; PUBLISHED also sends ai_review_confirmed
 
-    def frontmatter(self, post: dict, post_id: str = "") -> str:
+    def frontmatter(self, post: dict, post_id: str = "", slug: str = "") -> str:
         q = json.dumps
         lines = [f"title: {q(post['title'][:200])}", f"excerpt: {q(post['description'][:300])}",
                  f"tags: {q([t for t in post['tags'] if t])}", f"status: {self.status}",
                  f"ai_disclosure: ai_generated"]
         if post_id:
             lines.append(f"id: {q(post_id)}")
+        if slug:
+            lines.append(f"slug: {q(slug)}")  # matches an existing ZyVOP article (e.g. a draft) by its slug
         if post.get("canonical"):
             lines.append(f"canonical_url: {q(post['canonical'])}")
         if post.get("cover_url"):
@@ -455,8 +457,8 @@ class ZyVOP(Platform):
             lines.append("ai_review_confirmed: true")
         return "---\n" + "\n".join(lines) + "\n---\n\n"
 
-    def send(self, post: dict, post_id: str = "") -> PublishResult:
-        resp = self.s.post(ZYVOP_API, timeout=TIMEOUT, json={"content": self.frontmatter(post, post_id) + post["markdown"]},
+    def send(self, post: dict, post_id: str = "", slug: str = "") -> PublishResult:
+        resp = self.s.post(ZYVOP_API, timeout=TIMEOUT, json={"content": self.frontmatter(post, post_id, slug) + post["markdown"]},
                            headers={"Authorization": f"Bearer {env('ZYVOP_TOKEN')}", **UA})
         data = (resp.json() or {}) if resp.ok else {}
         if not resp.ok or not data.get("success"):
@@ -478,8 +480,8 @@ class ZyVOP(Platform):
         days = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
         return sum(1 for d in days if d.startswith(today)) < self.per_day
 
-    def publish(self, post: dict) -> PublishResult:
-        res = self.send(post)
+    def publish(self, post: dict, post_id: str = "", slug: str = "") -> PublishResult:
+        res = self.send(post, post_id, slug)
         if res.success and self.status != "DRAFT":
             f = self.log_path()
             days = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
