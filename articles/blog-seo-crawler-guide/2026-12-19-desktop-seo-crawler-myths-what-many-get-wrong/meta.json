@@ -1,0 +1,96 @@
+{
+  "title": "Desktop SEO Crawler Myths: What Many Get Wrong",
+  "subtitle": "Clear up common misunderstandings about site scans, URL scopes, live progress, and page re-audits.",
+  "description": "Learn how a desktop SEO crawler works, avoid common audit mistakes, and explore how to filter data, test single URLs, and audit site structures easily.",
+  "tags": [
+    "SEO",
+    "Technical SEO",
+    "Web Crawling",
+    "Site Audit"
+  ],
+  "tool": "Website Crawler Tools:",
+  "tool_url": "https://denwix.com/blog/seo-crawler-guide/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "desktop SEO crawler",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "desktop SEO crawler",
+    "density": 0.74,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.45639576653471,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.101184047332495,
+    "fog": 9.519523735151177,
+    "smog": 9.844973206169717,
+    "ari": 8.933018732716569,
+    "wps": 13.741573033707866,
+    "spw": 1.553556827473426,
+    "words": 1223,
+    "sentences": 89,
+    "poly_pct": 10.057236304170074,
+    "long": [
+      {
+        "words": 26,
+        "text": "You can consult the complete Website Crawler Tools: walkthrough for a full tour of features, but this guide addresses the biggest assumptions that lead people astray."
+      }
+    ]
+  },
+  "generated_at": "2026-12-19T11:15:51+00:00",
+  "words": 1429,
+  "platform": "wordpress",
+  "variant_of": "articles/blog-seo-crawler-guide/2026-12-19-7-website-crawl-mistakes-and-how-to-avoid-them",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Website Crawler Tools:",
+        "url": "https://denwix.com/blog/seo-crawler-guide/"
+      },
+      {
+        "anchor": "Denwix SEO Crawler:",
+        "url": "https://denwix.com/denwix-seo-crawler/"
+      },
+      {
+        "anchor": "SEO Checker",
+        "url": "https://denwix.com/seo-checker/"
+      },
+      {
+        "anchor": "Website Hosting Checker",
+        "url": "https://denwix.com/hosting-checker/"
+      },
+      {
+        "anchor": "Website Crawler Tools:",
+        "url": "https://denwix.com/blog/seo-crawler-guide/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Website Crawler Tools: on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Website Crawler Tools: guide section on Denwix with the \"How to Crawl a Website: Your First Crawl\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Website Crawler Tools: on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
