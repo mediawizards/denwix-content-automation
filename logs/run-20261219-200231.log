@@ -1,0 +1,95 @@
+2026-12-19T20:02:31Z INFO    [main] Run started (dry_run=False) log=run-20261219-200231.log
+2026-12-19T20:02:47Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-19T20:02:47Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-19T20:02:47Z INFO    [main] Platform articles wait until today's dev.to articles are published (Gemini quota)
+2026-12-19T20:02:47Z INFO    [scheduler] Articles to create this run: 3
+2026-12-19T20:02:48Z INFO    [main] === How Many Words Go in a Paragraph (Ideal Length) | angle: troubleshooting guide for typical problems
+2026-12-19T20:04:08Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T20:04:08Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 4 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T20:06:43Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T20:06:43Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-19T20:06:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-19T20:07:09Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-19T20:08:08Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T20:08:16Z INFO    [screenshots] Saved tool-interface.png (141 KB)
+2026-12-19T20:08:17Z INFO    [screenshots] Saved page-guide.png (207 KB)
+2026-12-19T20:08:18Z INFO    [screenshots] Saved full-page.png (867 KB)
+2026-12-19T20:08:18Z INFO    [cover] Cover image saved (72 KB)
+2026-12-19T20:08:26Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T20:08:27Z INFO    [devto] dev.to confirmed article 5314462 (public)
+2026-12-19T20:08:47Z INFO    [main] === Diff Checker | angle: quick checklist for getting good results
+2026-12-19T20:08:47Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T20:08:59Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-19T20:11:11Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T20:11:11Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 3 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-19T20:12:22Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T20:12:22Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 5 uses)
+2026-12-19T20:14:04Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T20:14:04Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T20:14:05Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-19T20:14:17Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-19T20:14:17Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T20:14:30Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-19T20:14:52Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-19T20:15:22Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-19T20:15:35Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 22s
+2026-12-19T20:15:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 40s
+2026-12-19T20:16:37Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-19T20:17:58Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-19T20:17:58Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T20:18:09Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 2/5 in 22s
+2026-12-19T20:18:31Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 42s
+2026-12-19T20:19:13Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 4/5 in 82s
+2026-12-19T20:20:36Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ClientError 429
+2026-12-19T20:21:32Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 1)
+2026-12-19T20:21:32Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T20:21:32Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T20:21:32Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T20:21:44Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-19T20:21:44Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY); switching to Groq
+2026-12-19T20:21:44Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-19T20:21:44Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-19T20:21:46Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-19T20:21:46Z WARNING [gemini] Readability pass 1 not kept (no better)
+2026-12-19T20:21:46Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T20:21:48Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-19T20:21:49Z WARNING [gemini] Readability pass 2 not kept (no better)
+2026-12-19T20:21:49Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T20:21:58Z INFO    [screenshots] Tool area: input target (-)
+2026-12-19T20:21:58Z INFO    [screenshots] Saved tool-interface.png (84 KB)
+2026-12-19T20:21:59Z INFO    [screenshots] Saved tool-panel.png (102 KB)
+2026-12-19T20:21:59Z INFO    [screenshots] Saved page-guide.png (168 KB)
+2026-12-19T20:22:01Z INFO    [screenshots] Saved full-page.png (1102 KB)
+2026-12-19T20:22:01Z INFO    [cover] Cover image saved (52 KB)
+2026-12-19T20:22:11Z INFO    [checker] Check note: readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-19T20:22:11Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-19T20:22:11Z INFO    [devto] dev.to confirmed article 5314528 (public)
+2026-12-19T20:22:31Z INFO    [main] === JSON Viewer Online | angle: workflow guide: where this tool fits in a bigger task
+2026-12-19T20:22:35Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-19T20:22:35Z WARNING [gemini] Draft 1 needs work: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 3 uses); readability: 4 sentences run past 25 words (max 3)
+2026-12-19T20:22:35Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-19T20:22:36Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-19T20:22:36Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 566 words (minimum 1200)
+2026-12-19T20:22:38Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-19T20:22:38Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; a bit short: 967 words (target 1200-1800)
+2026-12-19T20:22:40Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-19T20:22:40Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings
+2026-12-19T20:22:40Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-19T20:22:42Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-19T20:22:42Z INFO    [gemini] Yoast fix pass 2 worked
+2026-12-19T20:22:50Z INFO    [screenshots] Tool area: button target (Format)
+2026-12-19T20:22:50Z INFO    [screenshots] Saved tool-interface.png (80 KB)
+2026-12-19T20:22:51Z INFO    [screenshots] Saved tool-panel.png (79 KB)
+2026-12-19T20:22:51Z INFO    [screenshots] Saved page-guide.png (188 KB)
+2026-12-19T20:22:53Z INFO    [screenshots] Saved full-page.png (903 KB)
+2026-12-19T20:22:53Z INFO    [cover] Cover image saved (49 KB)
+2026-12-19T20:23:01Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T20:23:01Z INFO    [devto] dev.to confirmed article 5314532 (public)
+2026-12-19T20:23:01Z INFO    [main] Platform articles waiting: 16, this run writes up to 1
+2026-12-19T20:23:01Z INFO    [main] === Own whiz article for JSON Viewer Online | angle: step-by-step beginner tutorial
+2026-12-19T20:23:01Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-19T20:23:01Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-19T20:23:01Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"`max_tokens` must be less than or equal to `4096`, the maximum value for `max_tokens` is less than the `context_window` for); next model
+2026-12-19T20:23:01Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-19T20:23:01Z WARNING [main] Gemini quota is used up; the remaining platform articles wait for the next run
+2026-12-19T20:23:01Z INFO    [main] Run finished: 3/3 articles created

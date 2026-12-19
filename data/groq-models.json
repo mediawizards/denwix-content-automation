@@ -1,0 +1,21 @@
+{
+ "models": {
+  "allam-2-7b": {
+   "fails": 1
+  },
+  "openai/gpt-oss-120b": {
+   "fails": 1,
+   "last_ok": "2026-12-19T20:22:42.303317+00:00",
+   "rest_until": null
+  },
+  "openai/gpt-oss-20b": {
+   "fails": 2,
+   "last_ok": "2026-12-19T20:22:40.341370+00:00",
+   "rest_until": null
+  },
+  "qwen/qwen3.8-27b": {
+   "fails": 1
+  }
+ },
+ "preferred": "openai/gpt-oss-120b"
+}
