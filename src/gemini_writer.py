@@ -200,7 +200,12 @@ class GeminiWriter:
         else:
             key = api_key or os.environ.get("GEMINI_API_KEY")
             if not key:
-                raise GeminiError("GEMINI_API_KEY is not set (add it as a GitHub Actions secret)")
+                from . import groq_writer
+                if not groq_writer.available():
+                    raise GeminiError("GEMINI_API_KEY is not set (add it as a GitHub Actions secret)")
+                log.warning("GEMINI_API_KEY missing: every request goes to Groq")
+                self.client, self._keys, self._backups, self._turn, self._gemini_off = None, [], [], 0, True
+                return
             from google import genai  # imported lazily so tests run without the SDK
 
             self.client = genai.Client(api_key=key)
@@ -254,6 +259,33 @@ class GeminiWriter:
         return names
 
     def _call(self, prompt: str) -> str:
+        """Gemini first; when Gemini fails (all keys out of quota, outage, retired models) Groq answers.
+        Once every Gemini key is spent for this run, later requests go straight to Groq (no 429 waits)."""
+        from . import groq_writer
+        keys = getattr(self, "_keys", None) or []
+        spent = getattr(self, "_spent", set())
+        gemini_dead = getattr(self, "_gemini_off", False) or (keys and all(n in spent for _, n in keys))
+        if not gemini_dead:
+            try:
+                return self._call_gemini(prompt)
+            except GeminiError as exc:
+                if not groq_writer.available():
+                    raise
+                log.warning("Gemini failed (%s); switching to Groq", str(exc)[:120])
+                if keys and all(n in getattr(self, "_spent", set()) for _, n in keys):
+                    self._gemini_off = True
+        elif not groq_writer.available():
+            raise GeminiError("all Gemini keys are out of quota for this run")
+        if not hasattr(self, "_groq"):
+            self._groq = groq_writer.GroqWriter(self.settings)
+        try:
+            text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+        except groq_writer.GroqError as exc:
+            raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+        self.last_model = "groq:" + self._groq.last_model
+        return text
+
+    def _call_gemini(self, prompt: str) -> str:
         keys = getattr(self, "_keys", None)
         if keys and len(keys) > 1:
             return self._call_rotating(prompt, keys)
