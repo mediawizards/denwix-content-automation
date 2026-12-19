@@ -1,0 +1,78 @@
+{
+  "title": "Troubleshooting Words in a Paragraph: How to Fix Flow",
+  "subtitle": "Solve dense text blocks, choppy lines, and pacing issues by matching paragraph size to your format.",
+  "description": "Fix issues with words in a paragraph. Learn how to spot dense text walls, fix choppy drafts, and pick the right length for any project.",
+  "tags": [
+    "writing",
+    "editing",
+    "readability",
+    "formatting"
+  ],
+  "tool": "How Many Words Go in a Paragraph (Ideal Length)",
+  "tool_url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "words in a paragraph",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "words in a paragraph",
+    "density": 0.65,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 62.593773131088994,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.789048679553943,
+    "fog": 10.40266599719795,
+    "smog": 10.557255603519833,
+    "ari": 9.096246871988402,
+    "wps": 13.123711340206185,
+    "spw": 1.5475255302435194,
+    "words": 1273,
+    "sentences": 97,
+    "poly_pct": 12.882953652788688,
+    "long": []
+  },
+  "generated_at": "2026-12-19T20:02:48+00:00",
+  "words": 1503,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "How Many Words Go in a Paragraph (Ideal Length)",
+        "url": "https://denwix.com/blog/how-many-words-in-a-paragraph/"
+      },
+      {
+        "anchor": "Title and Meta Description Length Checker",
+        "url": "https://denwix.com/title-description-length-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) guide section on Denwix with the \"The Right Paragraph Length for Each..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
