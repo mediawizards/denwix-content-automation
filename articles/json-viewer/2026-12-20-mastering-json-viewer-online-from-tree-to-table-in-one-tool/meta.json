@@ -1,0 +1,81 @@
+{
+  "title": "Mastering JSON Viewer Online: From Tree to Table in One Tool",
+  "subtitle": "A practical guide to navigating, editing, and fixing JSON data using Denwix’s free online viewer",
+  "description": "Learn how to use JSON Viewer Online to explore, edit, and validate JSON in tree or table view. Easy steps for developers and non‑developers alike.",
+  "tags": [
+    "JSON",
+    "Viewer",
+    "Online Tool",
+    "Data Editing",
+    "JSON Fixes"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "JSON viewer online",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "JSON viewer online",
+    "density": 0.65,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 67.1244343814081,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.413783321941217,
+    "fog": 7.84483937115516,
+    "smog": 8.72795950557414,
+    "ari": 5.742205058099799,
+    "wps": 10.131578947368421,
+    "spw": 1.5298701298701298,
+    "words": 770,
+    "sentences": 76,
+    "poly_pct": 9.480519480519481,
+    "long": []
+  },
+  "generated_at": "2026-12-19T20:22:31+00:00",
+  "words": 1021,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "a bit short: 966 words (target 1200-1800)"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
