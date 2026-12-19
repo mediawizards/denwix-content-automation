@@ -295,9 +295,9 @@
         },
         "zyvop": {
           "status": "failed",
-          "reason": "JSONDecodeError: Invalid control character at: line 13 column 4283 (char 4821)",
-          "tries": 1,
-          "at": "2026-12-19T02:15:01+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.34%, 6 uses); ",
+          "tries": 2,
+          "at": "2026-12-19T03:58:40+00:00"
         }
       },
       "syndication_old": {
@@ -820,9 +820,9 @@
         },
         "zyvop": {
           "status": "failed",
-          "reason": "JSONDecodeError: Expecting ',' delimiter: line 13 column 3319 (char 3799)",
-          "tries": 1,
-          "at": "2026-12-19T02:32:04+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3",
+          "tries": 2,
+          "at": "2026-12-19T04:00:51+00:00"
         }
       },
       "syndication_old": {
@@ -1000,9 +1000,9 @@
         },
         "zyvop": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 1,
-          "at": "2026-12-19T02:46:07+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 11% of words have 3+ syllables",
+          "tries": 2,
+          "at": "2026-12-19T04:04:54+00:00"
         }
       }
     },
@@ -1883,9 +1883,9 @@
         },
         "zyvop": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.17%, 3 uses)",
-          "tries": 1,
-          "at": "2026-12-19T02:52:03+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.37%, 6 uses); readability: Flesch Reading Ease 51 (Fairly hard",
+          "tries": 2,
+          "at": "2026-12-19T04:11:10+00:00"
         }
       }
     },
@@ -3141,9 +3141,9 @@
         },
         "zyvop": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 6 uses)",
-          "tries": 1,
-          "at": "2026-12-19T02:58:49+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.26%, 4 uses); readability: Flesch Reading Ease 53 (Fairly hard",
+          "tries": 2,
+          "at": "2026-12-19T04:15:40+00:00"
         }
       }
     },
@@ -3486,6 +3486,12 @@
           "path": "articles/webcam-mic-test/2026-12-17-webcam-and-mic-test-quick-checklist-for-clear-calls",
           "tries": 2,
           "at": "2026-12-16T20:03:35+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph",
+          "tries": 1,
+          "at": "2026-12-19T04:22:23+00:00"
         }
       }
     },
@@ -5193,7 +5199,7 @@
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: image file missing: data:...",
-      "retries": 1
+      "retries": 2
     },
     {
       "id": "84931a6ac83c",
