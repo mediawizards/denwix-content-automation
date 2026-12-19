@@ -1,0 +1,86 @@
+{
+  "title": "How Web Developers Use a JSON Viewer to Speed Up Debugging",
+  "subtitle": "Practical ways a JSON viewer helps developers work with API responses and config files",
+  "description": "Learn how web developers can use a free JSON viewer online to explore, edit, and validate JSON quickly, without sign‑up or uploads.",
+  "tags": [
+    "Web Development",
+    "JSON",
+    "Debugging",
+    "API",
+    "Tool"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "JSON viewer",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "JSON viewer",
+    "density": 0.58,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 66.70192356451041,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.229805446155407,
+    "fog": 8.623850171565726,
+    "smog": 9.132860985428156,
+    "ari": 6.991975794864864,
+    "wps": 13.17910447761194,
+    "spw": 1.4983012457531144,
+    "words": 883,
+    "sentences": 67,
+    "poly_pct": 8.380520951302378,
+    "long": [
+      {
+        "words": 29,
+        "text": "When a front‑end developer opens the network panel of a browser and sees a long string of braces, the first instinct is to copy it into a text editor."
+      }
+    ]
+  },
+  "generated_at": "2026-12-19T20:28:08+00:00",
+  "words": 1101,
+  "platform": "whiz",
+  "variant_of": "articles/json-viewer/2026-12-20-mastering-json-viewer-online-from-tree-to-table-in-one-tool",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
