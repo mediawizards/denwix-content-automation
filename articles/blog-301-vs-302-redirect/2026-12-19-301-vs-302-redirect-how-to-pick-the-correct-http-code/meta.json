@@ -1,0 +1,92 @@
+{
+  "title": "301 vs 302 Redirect: How to Pick the Correct HTTP Code",
+  "subtitle": "Discover the technical differences between permanent and temporary server responses and how they impact search indexing and browser caching.",
+  "description": "Understand how a 301 vs 302 redirect affects search indexing and browser caching so you can pick the right HTTP status code every time.",
+  "tags": [
+    "Web Development",
+    "SEO",
+    "HTTP Redirects",
+    "Apache Server"
+  ],
+  "tool": "301 vs. 302 Redirects",
+  "tool_url": "https://denwix.com/blog/301-vs-302-redirect/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "301 vs 302 redirect",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "301 vs 302 redirect",
+    "density": 0.21,
+    "uses": 3,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "generated_at": "2026-12-19T03:08:55+00:00",
+  "words": 1520,
+  "platform": "zyvop",
+  "variant_of": "articles/blog-301-vs-302-redirect/2026-12-15-how-to-use-301-and-302-redirects-in-website-workflows",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "301 vs. 302 Redirects",
+        "url": "https://denwix.com/blog/301-vs-302-redirect/"
+      },
+      {
+        "anchor": ".htaccess Redirect Generator",
+        "url": "https://denwix.com/htaccess-redirect-generator/"
+      },
+      {
+        "anchor": "Redirect Checker",
+        "url": "https://denwix.com/redirect-chain-checker/"
+      },
+      {
+        "anchor": "Redirect www To Non www",
+        "url": "https://denwix.com/www-redirect-generator/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://example.com/alternative-product`.",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://newwebsite.com/$1",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://example.com/alternative-product",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://www.example.com/alternative-page`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "301 vs. 302 Redirects on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "301 vs. 302 Redirects guide section on Denwix with the \"301 and 302 Redirects Side by Side\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "301 vs. 302 Redirects on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
