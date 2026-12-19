@@ -6288,7 +6288,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "14264317d3ee8499",
+          "checked_hash": true
         }
       },
       "urls": {
@@ -6389,7 +6391,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "ad87c21cfdcd0d0d",
+          "checked_hash": true
         }
       },
       "urls": {
@@ -6491,7 +6495,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "c606dbdef79bdaca",
+          "checked_hash": true
         }
       },
       "urls": {
@@ -6499,7 +6505,118 @@
       },
       "publish_reason": null,
       "published_at": "2026-12-19T20:23:01+00:00",
-      "syndication": {}
+      "syndication": {
+        "whiz": {
+          "status": "published",
+          "url": "https://denwix.whiz.pub/how-web-developers-use-a-json-viewer-to-speed-up-debugging",
+          "id": "how-web-developers-use-a-json-viewer-to-speed-up-debugging",
+          "reason": null,
+          "path": "articles/json-viewer/2026-12-20-how-web-developers-use-a-json-viewer-to-speed-up-debugging",
+          "tries": 1,
+          "at": "2026-12-19T20:28:25+00:00"
+        }
+      }
+    },
+    {
+      "id": "214e5db11af2",
+      "tool_url": "https://denwix.com/json-viewer/",
+      "tool_name": "JSON Viewer Online",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T20:28:18+00:00",
+      "published_at": "2026-12-19T20:28:18+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How Web Developers Use a JSON Viewer to Speed Up Debugging",
+      "path": "articles/json-viewer/2026-12-20-how-web-developers-use-a-json-viewer-to-speed-up-debugging",
+      "words": 1101,
+      "screenshots": 4,
+      "tags": [
+        "Web Development",
+        "JSON",
+        "Debugging",
+        "API",
+        "Tool"
+      ],
+      "minhash": [
+        47758248658750394,
+        4440976161611347,
+        1997573358811417,
+        7994843027829987,
+        951371685819927,
+        15556351019813077,
+        6793071490717150,
+        30758425085156499,
+        5571331074356244,
+        18624781418887550,
+        2290575749720514,
+        8942797038062287,
+        7874833497389349,
+        3522936255734261,
+        36601061744777015,
+        35987675717870412,
+        16718627477688152,
+        56447083667303818,
+        41741579200459262,
+        18576098583862469,
+        4000905527311712,
+        12890189572524473,
+        47438943072967502,
+        4315052639575528,
+        38538138998501057,
+        1453884622825041,
+        4724184165193017,
+        21007630660819314,
+        32388126948011743,
+        16744860554334443,
+        22518225201789075,
+        14024744391913421,
+        15747052781108556,
+        13395303240303247,
+        4184315868294369,
+        15534612342518258,
+        26313490673101580,
+        19848388564584486,
+        19846835487090695,
+        3991306352229166,
+        11521437325303579,
+        9377203157371447,
+        1342335531833811,
+        8187995808292793,
+        3624753993251289,
+        5034543230963158,
+        4423654198446428,
+        10004504620752847,
+        11138300554015045,
+        27140547788737400,
+        13163205623945179,
+        3019251833857749,
+        8203974705333568,
+        44663043799159172,
+        5662704318161853,
+        477611551824949,
+        11508296924000376,
+        10623577526209211,
+        22583244963599231,
+        4180737885210786,
+        13991510019654044,
+        3183703594693856,
+        5653890509664162,
+        9817020378219016
+      ],
+      "variant_of": "56e1efdf5a10",
+      "platform": "whiz",
+      "destinations": {
+        "whiz": {
+          "status": "published",
+          "url": "https://denwix.whiz.pub/how-web-developers-use-a-json-viewer-to-speed-up-debugging",
+          "id": "how-web-developers-use-a-json-viewer-to-speed-up-debugging",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "whiz": "https://denwix.whiz.pub/how-web-developers-use-a-json-viewer-to-speed-up-debugging"
+      }
     }
   ],
   "daily_promos": [

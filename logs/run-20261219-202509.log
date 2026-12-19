@@ -1,0 +1,37 @@
+2026-12-19T20:25:09Z INFO    [main] Run started (dry_run=False) log=run-20261219-202509.log
+2026-12-19T20:25:25Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-19T20:25:25Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-19T20:25:25Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/troubleshooting-words-in-a-paragraph-how-to-fix-flow-4fac
+2026-12-19T20:25:25Z WARNING [devto] dev.to PUT -> 429, waiting 1s
+2026-12-19T20:25:26Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/checklist-to-compare-two-texts-for-fast-accurate-edits-3g67
+2026-12-19T20:25:27Z WARNING [devto] dev.to PUT -> 429, waiting 1s
+2026-12-19T20:25:28Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/mastering-json-viewer-online-from-tree-to-table-in-one-tool-1ng4
+2026-12-19T20:25:28Z INFO    [main] Platform articles waiting: 16, this run writes up to 1
+2026-12-19T20:25:28Z INFO    [main] === Own whiz article for JSON Viewer Online | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-19T20:25:28Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T20:25:41Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-19T20:25:41Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T20:25:52Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-19T20:25:52Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T20:26:05Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-19T20:26:39Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T20:26:39Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.26%, 4 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 13% of words have 3+ syllables; readability: 10 sentences run past 25 words (max 3)
+2026-12-19T20:26:39Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T20:26:53Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-19T20:27:15Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-19T20:27:16Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T20:27:28Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-19T20:27:28Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY_5); switching to Groq
+2026-12-19T20:27:29Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-19T20:27:29Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-19T20:27:32Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-19T20:27:32Z WARNING [gemini] Draft 2 needs work: readability: 6 sentences run past 25 words (max 3); a bit short: 1058 words (target 1200-1800)
+2026-12-19T20:27:35Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-19T20:27:35Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.39%, 5 uses); readability: 7 sentences run past 25 words (max 3)
+2026-12-19T20:27:35Z INFO    [gemini] Readability pass 1/2: readability: 6 sentences run past 25 words (max 3)
+2026-12-19T20:28:07Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-19T20:28:08Z INFO    [cover] Cover image saved (49 KB)
+2026-12-19T20:28:15Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-19T20:28:25Z INFO    [main] Own article on whiz: https://denwix.whiz.pub/how-web-developers-use-a-json-viewer-to-speed-up-debugging
+2026-12-19T20:28:45Z INFO    [scheduler] Articles to create this run: 0
+2026-12-19T20:28:45Z INFO    [main] Nothing to do this run
