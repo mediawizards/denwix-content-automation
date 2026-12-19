@@ -1,0 +1,86 @@
+{
+  "title": "7 Website Crawl Mistakes and How to Avoid Them",
+  "subtitle": "Learn how to configure scans, use search filters, and prevent typical audit errors in desktop crawlers.",
+  "description": "Avoid common website crawl mistakes with this practical guide. Learn how to set crawler scope, use search shortcuts, and audit clean data.",
+  "tags": [
+    "SEO Crawling",
+    "Technical SEO",
+    "Website Audit",
+    "Crawler Tools"
+  ],
+  "tool": "Website Crawler Tools:",
+  "tool_url": "https://denwix.com/blog/seo-crawler-guide/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "website crawl mistakes",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "website crawl mistakes",
+    "density": 0.93,
+    "uses": 13,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.14310919822924,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.088790293490739,
+    "fog": 9.518465322183964,
+    "smog": 9.863053277001713,
+    "ari": 9.398782587309391,
+    "wps": 13.51578947368421,
+    "spw": 1.559968847352025,
+    "words": 1284,
+    "sentences": 95,
+    "poly_pct": 10.280373831775702,
+    "long": []
+  },
+  "generated_at": "2026-12-19T09:08:18+00:00",
+  "words": 1539,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Denwix SEO Crawler",
+        "url": "https://denwix.com/denwix-seo-crawler/"
+      },
+      {
+        "anchor": "Website Crawler Tools:",
+        "url": "https://denwix.com/blog/seo-crawler-guide/"
+      },
+      {
+        "anchor": "SEO Checker",
+        "url": "https://denwix.com/seo-checker/"
+      },
+      {
+        "anchor": "Website Hosting Checker",
+        "url": "https://denwix.com/hosting-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Website Crawler Tools: on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Website Crawler Tools: guide section on Denwix with the \"How to Crawl a Website: Your First Crawl\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Website Crawler Tools: on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
