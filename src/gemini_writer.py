@@ -11,7 +11,7 @@ from typing import Any, Callable
 
 from .common import word_count
 from .yoast_check import check as yoast_check, feedback as yoast_feedback
-from .readability_check import feedback as readability_feedback, problems as readability_problems, score as readability_score
+from .readability_check import cfg as readability_cfg, feedback as readability_feedback, problems as readability_problems, score as readability_score
 
 log = logging.getLogger("gemini")
 
@@ -161,8 +161,8 @@ def validate_article(article: dict, settings: dict) -> tuple[list[str], list[str
             hard.append("Yoast SEO: " + yoast_feedback(y))
     rd = readability_score(body, settings)
     article["readability"] = rd
-    if readability_problems(rd, settings):
-        hard.append(readability_feedback(rd, settings))
+    # Readability never blocks: generate() makes up to 5 rewrite passes to fix it, then the best version goes out.
+    soft.extend(readability_problems(rd, settings))
     if not article.get("subtitle"):
         soft.append("missing subtitle")
     words = word_count(body)
@@ -360,12 +360,55 @@ class GeminiWriter:
                 continue
             hard, soft = validate_article(article, self.settings)
             article["quality_warnings"] = soft
-            if not hard and not [s for s in soft if "short" in s or "long" in s or "section" in s]:
-                return article
+            if not hard and not [s for s in soft if not s.startswith("readability:")
+                                 and ("short" in s or "long" in s or "section" in s)]:
+                return self.improve_readability(article)
             if not hard:
                 best = article
             feedback = "; ".join(hard + soft)
             log.warning("Draft %d needs work: %s", attempt, feedback)
         if best is not None:
-            return best
+            return self.improve_readability(best)
         raise GeminiError(f"Article failed quality checks: {feedback}")
+
+    def improve_readability(self, article: dict) -> dict:
+        """Up to `readability.max_attempts` (5) rewrite passes until the Denwix readability score is good.
+        A pass is kept only if it scores higher and breaks nothing else (Yoast, length, sections). If the score is
+        still short after the last pass, the best version is returned anyway: readability never stops a post."""
+        c = readability_cfg(self.settings)
+        tries = int(c.get("max_attempts", 5))
+        best = article
+        base_hard = set(validate_article(dict(best), self.settings)[0])
+        for attempt in range(1, tries + 1):
+            rd = best.get("readability")
+            if not readability_problems(rd, self.settings):
+                return best
+            log.info("Readability pass %d/%d: %s", attempt, tries, "; ".join(readability_problems(rd, self.settings)))
+            prompt = (
+                "Rewrite the markdown article below so it reads more easily. "
+                + readability_feedback(rd, self.settings)
+                + "\nRules: change only wording and sentence length. Keep every heading, table, list, link, "
+                "[[SCREENSHOT_...]] marker, code block and fact exactly as they are. Keep the focus keyphrase "
+                f'"{best.get("focus_keyword", "")}" everywhere it appears, including the first paragraph. '
+                "Keep the same length. Return ONE JSON object: {\"markdown\": \"...\"}.\n\nARTICLE:\n" + best["markdown"])
+            try:
+                body = normalize_article({**best, "markdown": parse_article_json(self._call(prompt)).get("markdown", "")})["markdown"]
+            except (json.JSONDecodeError, GeminiError) as exc:
+                log.warning("Readability pass %d failed: %s", attempt, str(exc)[:150])
+                continue
+            cand = {**best, "markdown": body}
+            hard, soft = validate_article(cand, self.settings)
+            new, old = (cand.get("readability") or {}), (rd or {})
+            better = new.get("ok") and (not old.get("ok") or len(readability_problems(new, self.settings))
+                                        < len(readability_problems(old, self.settings))
+                                        or new.get("ease", 0) > old.get("ease", 0))
+            hard = [h for h in hard if h not in base_hard]  # only problems this pass introduced
+            if hard or not better:
+                log.warning("Readability pass %d not kept (%s)", attempt, "; ".join(hard) or "no better")
+                continue
+            cand["quality_warnings"] = soft
+            best = cand
+        left = readability_problems(best.get("readability"), self.settings)
+        if left:
+            log.warning("Readability still short after %d passes, publishing best version: %s", tries, "; ".join(left))
+        return best

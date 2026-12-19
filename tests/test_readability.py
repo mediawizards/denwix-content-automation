@@ -44,9 +44,38 @@ def test_chopped_text_is_not_good(settings):
 
 
 @needs_node
-def test_hard_draft_goes_back_to_gemini(settings):
-    hard, _ = validate_article({"title": "x", "subtitle": "y", "markdown": HARD * 40}, on(settings))
-    assert any(h.startswith("readability:") for h in hard)
+def test_hard_draft_is_soft_not_blocking(settings):
+    hard, soft = validate_article({"title": "x", "subtitle": "y", "markdown": HARD * 40}, on(settings))
+    assert not any(h.startswith("readability:") for h in hard) and any(x.startswith("readability:") for x in soft)
+
+
+@needs_node
+def test_five_passes_then_publish_best(settings, monkeypatch):
+    import json
+    from src.gemini_writer import GeminiWriter
+    on(settings)
+    calls = []
+
+    class W(GeminiWriter):
+        def __init__(self):
+            self.settings, self.cfg = settings, settings["gemini"]
+
+        def _call(self, prompt):
+            calls.append(prompt)
+            return json.dumps({"markdown": HARD * 40})  # Gemini never manages to fix it
+
+    art = {"title": "x", "subtitle": "y", "focus_keyword": "", "markdown": HARD * 40}
+    validate_article(art, settings)
+    out = W().improve_readability(art)
+    assert len(calls) == 5 and out["markdown"] == art["markdown"]   # tried 5 times, still returned (not raised)
+
+    class Fix(W):
+        def _call(self, prompt):
+            calls.append(prompt)
+            return json.dumps({"markdown": EASY * 60})
+    calls.clear()
+    out = Fix().improve_readability(art)
+    assert out["readability"]["ease"] >= 60 and len(calls) == 1
 
 
 def test_disabled_or_no_node_skips(settings):

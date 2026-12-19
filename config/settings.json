@@ -53,7 +53,8 @@
       "max_avg_sentence_words": 20,
       "long_sentence_words": 25,
       "max_long_sentences": 3,
-      "note": "Scored with denwix.com/readability-score-checker's own text-kit.js (src/readability). Drafts below this are sent back to Gemini with the long sentences to split; the pre-publish checker blocks any that still fail."
+      "max_attempts": 5,
+      "note": "Scored with denwix.com/readability-score-checker's own text-kit.js (src/readability). Below this, Gemini gets up to 5 rewrite passes with the long sentences to split; a pass is kept only if it scores better and Yoast still passes. Owner 2026-12-19: if still short after 5, publish the best version anyway (never blocks)."
     },
     "ai_disclosure": true,
     "ai_disclosure_text": "This article was drafted with AI assistance and is based on the publicly documented features of the tool on Denwix.com.",
