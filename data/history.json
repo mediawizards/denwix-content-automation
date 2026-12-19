@@ -3490,8 +3490,8 @@
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: all Gemini keys are out of quota for this run",
-          "tries": 2,
-          "at": "2026-12-19T04:34:52+00:00"
+          "tries": 3,
+          "at": "2026-12-19T05:16:50+00:00"
         }
       }
     },
@@ -3963,6 +3963,12 @@
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.43%, 6 uses)",
           "tries": 3,
           "at": "2026-12-18T09:15:53+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: all Gemini keys are out of quota for this run",
+          "tries": 2,
+          "at": "2026-12-19T05:24:40+00:00"
         }
       }
     },
@@ -4127,6 +4133,12 @@
           "path": "articles/www-redirect-generator/2026-12-18-canonical-host-redirects-common-setup-mistakes-to-avoid",
           "tries": 1,
           "at": "2026-12-18T09:47:14+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: all Gemini keys are out of quota for this run",
+          "tries": 2,
+          "at": "2026-12-19T05:25:00+00:00"
         }
       }
     },
@@ -4286,6 +4298,12 @@
           "path": "articles/blog-qr-code-with-logo-video/2026-12-18-qr-code-with-logo-mistakes-sizing-contrast-and-formats",
           "tries": 1,
           "at": "2026-12-18T15:16:52+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: all Gemini keys are out of quota for this run",
+          "tries": 2,
+          "at": "2026-12-19T05:25:20+00:00"
         }
       }
     },
@@ -5300,6 +5318,126 @@
       "urls": {
         "zyvop": "https://zyvop.com/301-vs-302-redirect-how-to-pick-the-correct-http-code-uo641"
       }
+    },
+    {
+      "id": "11f50a3c7d07",
+      "tool_url": "https://denwix.com/yaml-validator-formatter/",
+      "tool_name": "YAML Validator Online",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-19T05:08:21+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "format check failed: more than one H1"
+    },
+    {
+      "id": "65065c50de69",
+      "tool_url": "https://denwix.com/blog/content-security-policy/",
+      "tool_name": "Content Security Policy:",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-19T05:15:30+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "44af38a5993c",
+      "tool_url": "https://denwix.com/blog/how-to-make-a-pie-chart-in-google-sheets/",
+      "tool_name": "Google Sheets and the Pie Chart: A Walkthrough",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-19T05:15:50+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "c6b4aa6505d1",
+      "tool_url": "https://denwix.com/uuid-generator/",
+      "tool_name": "UUID Generator",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-19T05:16:10+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "58cea2214fd3",
+      "tool_url": "https://denwix.com/blog/microphone-not-working/",
+      "tool_name": "Microphone Not Working?",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-19T05:16:30+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "aef73faec699",
+      "tool_url": "https://denwix.com/xml-formatter/",
+      "tool_name": "XML Formatter",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-19T05:16:50+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "615924c473dc",
+      "tool_url": "https://denwix.com/blog/meta-description-length/",
+      "tool_name": "Meta Description Length",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T05:20:11+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "c008fb5694ac",
+      "tool_url": "https://denwix.com/meta-tag-generator/",
+      "tool_name": "Meta Tag Generator",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-19T05:23:20+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "9829bb4568a3",
+      "tool_url": "https://denwix.com/blog/markdown-cheat-sheet/",
+      "tool_name": "Markdown Cheat Sheet",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-19T05:23:40+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "6703828c78c0",
+      "tool_url": "https://denwix.com/email-extractor/",
+      "tool_name": "Email Extractor",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-19T05:24:00+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "c2dc96524187",
+      "tool_url": "https://denwix.com/pie-chart-maker/",
+      "tool_name": "Pie Chart Maker",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-19T05:24:20+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "fccf6e5f70cd",
+      "tool_url": "https://denwix.com/blog/ssl-certificate-expired/",
+      "tool_name": "SSL Certificate Expired?",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T05:24:40+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
     }
   ],
   "daily_promos": [
