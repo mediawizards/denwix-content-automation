@@ -1,0 +1,82 @@
+{
+  "title": "Reverse Text Generator Guide: Flip Text Cleanly",
+  "subtitle": "Learn how to flip lines, words, and letters in your text workflow without breaking emojis or accents.",
+  "description": "Use a free reverse text generator to flip words, lines, or letters. Keep emojis and accents intact while testing your text workflow.",
+  "tags": [
+    "Text Tools",
+    "Content Formatting",
+    "Unicode",
+    "Writing Workflow"
+  ],
+  "tool": "Reverse Text Generator",
+  "tool_url": "https://denwix.com/reverse-text-generator/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "reverse text generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "reverse text generator",
+    "density": 0.79,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.398288894041286,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.3845985006569315,
+    "fog": 9.507288043898292,
+    "smog": 9.918094363945531,
+    "ari": 7.706371435195919,
+    "wps": 11.947368421052632,
+    "spw": 1.552129221732746,
+    "words": 1362,
+    "sentences": 114,
+    "poly_pct": 11.820851688693098,
+    "long": []
+  },
+  "generated_at": "2026-12-19T09:15:57+00:00",
+  "words": 1639,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Reverse Text Generator",
+        "url": "https://denwix.com/reverse-text-generator/"
+      },
+      {
+        "anchor": "Small Text Generator",
+        "url": "https://denwix.com/small-text-generator/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Reverse Text Generator tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Reverse Text Generator working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Reverse Text Generator guide section on Denwix with the \"A Quick Walkthrough of the Reverse Text Generator\" heading..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Reverse Text Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
