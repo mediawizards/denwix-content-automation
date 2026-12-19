@@ -152,3 +152,18 @@ def test_keys_take_turns_and_quota_switches_at_once(settings):
 def test_raw_newline_inside_json_string_is_accepted():
     from src.gemini_writer import parse_article_json
     assert parse_article_json('{"title": "a", "markdown": "line one\nline two\tend"}')["markdown"].startswith("line one")
+
+
+def test_yoast_fix_pass_rescues_keyphrase_misses(settings):
+    import json as _j
+    from src import gemini_writer as gw
+    gaps = iter([{"gaps": ["keyphrase_in_first_paragraph"]}, {"gaps": []}])
+    w = writer(settings, [_j.dumps({"markdown": "fixed body"})])
+    orig_check, orig_val = gw.yoast_check, gw.validate_article
+    gw.yoast_check = lambda *a: next(gaps)
+    gw.validate_article = lambda art, s: ([], [])
+    try:
+        out = w.fix_yoast({"title": "t", "focus_keyword": "k", "meta_description": "", "markdown": "old"})
+    finally:
+        gw.yoast_check, gw.validate_article = orig_check, orig_val
+    assert out["markdown"] == "fixed body"

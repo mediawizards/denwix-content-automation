@@ -349,6 +349,7 @@ class GeminiWriter:
         intro = self.rng.choice(styles)
         feedback = ""
         best: dict | None = None
+        near: dict | None = None
         attempts = int(self.cfg.get("max_quality_attempts", 2))
         for attempt in range(1, attempts + 1):
             raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
@@ -365,11 +366,45 @@ class GeminiWriter:
                 return self.improve_readability(article)
             if not hard:
                 best = article
+            elif all(h.startswith("Yoast SEO:") for h in hard):
+                near = article  # everything else is fine: a targeted keyphrase pass can rescue it
             feedback = "; ".join(hard + soft)
             log.warning("Draft %d needs work: %s", attempt, feedback)
+        if best is None and near is not None:
+            best = self.fix_yoast(near)
         if best is not None:
             return self.improve_readability(best)
         raise GeminiError(f"Article failed quality checks: {feedback}")
+
+    def fix_yoast(self, article: dict, tries: int = 3) -> dict | None:
+        """Targeted passes that only place the focus keyphrase where Yoast wants it (first paragraph, headings,
+        density), keeping the rest of the article. Returns the fixed article, or None if it still fails."""
+        kw = article.get("focus_keyword", "")
+        for attempt in range(1, tries + 1):
+            y = yoast_check(kw, article.get("title", ""), article.get("meta_description", ""), article["markdown"])
+            if not y["gaps"]:
+                return article
+            prompt = (f'Edit the markdown article below so the focus keyphrase "{kw}" passes these Yoast SEO checks: '
+                      + yoast_feedback(y) + ". Work the keyphrase in naturally (put it in the first sentence of the "
+                      "first paragraph, in two '## ' headings, and in body paragraphs until it appears often enough). "
+                      "Keep every other heading, table, list, link, [[SCREENSHOT_...]] marker, code block and fact. "
+                      "Use short, plain sentences. Return ONE JSON object: {\"markdown\": \"...\"}.\n\nARTICLE:\n"
+                      + article["markdown"])
+            try:
+                body = normalize_article({**article, "markdown": parse_article_json(self._call(prompt)).get("markdown", "")})["markdown"]
+            except (json.JSONDecodeError, GeminiError) as exc:
+                log.warning("Yoast fix pass %d failed: %s", attempt, str(exc)[:150])
+                continue
+            cand = {**article, "markdown": body}
+            hard, soft = validate_article(cand, self.settings)
+            if not hard:
+                cand["quality_warnings"] = soft
+                log.info("Yoast fix pass %d worked", attempt)
+                return cand
+            log.warning("Yoast fix pass %d: still %s", attempt, "; ".join(hard)[:200])
+            if all(h.startswith("Yoast SEO:") for h in hard):
+                article = cand
+        return None
 
     def improve_readability(self, article: dict) -> dict:
         """Up to `readability.max_attempts` (5) rewrite passes until the Denwix readability score is good.
