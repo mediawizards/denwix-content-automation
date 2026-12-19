@@ -428,6 +428,46 @@ class Hashnode(Platform):
         return PublishResult(True, "published", url=p.get("url"), post_id=post_id)
 
 
+# ---------------------------------------------------------------- ZyVOP
+ZYVOP_API = "https://zyvop.com/api/v1/articles"
+
+
+class ZyVOP(Platform):
+    """zyvop.com REST API: one POST with Markdown + YAML frontmatter; the same POST with `id` updates."""
+    name, needs = "zyvop", ("ZYVOP_TOKEN",)
+    status = "DRAFT"  # settings publishing.syndication.zyvop_status; PUBLISHED also sends ai_review_confirmed
+
+    def frontmatter(self, post: dict, post_id: str = "") -> str:
+        q = json.dumps
+        lines = [f"title: {q(post['title'][:200])}", f"excerpt: {q(post['description'][:300])}",
+                 f"tags: {q([t for t in post['tags'] if t])}", f"status: {self.status}",
+                 f"ai_disclosure: ai_generated"]
+        if post_id:
+            lines.append(f"id: {q(post_id)}")
+        if post.get("canonical"):
+            lines.append(f"canonical_url: {q(post['canonical'])}")
+        if post.get("cover_url"):
+            lines.append(f"cover_image: {q(post['cover_url'])}")
+        if self.status != "DRAFT":
+            lines.append("ai_review_confirmed: true")
+        return "---\n" + "\n".join(lines) + "\n---\n\n"
+
+    def send(self, post: dict, post_id: str = "") -> PublishResult:
+        resp = self.s.post(ZYVOP_API, timeout=TIMEOUT, json={"content": self.frontmatter(post, post_id) + post["markdown"]},
+                           headers={"Authorization": f"Bearer {env('ZYVOP_TOKEN')}", **UA})
+        data = (resp.json() or {}) if resp.ok else {}
+        if not resp.ok or not data.get("success"):
+            return fail(resp, "zyvop")
+        d = data.get("data") or {}
+        return PublishResult(True, "published", url=d.get("url"), post_id=str(d.get("id") or post_id))
+
+    def publish(self, post: dict) -> PublishResult:
+        return self.send(post)
+
+    def update(self, post_id: str, post: dict) -> PublishResult:
+        return self.send(post, post_id)
+
+
 # ---------------------------------------------------------------- Netlify (own static blog)
 NETLIFY_API = "https://api.netlify.com/api/v1"
 
@@ -743,14 +783,16 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, Netlify, Mastodon, Bluesky]
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Netlify, Mastodon, Bluesky]
 SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID", "MASTODON_TOKEN", "MASTODON_API_KEY", "MASTODON_INSTANCE",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})
 
 
 def enabled_platforms(settings: dict, session: requests.Session | None = None) -> list[Platform]:
-    off = set(settings["publishing"].get("syndication", {}).get("disabled", []))
+    syn = settings["publishing"].get("syndication", {})
+    off = set(syn.get("disabled", []))
+    ZyVOP.status = str(syn.get("zyvop_status", "DRAFT")).upper()
     only = {x.strip() for x in env("ONLY_PLATFORMS").split(",") if x.strip()}  # one-off test runs
     return [p for cls in PLATFORMS if cls.name not in off and (not only or cls.name in only)
             and (p := cls(session)).available()]

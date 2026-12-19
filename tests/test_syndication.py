@@ -279,3 +279,23 @@ def test_netlify_creates_site_and_deploys_zip(monkeypatch, tmp_path):
     names = zipfile.ZipFile(io.BytesIO(s.calls[1][1]["data"])).namelist()
     assert "index.html" in names and "how-to-convert-images/index.html" in names and "sitemap.xml" in names
     assert s.calls[1][1]["headers"]["Content-Type"] == "application/zip"
+
+
+def test_zyvop_publish_and_update(monkeypatch):
+    monkeypatch.setenv("ZYVOP_TOKEN", "zv_k")
+    ok = {"success": True, "action": "created", "data": {"id": "z1", "slug": "a", "status": "DRAFT", "url": "https://zyvop.com/u/a"}}
+    s = Session([FakeResponse(200, json_data=ok), FakeResponse(200, json_data=ok)])
+    p = sy.ZyVOP(s)
+    p.status = "DRAFT"
+    res = p.publish(post())
+    url, kw = s.calls[0]
+    content = kw["json"]["content"]
+    assert res.success and res.post_id == "z1" and res.url == "https://zyvop.com/u/a"
+    assert url == sy.ZYVOP_API and kw["headers"]["Authorization"] == "Bearer zv_k"
+    assert content.startswith("---\ntitle: ") and "ai_disclosure: ai_generated" in content
+    assert "canonical_url: \"https://dev.to/denwix/x\"" in content and "ai_review_confirmed" not in content
+    p.status = "PUBLISHED"
+    p.update("z1", post())
+    c2 = s.calls[1][1]["json"]["content"]
+    assert 'id: "z1"' in c2 and "ai_review_confirmed: true" in c2 and "status: PUBLISHED" in c2
+    assert not sy.ZyVOP(Session([FakeResponse(401, text="bad token")])).publish(post()).success

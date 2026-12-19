@@ -129,6 +129,8 @@
       "disabled": ["paragraph", "hashnode"],
       "disabled_note": "paragraph: free plan returns 403 on publish (needs paid Launch plan). hashnode: API answers 'Publication does not have an active Pro plan' and gql.hashnode.com returns non-JSON.",
       "max_new_articles_per_run": 6,
+      "zyvop_status": "DRAFT",
+      "zyvop_note": "DRAFT = saved on zyvop.com for the owner to publish. PUBLISHED = goes live at once with ai_disclosure ai_generated + ai_review_confirmed true (ZyVOP docs: confirms human review).",
       "note": "Full-article platforms each get their own Gemini-written article (different angle) that passes the originality and pre-publish checks; Mastodon/Bluesky get a link post to the dev.to article."
     }
   },
