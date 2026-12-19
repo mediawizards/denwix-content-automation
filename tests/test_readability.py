@@ -51,7 +51,7 @@ def test_hard_draft_is_soft_not_blocking(settings):
 
 
 @needs_node
-def test_five_passes_then_publish_best(settings, monkeypatch):
+def test_two_passes_then_publish_best(settings, monkeypatch):
     import json
     from src.gemini_writer import GeminiWriter
     on(settings)
@@ -68,7 +68,7 @@ def test_five_passes_then_publish_best(settings, monkeypatch):
     art = {"title": "x", "subtitle": "y", "focus_keyword": "", "markdown": HARD * 40}
     validate_article(art, settings)
     out = W().improve_readability(art)
-    assert len(calls) == 5 and out["markdown"] == art["markdown"]   # tried 5 times, still returned (not raised)
+    assert len(calls) == 2 and out["markdown"] == art["markdown"]   # tried 2 times, still returned (not raised)
 
     class Fix(W):
         def _call(self, prompt):

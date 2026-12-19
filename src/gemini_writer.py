@@ -204,9 +204,9 @@ class GeminiWriter:
             from google import genai  # imported lazily so tests run without the SDK
 
             self.client = genai.Client(api_key=key)
-            # Optional backup keys (secrets GEMINI_API_KEY_2, _3): used in order when the current key is out of quota.
+            # Optional backup keys (secrets GEMINI_API_KEY_2 .. _9): used in order when the current key is out of quota.
             self._backups = []
-            for name in ("GEMINI_API_KEY_2", "GEMINI_API_KEY_3"):
+            for name in [f"GEMINI_API_KEY_{i}" for i in range(2, 10)]:
                 k = os.environ.get(name, "")
                 if k and k != key and all(k != n for n, _ in self._backups):
                     self._backups.append((k, name))
@@ -407,11 +407,11 @@ class GeminiWriter:
         return None
 
     def improve_readability(self, article: dict) -> dict:
-        """Up to `readability.max_attempts` (5) rewrite passes until the Denwix readability score is good.
+        """Up to `readability.max_attempts` (2) rewrite passes until the Denwix readability score is good.
         A pass is kept only if it scores higher and breaks nothing else (Yoast, length, sections). If the score is
         still short after the last pass, the best version is returned anyway: readability never stops a post."""
         c = readability_cfg(self.settings)
-        tries = int(c.get("max_attempts", 5))
+        tries = int(c.get("max_attempts", 2))
         best = article
         base_hard = set(validate_article(dict(best), self.settings)[0])
         for attempt in range(1, tries + 1):

@@ -12,7 +12,7 @@ from pathlib import Path
 
 SCRIPT = Path(__file__).parent / "readability" / "score.mjs"
 DEFAULTS = {"enabled": True, "min_ease": 60, "max_ease": 90, "max_avg_sentence_words": 20,
-            "long_sentence_words": 25, "max_long_sentences": 3, "max_attempts": 5}
+            "long_sentence_words": 25, "max_long_sentences": 3, "max_attempts": 2}
 
 
 def cfg(settings: dict) -> dict:

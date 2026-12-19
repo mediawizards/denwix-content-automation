@@ -85,3 +85,17 @@ def test_each_platform_gets_its_own_new_article(settings, tmp_path, monkeypatch)
     # next run: already done, nothing new is written
     m.cross_post_recent(settings, history, tools_db, Links(), Detector(), lambda: writer)
     assert writer.calls == 1
+
+
+def test_variant_budget_from_quota(settings, monkeypatch):
+    for i in ["GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{n}" for n in range(2, 10)]:
+        monkeypatch.delenv(i, raising=False)
+    for i in ["GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3", "GEMINI_API_KEY_4", "GEMINI_API_KEY_5"]:
+        monkeypatch.setenv(i, "k")
+    settings["publishing"]["syndication"]["max_new_articles_per_run"] = "auto"
+    settings["gemini"].update(requests_per_key_per_day=20, requests_per_article=5)
+    settings["articles"]["per_day_max"] = 3
+    settings["schedule"]["runs_per_day"] = 3
+    assert m.variant_budget(settings, 5) == 5      # 15 platform articles a day over 3 runs
+    settings["publishing"]["syndication"]["max_new_articles_per_run"] = 2
+    assert m.variant_budget(settings, 5) == 2

@@ -395,11 +395,12 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
         return
     link_only = [p for p in platforms if not p.full_article]
     full = [p for p in platforms if p.full_article]
-    budget = settings["publishing"].get("syndication", {}).get("max_new_articles_per_run", 6)
+    budget = variant_budget(settings, len(full))
     a = settings["articles"]
     disclosure = a.get("ai_disclosure_text") if a.get("ai_disclosure", True) else None
     now = local_now(settings)
-    for entry in list(history.get("articles", [])):
+    pending: dict[str, list] = {p.name: [] for p in full}
+    for entry in reversed(list(history.get("articles", []))):  # newest first
         dev = (entry.get("destinations") or {}).get("devto") or {}
         when = parse_iso(entry.get("published_at") or entry.get("created_at"))
         if (entry.get("status") != "published" or entry.get("variant_of") or not dev.get("url")
@@ -416,23 +417,52 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
             syndicate(entry, build_post(meta, body, dev["url"], image_url, disclosure, cover), link_only)
         if not full or not variants or tools_db is None or get_writer is None:
             continue
-        done = entry.setdefault("syndication", {})
         for platform in full:
-            rec = done.get(platform.name, {})
-            if rec.get("status") == "published" or rec.get("tries", 0) >= 3:
-                continue
-            if budget <= 0:
-                return
-            budget -= 1
-            try:
-                writer = get_writer()
-                new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
-                                      disclosure)
-            except Exception as exc:  # noqa: BLE001
-                log.exception("Own article for %s failed", platform.name)
-                new = {"status": "failed", "reason": f"{exc.__class__.__name__}: {str(exc)[:200]}"}
-            done[platform.name] = {**new, "tries": rec.get("tries", 0) + 1, "at": utc_now_iso()}
-            time.sleep(settings["gemini"].get("request_spacing_seconds", 20))
+            rec = (entry.get("syndication") or {}).get(platform.name, {})
+            if rec.get("status") != "published" and rec.get("tries", 0) < 3:
+                pending[platform.name].append((entry, meta, platform))
+    # Round-robin: one article per platform in turn, so every platform gets its share of the run's budget.
+    jobs = []
+    while any(pending.values()):
+        for name in list(pending):
+            if pending[name]:
+                jobs.append(pending[name].pop(0))
+    if jobs:
+        log.info("Platform articles waiting: %d, this run writes up to %d", len(jobs), budget)
+    for entry, meta, platform in jobs[:budget]:
+        done = entry.setdefault("syndication", {})
+        rec = done.get(platform.name, {})
+        try:
+            writer = get_writer()
+            new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+                                  disclosure)
+        except Exception as exc:  # noqa: BLE001
+            if "out of quota" in str(exc):
+                log.warning("Gemini quota is used up; the remaining platform articles wait for the next run")
+                return  # not counted as a try: quota is no fault of the article
+            log.exception("Own article for %s failed", platform.name)
+            new = {"status": "failed", "reason": f"{exc.__class__.__name__}: {str(exc)[:200]}"}
+        done[platform.name] = {**new, "tries": rec.get("tries", 0) + 1, "at": utc_now_iso()}
+        time.sleep(settings["gemini"].get("request_spacing_seconds", 20))
+
+
+def variant_budget(settings: dict, platforms: int) -> int:
+    """How many platform articles one run may write, worked out from the Gemini quota.
+
+    Daily requests = keys x requests_per_key_per_day. Today's dev.to articles come first; what is left is
+    shared by the runs of the day. A number in max_new_articles_per_run overrides this."""
+    syn = settings["publishing"].get("syndication", {})
+    fixed = syn.get("max_new_articles_per_run", "auto")
+    if isinstance(fixed, int):
+        return fixed
+    g = settings["gemini"]
+    keys = sum(1 for n in ["GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{i}" for i in range(2, 10)] if os.environ.get(n))
+    per_article = max(1, int(g.get("requests_per_article", 5)))
+    articles_per_day = max(1, keys) * int(g.get("requests_per_key_per_day", 20)) // per_article
+    devto = int(settings["articles"].get("per_day_max", 3))
+    runs = max(1, int(settings["schedule"].get("runs_per_day", 3)))
+    need = devto * platforms  # every platform gets one article per dev.to article
+    return max(1, -(-min(need, max(0, articles_per_day - devto)) // runs))
 
 
 def publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history, disclosure) -> dict:

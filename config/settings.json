@@ -53,7 +53,7 @@
       "max_avg_sentence_words": 20,
       "long_sentence_words": 25,
       "max_long_sentences": 3,
-      "max_attempts": 5,
+      "max_attempts": 2,
       "note": "Scored with denwix.com/readability-score-checker's own text-kit.js (src/readability). Below this, Gemini gets up to 5 rewrite passes with the long sentences to split; a pass is kept only if it scores better and Yoast still passes. Owner 2026-12-19: if still short after 5, publish the best version anyway (never blocks)."
     },
     "ai_disclosure": true,
@@ -86,6 +86,8 @@
     "initial_backoff_seconds": 10,
     "max_backoff_seconds": 120,
     "request_spacing_seconds": 20,
+    "requests_per_key_per_day": 20,
+    "requests_per_article": 5,
     "max_quality_attempts": 3
   },
   "screenshots": {
@@ -138,7 +140,8 @@
     "syndication": {
       "disabled": ["paragraph", "hashnode"],
       "disabled_note": "paragraph: free plan returns 403 on publish (needs paid Launch plan). hashnode: API answers 'Publication does not have an active Pro plan' and gql.hashnode.com returns non-JSON.",
-      "max_new_articles_per_run": 6,
+      "max_new_articles_per_run": "auto",
+      "budget_note": "auto = (keys x gemini.requests_per_key_per_day / requests_per_article - dev.to articles) / schedule.runs_per_day, capped at what the platforms need. A number fixes it.",
       "zyvop_status": "DRAFT",
       "zyvop_note": "DRAFT = saved on zyvop.com for the owner to publish. PUBLISHED = goes live at once with ai_disclosure ai_generated + ai_review_confirmed true (ZyVOP docs: confirms human review).",
       "note": "Full-article platforms each get their own Gemini-written article (different angle) that passes the originality and pre-publish checks; Mastodon/Bluesky get a link post to the dev.to article."
@@ -146,6 +149,7 @@
   },
   "schedule": {
     "timezone": "Asia/Karachi",
+    "runs_per_day": 3,
     "daily_time": "10:00",
     "cron_utc": "7 5 * * *",
     "note": "GitHub cron runs in UTC. 10:00 Asia/Karachi (UTC+5) = 05:00 UTC. If you change daily_time, also change the cron line in .github/workflows/daily-publisher.yml."
