@@ -492,6 +492,55 @@ class ZyVOP(Platform):
         return self.send(post, post_id)
 
 
+# ---------------------------------------------------------------- Whiz
+WHIZ_API = "https://api.whiz.pub/v1/posts"
+
+
+class Whiz(Platform):
+    """whiz.pub REST API: POST /v1/posts is an upsert by slug (Markdown content), so an update is the same POST."""
+    name, needs = "whiz", ("WHIZ_API_KEY",)
+    per_day = 1  # owner 2026-12-20: 1 post a day
+
+    @staticmethod
+    def slugify(title: str) -> str:
+        return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", title.lower())).strip("-")[:90] or "post"
+
+    @staticmethod
+    def log_path():
+        from .common import DATA_DIR
+        return DATA_DIR / "whiz-published.json"
+
+    def can_post_today(self) -> bool:
+        f, today = self.log_path(), datetime.now(timezone.utc).date().isoformat()
+        days = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+        return sum(1 for d in days if d.startswith(today)) < self.per_day
+
+    def send(self, post: dict, slug: str = "") -> PublishResult:
+        slug = slug or self.slugify(post["title"])
+        body = {"title": post["title"][:200], "slug": slug, "content": post["markdown"][:100000],
+                "summary": post["description"][:500], "tags": [t[:50] for t in post["tags"] if t][:10],
+                "status": "published", "post_type": "post"}
+        if post.get("cover_url", "").startswith("https://"):
+            body["featured_image"] = post["cover_url"]
+        resp = self.s.post(WHIZ_API, timeout=TIMEOUT, json=body,
+                           headers={"Authorization": f"Bearer {env('WHIZ_API_KEY')}", **UA})
+        if not resp.ok:
+            return fail(resp, "whiz")
+        d = resp.json() or {}
+        return PublishResult(True, "published", url=d.get("url"), post_id=str(d.get("slug") or slug))
+
+    def publish(self, post: dict) -> PublishResult:
+        res = self.send(post)
+        if res.success:
+            f = self.log_path()
+            days = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+            f.write_text(json.dumps((days + [datetime.now(timezone.utc).isoformat()])[-50:], indent=1), encoding="utf-8")
+        return res
+
+    def update(self, post_id: str, post: dict) -> PublishResult:
+        return self.send(post, post_id)
+
+
 # ---------------------------------------------------------------- Netlify (own static blog)
 NETLIFY_API = "https://api.netlify.com/api/v1"
 
@@ -846,7 +895,7 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Netlify, Mastodon, Bluesky]
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Netlify, Mastodon, Bluesky]
 SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID", "MASTODON_TOKEN", "MASTODON_API_KEY", "MASTODON_INSTANCE",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})
