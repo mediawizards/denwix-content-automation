@@ -197,7 +197,7 @@ def process_one(settings, tool, angle, writer, links, detector, capture, publish
 
         meta = {"title": article["title"], "subtitle": article["subtitle"], "description": article["meta_description"],
                 "tags": article["tags"], "tool": name, "tool_url": tool["url"], "angle": angle,
-                "focus_keyword": article.get("focus_keyword", ""), "yoast": article.get("yoast"),
+                "focus_keyword": article.get("focus_keyword", ""), "yoast": article.get("yoast"), "readability": article.get("readability"),
                 "generated_at": entry["created_at"], "words": word_count(body), "model": getattr(writer, "last_model", settings["gemini"]["model"])}
         article_md = ab.build_article_md(article, body, meta)
         a = settings["articles"]
@@ -461,7 +461,7 @@ def publish_variant(settings, entry, meta, platform, tools_db, links, detector, 
                    new_dir / "screenshots" / COVER_NAME)
     vmeta = {"title": article["title"], "subtitle": article["subtitle"], "description": article["meta_description"],
              "tags": article["tags"], "tool": tool["name"], "tool_url": tool["url"], "angle": angle,
-             "focus_keyword": article.get("focus_keyword", ""), "yoast": article.get("yoast"),
+             "focus_keyword": article.get("focus_keyword", ""), "yoast": article.get("yoast"), "readability": article.get("readability"),
              "generated_at": utc_now_iso(), "words": word_count(body), "platform": platform.name,
              "variant_of": entry.get("path"), "model": getattr(writer, "last_model", ""),
              "links": link_report, "screenshots": meta.get("screenshots", [])}

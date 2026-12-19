@@ -11,6 +11,7 @@ from typing import Any, Callable
 
 from .common import word_count
 from .yoast_check import check as yoast_check, feedback as yoast_feedback
+from .readability_check import feedback as readability_feedback, problems as readability_problems, score as readability_score
 
 log = logging.getLogger("gemini")
 
@@ -88,6 +89,9 @@ STRUCTURE of "markdown" (it must read like a polished, professional publication)
   [[SCREENSHOT_GUIDE]] in a later section about tips or explanation.
 - A "## Frequently Asked Questions" section with 3-5 questions as "### " headings, answered only from the facts.
 - End with a conclusion section ("## Conclusion" or a natural equivalent such as "## Final Thoughts").
+- READABILITY (checked with the Denwix Readability Score Checker, must pass): Flesch Reading Ease 60-90.
+  Average sentence 12-18 words, no sentence over 25 words, plain everyday words (prefer "use" over "utilize",
+  "help" over "facilitate"). Mix short and medium sentences; never chop everything into tiny fragments.
 - Avoid these phrases: {', '.join(BANNED_PHRASES)}.
 - YOAST SEO (all must pass): pick ONE focus keyphrase of 2-4 words that people search for. Use it in the title,
   in the meta description, in the FIRST paragraph, and in at least two "## " headings; use it naturally 3+ times
@@ -154,6 +158,10 @@ def validate_article(article: dict, settings: dict) -> tuple[list[str], list[str
         article["yoast"] = y
         if y["gaps"]:
             hard.append("Yoast SEO: " + yoast_feedback(y))
+    rd = readability_score(body, settings)
+    article["readability"] = rd
+    if readability_problems(rd, settings):
+        hard.append(readability_feedback(rd, settings))
     if not article.get("subtitle"):
         soft.append("missing subtitle")
     words = word_count(body)

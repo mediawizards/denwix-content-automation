@@ -18,6 +18,7 @@ def settings():
     s["site"]["crawl_delay_seconds"] = 0
     s["gemini"]["request_spacing_seconds"] = 0
     s["publishing"]["medium"]["enabled"] = True  # module tests; production setting may be off
+    s["articles"]["readability"]["enabled"] = False  # canned test articles; tests/test_readability.py covers it
     return s
 
 

@@ -46,6 +46,15 @@
     "language": "English",
     "max_links_per_article": 5,
     "related_tools_per_article": 3,
+    "readability": {
+      "enabled": true,
+      "min_ease": 60,
+      "max_ease": 90,
+      "max_avg_sentence_words": 20,
+      "long_sentence_words": 25,
+      "max_long_sentences": 3,
+      "note": "Scored with denwix.com/readability-score-checker's own text-kit.js (src/readability). Drafts below this are sent back to Gemini with the long sentences to split; the pre-publish checker blocks any that still fail."
+    },
     "ai_disclosure": true,
     "ai_disclosure_text": "This article was drafted with AI assistance and is based on the publicly documented features of the tool on Denwix.com.",
     "angles": [

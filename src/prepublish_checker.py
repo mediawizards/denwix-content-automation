@@ -14,6 +14,7 @@ from urllib.parse import urlparse
 
 import requests
 
+from .readability_check import problems as readability_problems, score as readability_score
 from .common import word_count
 from .duplicate_detector import title_similarity
 
@@ -134,6 +135,13 @@ def check_article(*, settings: dict, title: str, description: str, tags: list[st
         r.warnings.append("no conclusion section")
     if not re.search(r"^\|.*\|\s*\n\|\s*:?-{3,}", body, re.M):
         r.warnings.append("no table")
+    # Readability: same score as denwix.com/readability-score-checker, must be good to publish
+    rd = readability_score(body, settings)
+    if rd is None:
+        r.warnings.append("readability not checked (node missing)")
+    else:
+        r.checked.append(f"readability {rd.get('ease', 0):.0f}")
+        r.errors.extend(readability_problems(rd, settings))
     if re.search(r"^#\s", body, re.M):
         r.errors.append("body contains an H1")
     if body.count("```") % 2:
