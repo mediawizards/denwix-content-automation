@@ -3949,13 +3949,13 @@
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 6 uses)",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-17T11:48:50+00:00"
         },
         "tumblr": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-17T12:06:27+00:00"
         },
         "netlify": {
@@ -5125,7 +5125,7 @@
       "tool_name": "Image To Base64 Converter",
       "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
       "created_at": "2026-12-18T21:26:10+00:00",
-      "status": "check_failed",
+      "status": "published",
       "dry_run": false,
       "title": "Using an Image to Base64 Converter in Web Development",
       "path": "articles/image-to-base64-converter/2026-12-19-using-an-image-to-base64-converter-in-web-development",
@@ -5206,19 +5206,42 @@
       ],
       "destinations": {
         "devto": {
-          "status": "check_failed",
-          "url": null,
-          "id": null,
-          "reason": "pre-publish check failed: image file missing: data:...",
-          "publish_status": null,
+          "status": "published",
+          "url": "https://dev.to/denwix/using-an-image-to-base64-converter-in-web-development-ned",
+          "id": "5312520",
+          "reason": null,
+          "publish_status": "public",
           "images": false,
-          "check_ok": false
+          "check_ok": true
         }
       },
-      "urls": {},
-      "publish_reason": "devto: pre-publish check failed: image file missing: data:...",
-      "retries": 2,
-      "retry_at": "2026-12-19T11:56:41+00:00"
+      "urls": {
+        "devto": "https://dev.to/denwix/using-an-image-to-base64-converter-in-web-development-ned"
+      },
+      "publish_reason": null,
+      "retries": 3,
+      "retry_at": "2026-12-19T14:08:30+00:00",
+      "published_at": "2026-12-19T14:08:35+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117813367073214128",
+          "id": "117813367073214128",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-19T14:08:37.208399+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n4zoomzydt2m",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n4zoomzydt2m",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-19T14:08:37.590452+00:00",
+          "style": 4
+        }
+      }
     },
     {
       "id": "84931a6ac83c",
@@ -5563,9 +5586,15 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.34%, 5 uses); ",
+          "reason": "RuntimeError: could not produce a non-duplicate article",
+          "tries": 2,
+          "at": "2026-12-19T14:26:14+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: 429 quota on GEMINI_API_KEY_5",
           "tries": 1,
-          "at": "2026-12-19T11:52:38+00:00"
+          "at": "2026-12-19T14:28:34+00:00"
         }
       }
     },

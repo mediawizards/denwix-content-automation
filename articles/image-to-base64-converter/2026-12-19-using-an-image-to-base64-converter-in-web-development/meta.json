@@ -75,13 +75,12 @@
     }
   ],
   "prepublish_check": {
-    "ok": false,
-    "errors": [
-      "image file missing: data:..."
-    ],
+    "ok": true,
+    "errors": [],
     "warnings": [
       "readability: Flesch Reading Ease 37 (Hard), needs 60+; 21% of words have 3+ syllables",
-      "readability: 7 sentences run past 25 words (max 3)"
+      "readability: 7 sentences run past 25 words (max 3)",
+      "no screenshots in the article"
     ],
     "checked": [
       "title/description/tags",
