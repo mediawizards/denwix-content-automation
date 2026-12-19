@@ -6055,6 +6055,146 @@
       "urls": {
         "telegraph": "https://telegra.ph/Image-to-Base64-Misconceptions-and-Practical-Guide-12-19"
       }
+    },
+    {
+      "id": "32571c670378",
+      "tool_url": "https://denwix.com/random-data-generator/",
+      "tool_name": "Random Data Generator",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T19:35:49+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 3 uses); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 14% of words have 3+ syllables"
+    },
+    {
+      "id": "3479d69843ca",
+      "tool_url": "https://denwix.com/unix-timestamp-converter/",
+      "tool_name": "Unix Timestamp Converter",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-19T19:39:14+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "beb679e47e86",
+      "tool_url": "https://denwix.com/javascript-validator/",
+      "tool_name": "JavaScript Validator",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-19T19:39:34+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "dc96b3ccf886",
+      "tool_url": "https://denwix.com/blog/qr-code-with-logo/",
+      "tool_name": "QR Code with Logo",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-19T19:39:54+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "3e459abc2c9c",
+      "tool_url": "https://denwix.com/blog/what-is-schema-markup/",
+      "tool_name": "What Is Schema Markup? Structured Data Guide",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T19:40:14+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "6acd1573d53e",
+      "tool_url": "https://denwix.com/rss-feed-viewer/",
+      "tool_name": "RSS Feed Viewer",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T19:40:34+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "004b5421dca3",
+      "tool_url": "https://denwix.com/broken-link-checker/",
+      "tool_name": "Broken Link Checker",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-19T19:40:54+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "2ca46d9d038d",
+      "tool_url": "https://denwix.com/password-generator/",
+      "tool_name": "Password Generator",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T19:42:56+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "429 quota on GEMINI_API_KEY_5"
+    },
+    {
+      "id": "88096da536e6",
+      "tool_url": "https://denwix.com/css-validator/",
+      "tool_name": "CSS Validator",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-19T19:53:32+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "99df2dbb78da",
+      "tool_url": "https://denwix.com/blog/png-vs-jpg/",
+      "tool_name": "PNG vs JPG: Which Format to Use",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-19T19:53:52+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "4a5878cf234c",
+      "tool_url": "https://denwix.com/hosting-checker/",
+      "tool_name": "Website Hosting Checker",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-19T19:54:12+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "60cdb99eda64",
+      "tool_url": "https://denwix.com/curl-converter/",
+      "tool_name": "curl Converter",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-19T19:54:32+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "9f8238ea6f96",
+      "tool_url": "https://denwix.com/string-escape-unescape/",
+      "tool_name": "String Escape And Unescape",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T19:54:52+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
+    },
+    {
+      "id": "2fc4dbd88be9",
+      "tool_url": "https://denwix.com/user-agent-parser/",
+      "tool_name": "User Agent Parser",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-19T19:55:12+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "all Gemini keys are out of quota for this run"
     }
   ],
   "daily_promos": [
@@ -6134,6 +6274,17 @@
       "copy": "gemini",
       "reason": null,
       "at": "2026-12-18T21:12:54+00:00"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "https://denwix.com/audio-to-base64-converter/",
+      "name": "Audio to Base64 Converter",
+      "status": "published",
+      "id": "117814653699509889",
+      "post_url": "https://mastodon.social/@denwix/117814653699509889",
+      "copy": "gemini",
+      "reason": null,
+      "at": "2026-12-19T19:35:49+00:00"
     }
   ]
 }
