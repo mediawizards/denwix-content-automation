@@ -326,7 +326,7 @@ def originality_problem(settings: dict, markdown_text: str, tool_url: str) -> st
     return None
 
 
-HTML_STYLE = 2  # bump when to_html changes how articles look, to re-send earlier posts once
+HTML_STYLE = 3  # bump to re-send earlier posts once (3: AI line removed off dev.to, ZyVOP drafts go live)
 
 
 def restyle_full_posts(settings: dict, history: dict) -> None:
@@ -348,7 +348,7 @@ def restyle_full_posts(settings: dict, history: dict) -> None:
         meta = read_json(article_dir / "meta.json", {})
         image_url = image_dir_url(settings, article_dir) if (article_dir / "screenshots").exists() else ""
         body = prepare_body(article_body_from_file(article_dir), image_url)
-        res = platforms[name].update(dest["id"], build_post(meta, body, "", image_url, disclosure))
+        res = platforms[name].update(dest["id"], build_post(meta, body, "", image_url, None))
         dest["style"] = HTML_STYLE  # once, whatever happens: a failed edit leaves the live post as it is
         log.info("Restyled %s post %s: %s", name, dest.get("url"), "ok" if res.success else res.reason)
 
@@ -416,7 +416,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
             image_url = image_dir_url(settings, article_dir) if dev.get("images") else ""
             cover = f"{image_url}/screenshots/{COVER_NAME}" if image_url and (article_dir / "screenshots" / COVER_NAME).exists() else ""
             body = prepare_body(article_body_from_file(article_dir), image_url)
-            syndicate(entry, build_post(meta, body, dev["url"], image_url, disclosure, cover), link_only)
+            syndicate(entry, build_post(meta, body, dev["url"], image_url, None, cover), link_only)
         if not full or not variants or tools_db is None or get_writer is None:
             continue
         for platform in full:
@@ -442,7 +442,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
         try:
             writer = get_writer()
             new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
-                                  disclosure)
+                                  None)  # AI line only on dev.to (its rules); ZyVOP gets ai_disclosure in frontmatter
         except Exception as exc:  # noqa: BLE001
             if "out of quota" in str(exc):
                 log.warning("Gemini quota is used up; the remaining platform articles wait for the next run")
