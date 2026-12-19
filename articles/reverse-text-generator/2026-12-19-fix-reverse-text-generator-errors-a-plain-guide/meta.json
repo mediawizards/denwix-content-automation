@@ -1,0 +1,91 @@
+{
+  "title": "Fix Reverse Text Generator Errors: A Plain Guide",
+  "subtitle": "Solve broken line breaks, scrambled capitals, and split emoji when flipping your text online.",
+  "description": "Troubleshoot common reverse text generator issues like broken emojis, mangled line breaks, and misplaced capitals with these practical fixes.",
+  "tags": [
+    "text tools",
+    "troubleshooting",
+    "unicode",
+    "formatting"
+  ],
+  "tool": "Reverse Text Generator",
+  "tool_url": "https://denwix.com/reverse-text-generator/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "reverse text generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "reverse text generator",
+    "density": 0.53,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 69.5656435280664,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.518487650399273,
+    "fog": 8.66191123144139,
+    "smog": 9.282725779084037,
+    "ari": 7.098823098200583,
+    "wps": 11.923664122137405,
+    "spw": 1.4795134443021767,
+    "words": 1562,
+    "sentences": 131,
+    "poly_pct": 9.73111395646607,
+    "long": []
+  },
+  "generated_at": "2026-12-19T10:13:57+00:00",
+  "words": 1835,
+  "platform": "telegraph",
+  "variant_of": "articles/reverse-text-generator/2026-12-19-reverse-text-generator-guide-flip-text-cleanly",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Reverse Text Generator",
+        "url": "https://denwix.com/reverse-text-generator/"
+      },
+      {
+        "anchor": "Reverse Text Generator",
+        "url": "https://denwix.com/reverse-text-generator/"
+      },
+      {
+        "anchor": "Small Text Generator",
+        "url": "https://denwix.com/small-text-generator/"
+      },
+      {
+        "anchor": "Bcrypt Generator",
+        "url": "https://denwix.com/bcrypt-generator/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Reverse Text Generator tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Reverse Text Generator working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Reverse Text Generator guide section on Denwix with the \"A Quick Walkthrough of the Reverse Text Generator\" heading..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Reverse Text Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
