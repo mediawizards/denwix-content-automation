@@ -5217,8 +5217,8 @@
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: image file missing: data:...",
-      "retries": 1,
-      "retry_at": "2026-12-19T11:37:02+00:00"
+      "retries": 2,
+      "retry_at": "2026-12-19T11:56:41+00:00"
     },
     {
       "id": "84931a6ac83c",

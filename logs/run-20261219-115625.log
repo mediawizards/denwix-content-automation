@@ -1,0 +1,22 @@
+2026-12-19T11:56:25Z INFO    [main] Run started (dry_run=False) log=run-20261219-115625.log
+2026-12-19T11:56:41Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-19T11:56:41Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-19T11:56:41Z INFO    [main] Self-repair: retrying publish of 'Using an Image to Base64 Converter in Web Development' (attempt 2)
+2026-12-19T11:56:42Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-19T11:56:45Z ERROR   [checker] Check failed: image file missing: data:...
+2026-12-19T11:56:45Z INFO    [checker] Check note: readability: Flesch Reading Ease 37 (Hard), needs 60+; 21% of words have 3+ syllables
+2026-12-19T11:56:45Z INFO    [checker] Check note: readability: 7 sentences run past 25 words (max 3)
+2026-12-19T11:56:45Z INFO    [checker] Pre-publish check FAILED (1 errors, 2 warnings)
+2026-12-19T11:56:45Z WARNING [main] Not published to devto: pre-publish check failed: image file missing: data:...
+2026-12-19T11:56:45Z INFO    [main] Platform articles waiting: 5, this run writes up to 1
+2026-12-19T11:56:45Z INFO    [scheduler] Articles to create this run: 0
+2026-12-19T11:56:45Z INFO    [main] Nothing to do this run
