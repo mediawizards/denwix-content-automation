@@ -601,6 +601,7 @@ def source_text_for(entry: dict) -> str:
 
 def article_body_from_file(article_dir: Path) -> str:
     text = (article_dir / "article.md").read_text(encoding="utf-8").split("---", 2)[2]
+    text = re.sub(r"!\[[^\]]*\]\(data:[^)]*\)\s*", "", text)  # self-repair: inline data: images block the check
     return re.sub(r"^\s*# [^\n]*\n+\*[^\n]*\*\n+", "", text.lstrip(), count=1)
 
 
