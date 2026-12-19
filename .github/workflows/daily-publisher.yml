@@ -207,7 +207,9 @@ jobs:
           fi
           git commit -m "Content run ${{ github.run_id }} ($(date -u +%Y-%m-%dT%H:%MZ))"
           for i in 1 2 3; do
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            # -X theirs: on a clash in generated files (tools.json, history.json) this run's newer copy wins
+            git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git rebase --abort 2>/dev/null || true
             sleep $((i * 10))
           done
           echo "Push failed after 3 attempts" >&2
