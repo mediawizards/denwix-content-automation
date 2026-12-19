@@ -27,7 +27,7 @@ DEFAULT_MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "openai/gpt-
                   "qwen/qwen3-32b", "meta-llama/llama-4-maverick-17b-128e-instruct",
                   "meta-llama/llama-4-scout-17b-16e-instruct", "moonshotai/kimi-k2-instruct", "llama-3.1-8b-instant"]
 SKIP = re.compile(r"whisper|tts|guard|embed|vision|audio|playai|orpheus|compound|safeguard|prompt-guard", re.I)
-RETRYABLE = {408, 500, 502, 503, 504}
+RETRYABLE = {408, 500, 502, 503, 504}  # 429 handled on its own
 
 
 class GroqError(RuntimeError):
@@ -136,8 +136,9 @@ class GroqWriter:
             raise GroqError("GROQ_API_KEY is not set")
         last = "no model tried"
         for model in self.order():
-            for attempt in range(1, 4):
-                body = {"model": model, "temperature": self.temperature, "max_tokens": self.max_tokens,
+            limited, max_tokens = False, self.max_tokens
+            for attempt in range(1, 5):
+                body = {"model": model, "temperature": self.temperature, "max_tokens": max_tokens,
                         "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
                 if json_mode:
                     body["response_format"] = {"type": "json_object"}
@@ -171,12 +172,29 @@ class GroqWriter:
                 if code == 400 and json_mode and "json" in detail.lower() and attempt == 1:
                     json_mode = False  # model rejects JSON mode / failed JSON: ask once more without it
                     continue
+                m = re.search(r"maximum value for `max_tokens` is (?:less than the [^0-9]*)?(\d+)|less than or equal to `(\d+)`", detail)
+                if code == 400 and m:
+                    max_tokens = min(max_tokens, int(m.group(1) or m.group(2)))  # small model: ask with its own cap
+                    continue
+                if code in (413, 429) and "too large" in r.text.lower():
+                    limited = True
+                    break  # this prompt is bigger than the model's per-minute budget: next model
                 if code == 429:
-                    break  # per-model limit: next model now
+                    limited = True  # per-minute limit: wait as Groq says (max 65 s), then retry, else next model
+                    wait = r.headers.get("retry-after") or (re.search(r"try again in ([\d.]+)s", r.text) or [None, None])[1]
+                    try:
+                        wait = float(wait) if wait is not None else 0.0
+                    except ValueError:
+                        wait = 0.0
+                    if "per day" in r.text.lower() or not 0 < wait <= 65 or attempt >= 3:
+                        break
+                    self.sleep(wait + 1)
+                    continue
                 if code in RETRYABLE and attempt < 3:
                     self.sleep(min(30, 5 * 2 ** (attempt - 1)))
                     continue
                 break
             log.warning("Groq %s failed (%s); next model", model, last[:160])
-            self._mark(model, False)
+            if not limited:  # rate limits are not the model's fault: it keeps its place
+                self._mark(model, False)
         raise GroqError(f"all Groq models failed; last: {last[:200]}")
