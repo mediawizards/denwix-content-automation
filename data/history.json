@@ -1497,7 +1497,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/13/audio-to-base64-converter-common-misconceptions-clarified/",
           "id": "8",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -1598,7 +1598,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/13/a-bloggers-guide-to-clean-backlink-code-across-formats/",
           "id": "9",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -1698,7 +1698,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/13/why-webp-wont-open-everywhere-common-conversion-myths-clarified/",
           "id": "10",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -2080,7 +2080,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/13/troubleshooting-qr-code-scan-issues-a-technical-guide/",
           "id": "14",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -2573,7 +2573,7 @@
           "url": "https://denwix-tools-blog.netlify.app/avoiding-common-backlink-generator-mistakes/",
           "id": "avoiding-common-backlink-generator-mistakes",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -2674,7 +2674,7 @@
           "url": "https://denwix-tools-blog.netlify.app/how-to-convert-audio-to-base64-online/",
           "id": "how-to-convert-audio-to-base64-online",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -2774,7 +2774,7 @@
           "url": "https://denwix-tools-blog.netlify.app/convert-webp-to-jpg-for-business-use-a-plain-english-guide/",
           "id": "convert-webp-to-jpg-for-business-use-a-plain-english-guide",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -2974,7 +2974,7 @@
           "url": "https://denwix-tools-blog.netlify.app/how-to-test-a-qr-code-before-printing-complete-workflow-guide/",
           "id": "how-to-test-a-qr-code-before-printing-complete-workflow-guide",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -3115,13 +3115,13 @@
         "telegraph": {
           "status": "failed",
           "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-16T09:13:51+00:00"
         },
         "wordpress": {
           "status": "failed",
           "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-16T09:14:11+00:00"
         },
         "tumblr": {
@@ -3136,7 +3136,7 @@
         "netlify": {
           "status": "failed",
           "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-16T09:14:31+00:00"
         },
         "zyvop": {
@@ -3309,13 +3309,13 @@
         "tumblr": {
           "status": "failed",
           "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-16T10:24:16+00:00"
         },
         "netlify": {
           "status": "failed",
           "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-16T10:24:36+00:00"
         },
         "zyvop": {
@@ -3463,19 +3463,19 @@
         "telegraph": {
           "status": "failed",
           "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-16T10:24:56+00:00"
         },
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-17T09:23:41+00:00"
         },
         "tumblr": {
           "status": "failed",
           "reason": "ValueError: Primary tool URL is not reachable: https://denwix.com/webcam-mic-test/",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-17T09:28:33+00:00"
         },
         "netlify": {
@@ -3789,7 +3789,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/15/redirect-checklist-choosing-between-301-and-302-responses/",
           "id": "16",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -4400,7 +4400,7 @@
           "url": "https://denwix-tools-blog.netlify.app/webcam-and-mic-test-quick-checklist-for-clear-calls/",
           "id": "webcam-and-mic-test-quick-checklist-for-clear-calls",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -4601,7 +4601,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/18/fixing-common-errors-in-a-www-to-non-www-redirect-setup/",
           "id": "28",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -4702,7 +4702,7 @@
           "url": "https://denwix-tools-blog.netlify.app/canonical-host-redirects-common-setup-mistakes-to-avoid/",
           "id": "canonical-host-redirects-common-setup-mistakes-to-avoid",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -4902,7 +4902,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/18/qr-code-with-logo-quick-checklist-for-best-results/",
           "id": "30",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -5002,7 +5002,7 @@
           "url": "https://denwix-tools-blog.netlify.app/qr-code-with-logo-mistakes-sizing-contrast-and-formats/",
           "id": "qr-code-with-logo-mistakes-sizing-contrast-and-formats",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {
@@ -5217,7 +5217,8 @@
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: image file missing: data:...",
-      "retries": 3
+      "retries": 1,
+      "retry_at": "2026-12-19T11:37:02+00:00"
     },
     {
       "id": "84931a6ac83c",
@@ -5559,6 +5560,12 @@
           "tries": 1,
           "at": "2026-12-19T10:05:21.206693+00:00",
           "style": 4
+        },
+        "telegraph": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.34%, 5 uses); ",
+          "tries": 1,
+          "at": "2026-12-19T11:52:38+00:00"
         }
       }
     },
@@ -5902,7 +5909,7 @@
           "url": "https://mediawizards8.wordpress.com/2026/12/19/why-your-reverse-text-generator-breaks-emoji-and-fixes/",
           "id": "32",
           "reason": null,
-          "style": 2
+          "style": 3
         }
       },
       "urls": {

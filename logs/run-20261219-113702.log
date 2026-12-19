@@ -1,0 +1,82 @@
+2026-12-19T11:37:02Z INFO    [main] Run started (dry_run=False) log=run-20261219-113702.log
+2026-12-19T11:37:02Z WARNING [common] Corrupt JSON in /home/runner/work/denwix-content-automation/denwix-content-automation/data/tools.json; restored the copy from 1 commits back
+2026-12-19T11:37:02Z INFO    [main] Self-repair: retrying publish of 'Using an Image to Base64 Converter in Web Development' (attempt 1)
+2026-12-19T11:37:02Z WARNING [main] git commit failed: error: Committing is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-19T11:37:05Z ERROR   [checker] Check failed: image file missing: data:...
+2026-12-19T11:37:05Z INFO    [checker] Check note: readability: Flesch Reading Ease 37 (Hard), needs 60+; 21% of words have 3+ syllables
+2026-12-19T11:37:05Z INFO    [checker] Check note: readability: 7 sentences run past 25 words (max 3)
+2026-12-19T11:37:05Z INFO    [checker] Pre-publish check FAILED (1 errors, 2 warnings)
+2026-12-19T11:37:05Z WARNING [main] Not published to devto: pre-publish check failed: image file missing: data:...
+2026-12-19T11:37:06Z INFO    [main] ZyVOP draft branded-qr-code-design-workflow-guide-8duk7 -> published https://zyvop.com/branded-qr-code-design-workflow-guide-8duk7
+2026-12-19T11:37:15Z INFO    [main] ZyVOP draft set-up-a-canonical-www-redirect-on-apache-or-nginx-4sk5d -> published https://zyvop.com/set-up-a-canonical-www-redirect-on-apache-or-nginx-4sk5d
+2026-12-19T11:37:23Z INFO    [main] ZyVOP draft how-to-calculate-ad-metrics-a-practical-checklist-usmsf -> published https://zyvop.com/how-to-calculate-ad-metrics-a-practical-checklist-usmsf
+2026-12-19T11:37:30Z INFO    [main] Platform articles waiting: 19, this run writes up to 5
+2026-12-19T11:37:30Z INFO    [main] === Own telegraph article for Website Crawler Tools: | angle: troubleshooting guide for typical problems
+2026-12-19T11:37:30Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T11:39:43Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T11:39:43Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 3 uses); readability: 4 sentences run past 25 words (max 3)
+2026-12-19T11:40:30Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T11:40:30Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 6 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-19T11:42:25Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T11:42:25Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 5 uses)
+2026-12-19T11:42:25Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T11:42:38Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-19T11:44:15Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T11:44:15Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-19T11:44:15Z INFO    [gemini] Readability pass 1/2: readability: 5 sentences run past 25 words (max 3)
+2026-12-19T11:46:12Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T11:46:13Z WARNING [main] Draft 'Website Crawler Tools: Troubleshooting Common Crawl Issues' too similar to 'the Denwix page (12 words copied in a row)' (attempt 1)
+2026-12-19T11:46:13Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-19T11:48:16Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-19T11:48:16Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 4 uses); readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-19T11:48:18Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-19T11:48:30Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-19T11:48:31Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-19T11:48:42Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-19T11:49:52Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T11:49:52Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 3 uses)
+2026-12-19T11:52:12Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-19T11:52:12Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.34%, 5 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 4 sentences run past 25 words (max 3)
+2026-12-19T11:52:12Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T11:52:25Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-19T11:52:25Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-19T11:52:38Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-19T11:52:38Z WARNING [gemini] Yoast fix pass 1 failed: 429 quota on GEMINI_API_KEY
+2026-12-19T11:52:38Z WARNING [gemini] Yoast fix pass 2 failed: all Gemini keys are out of quota for this run
+2026-12-19T11:52:38Z WARNING [gemini] Yoast fix pass 3 failed: all Gemini keys are out of quota for this run
+2026-12-19T11:52:38Z ERROR   [main] Own article for telegraph failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 377, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.34%, 5 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 4 sentences run past 25 words (max 3)
+2026-12-19T11:52:58Z INFO    [main] === Own wordpress article for Website Crawler Tools: | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-19T11:52:58Z WARNING [main] Gemini quota is used up; the remaining platform articles wait for the next run
+2026-12-19T11:53:01Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/13/audio-to-base64-converter-common-misconceptions-clarified/: ok
+2026-12-19T11:53:04Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/13/a-bloggers-guide-to-clean-backlink-code-across-formats/: ok
+2026-12-19T11:53:06Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/13/why-webp-wont-open-everywhere-common-conversion-myths-clarified/: ok
+2026-12-19T11:53:09Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/13/troubleshooting-qr-code-scan-issues-a-technical-guide/: ok
+2026-12-19T11:53:09Z INFO    [main] Restyled netlify post https://denwix-tools-blog.netlify.app/avoiding-common-backlink-generator-mistakes/: ok
+2026-12-19T11:53:09Z INFO    [main] Restyled netlify post https://denwix-tools-blog.netlify.app/how-to-convert-audio-to-base64-online/: ok
+2026-12-19T11:53:09Z INFO    [main] Restyled netlify post https://denwix-tools-blog.netlify.app/convert-webp-to-jpg-for-business-use-a-plain-english-guide/: ok
+2026-12-19T11:53:09Z INFO    [main] Restyled netlify post https://denwix-tools-blog.netlify.app/how-to-test-a-qr-code-before-printing-complete-workflow-guide/: ok
+2026-12-19T11:53:11Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/15/redirect-checklist-choosing-between-301-and-302-responses/: ok
+2026-12-19T11:53:11Z INFO    [main] Restyled netlify post https://denwix-tools-blog.netlify.app/webcam-and-mic-test-quick-checklist-for-clear-calls/: ok
+2026-12-19T11:53:14Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/18/fixing-common-errors-in-a-www-to-non-www-redirect-setup/: ok
+2026-12-19T11:53:14Z INFO    [main] Restyled netlify post https://denwix-tools-blog.netlify.app/canonical-host-redirects-common-setup-mistakes-to-avoid/: ok
+2026-12-19T11:53:16Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/18/qr-code-with-logo-quick-checklist-for-best-results/: ok
+2026-12-19T11:53:16Z INFO    [main] Restyled netlify post https://denwix-tools-blog.netlify.app/qr-code-with-logo-mistakes-sizing-contrast-and-formats/: ok
+2026-12-19T11:53:19Z INFO    [main] Restyled wordpress post https://mediawizards8.wordpress.com/2026/12/19/why-your-reverse-text-generator-breaks-emoji-and-fixes/: ok
+2026-12-19T11:53:19Z INFO    [scheduler] Articles to create this run: 0
+2026-12-19T11:53:19Z INFO    [main] Nothing to do this run
