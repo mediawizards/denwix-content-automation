@@ -109,6 +109,8 @@ def run(argv=None) -> int:
                lambda: lazy_writer(settings), 7, variants_ok)
         safely("daily tool post", post_daily_promo, settings, tools_db, history, lambda: lazy_writer(settings))
         safely("restyle of earlier blog posts", restyle_full_posts, settings, history)
+        from .syndication import Netlify
+        safely("netlify deploy", lambda: Netlify().flush())
         write_json(HISTORY_PATH, history)
 
     target, jobs = plan(settings, tools_db, history, detector, args.count, random.Random())

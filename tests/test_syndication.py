@@ -274,11 +274,27 @@ def test_netlify_creates_site_and_deploys_zip(monkeypatch, tmp_path):
     monkeypatch.setattr(sy.Netlify, "store", staticmethod(lambda: (tmp_path / "posts").mkdir(exist_ok=True) or tmp_path))
     s = Session([FakeResponse(200, json_data={"id": "s1", "ssl_url": "https://denwix-tools-blog.netlify.app"}),
                  FakeResponse(200, json_data={"id": "d1"})])
-    res = sy.Netlify(s).publish(post())
+    n = sy.Netlify(s)
+    res = n.publish(post())
     assert res.success and res.url == "https://denwix-tools-blog.netlify.app/how-to-convert-images/"
+    assert len(s.calls) == 1          # publish only saves; the run's single deploy happens in flush()
+    n.flush()
+    assert not (tmp_path / "pending").exists() and len(n.deploy_log()) == 1
     names = zipfile.ZipFile(io.BytesIO(s.calls[1][1]["data"])).namelist()
     assert "index.html" in names and "how-to-convert-images/index.html" in names and "sitemap.xml" in names
     assert s.calls[1][1]["headers"]["Content-Type"] == "application/zip"
+
+
+def test_netlify_deploys_rationed_by_credits(monkeypatch, tmp_path):
+    from datetime import datetime, timezone
+    monkeypatch.setattr(sy.Netlify, "store", staticmethod(lambda: tmp_path))
+    n = sy.Netlify(Session([]))
+    day = lambda d: datetime(2026, 12, d, 12, tzinfo=timezone.utc)
+    assert n.can_deploy(day(13))
+    (tmp_path / "deploys.json").write_text(json.dumps([day(13).isoformat()] * 2), encoding="utf-8")
+    assert not n.can_deploy(day(14))      # 2 used on day 2: pace allows 2
+    assert n.can_deploy(day(25))          # later in the cycle there is room again
+    assert n.can_deploy(datetime(2027, 1, 13, tzinfo=timezone.utc))  # new cycle
 
 
 def test_zyvop_publish_and_update(monkeypatch):

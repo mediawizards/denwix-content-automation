@@ -553,16 +553,57 @@ class Netlify(Platform):
                "cover": post.get("cover_url", ""), "date": date}
         (self.store() / "posts" / f"{slug}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    # Free plan: 300 credits a month, a production deploy costs 15. publish/update only save the post; flush()
+    # at the end of a run makes at most ONE deploy, rationed over the billing cycle. Waiting posts go in the next one.
+    cycle_day = 13          # billing cycle starts on this day of the month (Netlify email: Dec 13 - Jan 12)
+    max_deploys = 16        # 16 x 15 = 240 credits, the rest stays for bandwidth and requests
+
+    def deploy_log(self) -> list[str]:
+        f = self.store() / "deploys.json"
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+    def cycle_start(self, now: datetime) -> datetime:
+        y, m = (now.year, now.month) if now.day >= self.cycle_day else ((now.year - 1, 12) if now.month == 1 else (now.year, now.month - 1))
+        return datetime(y, m, self.cycle_day, tzinfo=timezone.utc)
+
+    def can_deploy(self, now: datetime | None = None) -> bool:
+        now = now or datetime.now(timezone.utc)
+        start = self.cycle_start(now)
+        used = sum(1 for t in self.deploy_log() if datetime.fromisoformat(t) >= start)
+        # pace: by day d of the ~30-day cycle, at most max_deploys * (d+1)/30 deploys
+        allowed = min(self.max_deploys, int(self.max_deploys * ((now - start).days + 1) / 30) + 1)
+        return used < allowed
+
+    def deploy_now(self, site: dict) -> requests.Response | None:
+        """Deploy if the credit budget allows; otherwise mark the site as waiting and return None."""
+        flag = self.store() / "pending"
+        if not self.can_deploy():
+            flag.write_text("1", encoding="utf-8")
+            log.info("netlify: deploy waits for credit budget; post goes live with the next deploy")
+            return None
+        resp = self.deploy(site)
+        if resp.ok:
+            (self.store() / "deploys.json").write_text(
+                json.dumps(self.deploy_log() + [datetime.now(timezone.utc).isoformat()], indent=1), encoding="utf-8")
+            flag.unlink(missing_ok=True)
+        return resp
+
+    def flush(self) -> None:
+        """Deploy posts that were saved while the budget was used up, once it allows again."""
+        if self.available() and (self.store() / "pending").exists() and self.can_deploy():
+            resp = self.deploy_now(self.site())
+            if resp is not None and not resp.ok:
+                log.warning("netlify deploy failed: HTTP %s %s", resp.status_code, (resp.text or "")[:150])
+            elif resp is not None:
+                log.info("netlify: saved posts deployed in one deploy")
+
     def publish(self, post: dict) -> PublishResult:
         site = self.site()
         slug = slugify(post["title"])
         if (self.store() / "posts" / f"{slug}.json").exists():
             slug = f"{slug}-{int(time.time()) % 100000}"
         self.save(slug, post, datetime.now(timezone.utc).isoformat())
-        resp = self.deploy(site)
-        if not resp.ok:
-            (self.store() / "posts" / f"{slug}.json").unlink(missing_ok=True)
-            return fail(resp, "netlify")
+        (self.store() / "pending").write_text("1", encoding="utf-8")  # one deploy at the end of the run (flush)
         return PublishResult(True, "published", url=f"{site['url']}{slug}/", post_id=slug)
 
     def update(self, post_id: str, post: dict) -> PublishResult:
@@ -570,9 +611,7 @@ class Netlify(Platform):
         date = json.loads(f.read_text(encoding="utf-8"))["date"] if f.exists() else datetime.now(timezone.utc).isoformat()
         self.save(post_id, post, date)
         site = self.site()
-        resp = self.deploy(site)
-        if not resp.ok:
-            return fail(resp, "netlify edit")
+        (self.store() / "pending").write_text("1", encoding="utf-8")
         return PublishResult(True, "published", url=f"{site['url']}{post_id}/", post_id=post_id)
 
 
