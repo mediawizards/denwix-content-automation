@@ -1,0 +1,87 @@
+{
+  "title": "Branded QR Code Design Workflow Guide",
+  "subtitle": "Learn how to fit custom barcodes into your print and digital layout workflow without breaking scan reliability.",
+  "description": "Learn how to add a branded QR code to your design workflow. Pick the right logo size, export in SVG or PNG, and test scans before printing.",
+  "tags": [
+    "QR Code",
+    "Design Workflow",
+    "Branding",
+    "Print Design"
+  ],
+  "tool": "QR Code with Logo: Full Video Tutorial",
+  "tool_url": "https://denwix.com/blog/qr-code-with-logo-video/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "branded QR code",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "branded QR code",
+    "density": 0.9,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.82005228612749,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.737832906886194,
+    "fog": 9.385697670890684,
+    "smog": 9.817617193458577,
+    "ari": 7.848602736678163,
+    "wps": 12.48314606741573,
+    "spw": 1.5643564356435644,
+    "words": 1111,
+    "sentences": 89,
+    "poly_pct": 10.981098109810981,
+    "long": []
+  },
+  "generated_at": "2026-12-19T10:00:20+00:00",
+  "words": 1322,
+  "platform": "zyvop",
+  "variant_of": "articles/blog-qr-code-with-logo-video/2026-12-16-misconceptions-about-creating-a-qr-code-with-logo-clarified",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "QR Code with Logo: Full Video Tutorial",
+        "url": "https://denwix.com/blog/qr-code-with-logo-video/"
+      },
+      {
+        "anchor": "QR Code Generator",
+        "url": "https://denwix.com/qr-code-generator/"
+      },
+      {
+        "anchor": "Color Code Picker",
+        "url": "https://denwix.com/color-code-picker/"
+      },
+      {
+        "anchor": "QR Code with Logo: Full Video Tutorial",
+        "url": "https://denwix.com/blog/qr-code-with-logo-video/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "QR Code with Logo: Full Video Tutorial on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "QR Code with Logo: Full Video Tutorial guide section on Denwix with the \"About the QR Code with Logo Tutorial\" heading..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "QR Code with Logo: Full Video Tutorial on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
