@@ -127,6 +127,7 @@ def parse_article_json(text: str) -> dict[str, Any]:
 def normalize_article(data: dict) -> dict:
     body = str(data.get("markdown") or data.get("body") or "").strip()
     body = re.sub(r"^#\s+[^\n]*\n+", "", body)  # drop an H1 if the model added one
+    body = re.sub(r"!\[[^\]]*\]\(\s*data:[^)]*\)\n?", "", body)  # inline data: images break the image check
     tags = data.get("tags") or []
     if isinstance(tags, str):
         tags = [t.strip() for t in tags.split(",")]
@@ -320,7 +321,12 @@ class GeminiWriter:
         attempts = int(self.cfg.get("max_quality_attempts", 2))
         for attempt in range(1, attempts + 1):
             raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
-            article = normalize_article(parse_article_json(raw))
+            try:
+                article = normalize_article(parse_article_json(raw))
+            except (json.JSONDecodeError, GeminiError) as exc:  # broken JSON: ask again instead of losing the article
+                feedback = f"your last reply was not valid JSON ({str(exc)[:80]}); return ONE valid JSON object, escape quotes and newlines inside strings"
+                log.warning("Draft %d was not valid JSON: %s", attempt, exc)
+                continue
             hard, soft = validate_article(article, self.settings)
             article["quality_warnings"] = soft
             if not hard and not [s for s in soft if "short" in s or "long" in s or "section" in s]:

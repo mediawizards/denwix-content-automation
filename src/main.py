@@ -99,8 +99,14 @@ def run(argv=None) -> int:
     publishers = {} if dry_run else {d: factories[d](settings) for d in destinations if d in factories}
     if publishers:
         safely("retry of unpublished articles", retry_unpublished, settings, history, publishers, links)
+        # Gemini quota goes to today's dev.to articles first; platform variants wait until they are out.
+        from .scheduler import daily_target, done_today
+        today = local_now(settings).date()
+        variants_ok = args.count == 0 or done_today(settings, history, today) >= daily_target(settings, today)
+        if not variants_ok:
+            log.info("Platform articles wait until today's dev.to articles are published (Gemini quota)")
         safely("cross-posting", cross_post_recent, settings, history, tools_db, links, detector,
-               lambda: lazy_writer(settings))
+               lambda: lazy_writer(settings), 7, variants_ok)
         safely("daily tool post", post_daily_promo, settings, tools_db, history, lambda: lazy_writer(settings))
         safely("restyle of earlier blog posts", restyle_full_posts, settings, history)
         write_json(HISTORY_PATH, history)
@@ -376,7 +382,7 @@ def lazy_writer(settings: dict):
 
 
 def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = None, links=None, detector=None,
-                      get_writer=None, days: int = 7) -> None:
+                      get_writer=None, days: int = 7, variants: bool = True) -> None:
     """Share every article published on dev.to in the last `days` days on the enabled platforms.
 
     Full-article platforms each get their OWN article: Gemini writes a new piece about the same tool from a
@@ -408,7 +414,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
             cover = f"{image_url}/screenshots/{COVER_NAME}" if image_url and (article_dir / "screenshots" / COVER_NAME).exists() else ""
             body = prepare_body(article_body_from_file(article_dir), image_url)
             syndicate(entry, build_post(meta, body, dev["url"], image_url, disclosure, cover), link_only)
-        if not full or tools_db is None or get_writer is None:
+        if not full or not variants or tools_db is None or get_writer is None:
             continue
         done = entry.setdefault("syndication", {})
         for platform in full:

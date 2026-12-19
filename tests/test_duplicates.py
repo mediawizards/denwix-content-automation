@@ -77,3 +77,15 @@ def test_plan_respects_already_done(settings):
 
     assert done_today(settings, history, local_now(settings).date()) == 3
     assert plan(settings, {"tools": tools("a-tool")}, history, DuplicateDetector(settings, history)) == (0, [])
+
+
+def test_variants_and_unsent_drafts_do_not_use_daily_target(settings):
+    from src.common import local_now
+    now = utc_now().isoformat()
+    history = {"articles": [
+        {"tool_url": "x", "created_at": now, "status": "published", "variant_of": "abc", "platform": "wordpress"},
+        {"tool_url": "y", "created_at": now, "status": "check_failed"},
+        {"tool_url": "z", "created_at": now, "status": "variant_failed", "variant_of": "abc"},
+        {"tool_url": "w", "created_at": now, "status": "published"},
+    ]}
+    assert done_today(settings, history, local_now(settings).date()) == 1

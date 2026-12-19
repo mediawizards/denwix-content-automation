@@ -24,7 +24,10 @@ def done_today(settings: dict, history: dict, today: date) -> int:
     count = 0
     for e in history.get("articles", []):
         created = parse_iso(e.get("created_at"))
-        if created and created.astimezone(tz).date() == today and e.get("status") != "failed":
+        # Only the day's own dev.to articles count: a platform variant (variant_of) or a draft that never went
+        # out must not use up the daily target, or no dev.to article is written that day.
+        if (created and created.astimezone(tz).date() == today and not e.get("variant_of")
+                and e.get("status") not in ("failed", "check_failed", "variant_failed")):
             count += 1
     return count
 

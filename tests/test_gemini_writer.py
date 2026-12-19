@@ -129,3 +129,9 @@ def test_prompt_contains_facts_and_rules(settings):
     assert "https://denwix.com/png-to-jpg-converter/" in prompt
     assert "Old title" in prompt
     assert "[[SCREENSHOT_INTERFACE]]" in prompt
+
+
+def test_inline_data_images_are_removed():
+    from src.gemini_writer import normalize_article
+    art = normalize_article({"title": "t", "markdown": "Intro.\n\n![x](data:image/png;base64,AAAA)\nMore."})
+    assert "data:" not in art["markdown"] and "More." in art["markdown"]
