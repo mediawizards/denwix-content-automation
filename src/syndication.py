@@ -466,7 +466,7 @@ class ZyVOP(Platform):
         d = data.get("data") or {}
         return PublishResult(True, "published", url=d.get("url"), post_id=str(d.get("id") or post_id))
 
-    per_day = 3  # ZyVOP allows 3 public posts a day ("Publishing integrity")
+    per_day = 1  # owner 2026-12-19: 1 public post a day (3 a day got 2 posts "hidden from discovery"; ZyVOP itself allows 10)
 
     @staticmethod
     def log_path():
