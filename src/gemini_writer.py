@@ -211,6 +211,11 @@ class GeminiWriter:
                 if k and k != key and all(k != n for n, _ in self._backups):
                     self._backups.append((k, name))
             self._backups = [((lambda k=k: genai.Client(api_key=k)), name) for k, name in self._backups]
+            # Keys take turns: each request starts on the next key, so all three share the daily load
+            # instead of key 1 running dry first. On a quota error the next key is tried at once.
+            self._keys = [((lambda k=key: genai.Client(api_key=k)), "GEMINI_API_KEY")] + self._backups
+            self._backups = []
+            self._turn = 0
 
     def _config(self):
         try:
@@ -249,6 +254,9 @@ class GeminiWriter:
         return names
 
     def _call(self, prompt: str) -> str:
+        keys = getattr(self, "_keys", None)
+        if keys and len(keys) > 1:
+            return self._call_rotating(prompt, keys)
         while True:
             try:
                 return self._call_main(prompt)
@@ -259,6 +267,25 @@ class GeminiWriter:
                 make, name = backups.pop(0)
                 log.warning("Gemini key failed; switching to the backup key %s", name)
                 self.client = make()
+
+    def _call_rotating(self, prompt: str, keys: list) -> str:
+        """Start on the next key in turn; a key that fails (quota, 5xx after retries) hands over to the next one."""
+        n, start = len(keys), self._turn % len(keys)
+        self._turn += 1
+        last: GeminiError | None = None
+        for i in range(n):
+            make, name = keys[(start + i) % n]
+            if name in getattr(self, "_spent", set()):
+                continue
+            self.client, self._key_name, self._more_keys = make(), name, i < n - 1
+            try:
+                return self._call_main(prompt)
+            except GeminiError as exc:
+                last = exc
+                if getattr(self, "_quota_hit", False):
+                    self._spent = getattr(self, "_spent", set()) | {name}  # out of quota: skip it for this run
+                log.warning("Gemini key %s failed (%s); trying the next key", name, str(exc)[:120])
+        raise last or GeminiError("all Gemini keys are out of quota for this run")
 
     def _call_main(self, prompt: str) -> str:
         models = list(getattr(self, "_working_models", None) or [self.cfg["model"]] + list(self.cfg.get("fallback_models", [])))
@@ -276,6 +303,7 @@ class GeminiWriter:
 
     def _call_models(self, models: list[str], prompt: str) -> str:
         self._all_404 = True
+        self._quota_hit = False
         max_retries = int(self.cfg.get("max_retries", 5))
         base = float(self.cfg.get("initial_backoff_seconds", 10))
         cap = float(self.cfg.get("max_backoff_seconds", 120))
@@ -304,6 +332,9 @@ class GeminiWriter:
                         detail = re.sub(r"\s+", " ", str(exc))[:400]
                         raise GeminiError(f"Gemini rejected the API key ({code}). Check the GEMINI_API_KEY secret. "
                                           f"Google said: {detail}") from exc
+                    if code == 429 and attempt >= 2 and getattr(self, "_more_keys", False):
+                        self._quota_hit = True  # another key is waiting: switch now instead of minutes of backoff
+                        raise GeminiError(f"429 quota on {getattr(self, '_key_name', 'key')}") from exc
                     if not transient or attempt == max_retries:
                         log.error("Gemini %s failed: %s %s", model, name, code)
                         break

@@ -135,3 +135,15 @@ def test_inline_data_images_are_removed():
     from src.gemini_writer import normalize_article
     art = normalize_article({"title": "t", "markdown": "Intro.\n\n![x](data:image/png;base64,AAAA)\nMore."})
     assert "data:" not in art["markdown"] and "More." in art["markdown"]
+
+
+def test_keys_take_turns_and_quota_switches_at_once(settings):
+    clients = {"k1": FakeClient([ApiErr(429)] * 50), "k2": FakeClient(["ok"] * 5), "k3": FakeClient(["ok"] * 5)}
+    w = writer(settings, [])
+    w._keys = [((lambda n=n: clients[n]), n) for n in ("k1", "k2", "k3")]
+    w._turn = 0
+    assert w._call("p") == "ok"            # k1 out of quota -> k2 answers, after 2 tries not 5 x models
+    assert len(clients["k1"].models.calls) == 2
+    assert w._call("p") == "ok" and len(clients["k2"].models.calls) == 2  # next turn starts on k2
+    w._call("p")                            # k3's turn; k1 is skipped as spent
+    assert len(clients["k3"].models.calls) == 1 and len(clients["k1"].models.calls) == 2
