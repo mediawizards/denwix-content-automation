@@ -1,0 +1,90 @@
+{
+  "title": "JSON Viewer Online: Common Misunderstandings Explained",
+  "subtitle": "Clear up the most frequent confusions about using Denwix's free JSON viewer in your browser",
+  "description": "Discover the truth behind common misconceptions of the JSON Viewer Online tool. Learn how to view, search, edit, and fix JSON without sign‑up or uploads.",
+  "tags": [
+    "JSON",
+    "Online tool",
+    "Data viewer",
+    "Web development",
+    "Debugging"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "JSON viewer online",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "JSON viewer online",
+    "density": 0.58,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 59.4656119337979,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.784647212543558,
+    "fog": 10.331184668989549,
+    "smog": 10.371327730470783,
+    "ari": 8.697012195121953,
+    "wps": 15.375,
+    "spw": 1.5574912891986064,
+    "words": 861,
+    "sentences": 56,
+    "poly_pct": 10.452961672473867,
+    "long": [
+      {
+        "words": 37,
+        "text": "By recognizing that the tool runs locally, offers both tree and table views, supports inline editing, and clearly flags syntax errors, you can turn a tangled JSON payload into a clean, searchable, and editable format in minutes."
+      },
+      {
+        "words": 27,
+        "text": "It is designed to turn raw JSON text into a readable tree or table, let you search, copy paths, and edit individual values, all within the browser."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T05:23:34+00:00",
+  "words": 1118,
+  "platform": "netlify",
+  "variant_of": "articles/json-viewer/2026-12-20-mastering-json-viewer-online-from-tree-to-table-in-one-tool",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
