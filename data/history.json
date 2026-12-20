@@ -3114,9 +3114,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 0,
-          "at": "2026-12-16T09:13:51+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; too short: 817 words (m",
+          "tries": 1,
+          "at": "2026-12-20T14:47:09+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -3462,9 +3462,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 0,
-          "at": "2026-12-16T10:24:56+00:00"
+          "reason": "RuntimeError: could not produce a non-duplicate article",
+          "tries": 1,
+          "at": "2026-12-20T14:28:20+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -6325,6 +6325,21 @@
           "path": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-clarifying-common-misunderstandings-a-practical-paragraph",
           "tries": 1,
           "at": "2026-12-20T11:11:01+00:00"
+        },
+        "netlify": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase",
+          "tries": 1,
+          "at": "2026-12-20T14:46:20+00:00"
+        },
+        "wordpress": {
+          "status": "check_failed",
+          "url": null,
+          "id": null,
+          "reason": "pre-publish check failed: 17 words in a row repeat the earlier article '2026-12-20-clarifying-common-misunderstandings-a-practical-paragraph'",
+          "path": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-paragraph-length-checklist-quick-steps-for-better-writing",
+          "tries": 1,
+          "at": "2026-12-20T14:51:26+00:00"
         }
       }
     },
@@ -6484,6 +6499,15 @@
           "path": "articles/diff-checker/2026-12-20-how-to-use-a-text-diff-tool-for-easy-draft-comparison",
           "tries": 1,
           "at": "2026-12-20T11:12:52+00:00"
+        },
+        "tumblr": {
+          "status": "published",
+          "url": "https://denwix.tumblr.com/post/836530706646728704",
+          "id": "836530706646728704",
+          "reason": null,
+          "path": "articles/diff-checker/2026-12-20-how-to-fit-a-text-diff-tool-into-your-editing-workflow",
+          "tries": 1,
+          "at": "2026-12-20T14:44:16+00:00"
         }
       }
     },
@@ -6629,9 +6653,9 @@
         },
         "wordpress": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 867 words (minimum 1200)",
-          "tries": 2,
-          "at": "2026-12-20T11:03:20+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '#",
+          "tries": 3,
+          "at": "2026-12-20T14:42:12+00:00"
         },
         "tumblr": {
           "status": "published",
@@ -7555,6 +7579,204 @@
       "urls": {
         "wordpress": "https://mediawizards8.wordpress.com/2026/12/20/how-to-use-a-text-diff-tool-for-easy-draft-comparison-beginner-guide/"
       }
+    },
+    {
+      "id": "5213ec087cd8",
+      "tool_url": "https://denwix.com/diff-checker/",
+      "tool_name": "Diff Checker",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-20T14:44:10+00:00",
+      "published_at": "2026-12-20T14:44:10+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How to Fit a Text Diff Tool into Your Editing Workflow",
+      "path": "articles/diff-checker/2026-12-20-how-to-fit-a-text-diff-tool-into-your-editing-workflow",
+      "words": 1051,
+      "screenshots": 4,
+      "tags": [
+        "text comparison",
+        "editing workflow",
+        "diff tool",
+        "Denwix"
+      ],
+      "minhash": [
+        35674158955303836,
+        7861882921450380,
+        6935111497847313,
+        16053091678296899,
+        54661118336017335,
+        22969133406288310,
+        5156672692315789,
+        41770502465527240,
+        48486033388333607,
+        25257432010811883,
+        19290426655736520,
+        954210972797769,
+        841388884542224,
+        11254404059716695,
+        2341123321105160,
+        5383068099955003,
+        6246254492539447,
+        10179166064826315,
+        14559000152659851,
+        17062868152371785,
+        30576130707101724,
+        12303173415098851,
+        6890884881481063,
+        3313559896176354,
+        796497598210282,
+        3370238405984692,
+        6366268833213183,
+        35296494493451507,
+        11676577888410463,
+        65284943324511761,
+        23972881420353591,
+        60804300008835269,
+        1781648556851481,
+        18839813544658919,
+        8520314233667405,
+        4142485156485825,
+        12847393916061519,
+        9233950919805718,
+        30176693966836178,
+        58812915422406553,
+        2796328360647342,
+        3480167499572567,
+        14100070530152476,
+        8329416397439975,
+        25478918129797030,
+        9045317972399264,
+        490416769247206,
+        15896777742983641,
+        14240855089802470,
+        13061919259836668,
+        48395314385908607,
+        11586168612300137,
+        11395768924745727,
+        208406232215074,
+        1941521022822797,
+        95512173506615125,
+        77521543932672376,
+        2709135482272114,
+        4342412814921012,
+        1935943670064888,
+        9173843552503384,
+        6127157175103331,
+        21988014978100942,
+        13720327985626549
+      ],
+      "variant_of": "f02af7438937",
+      "platform": "tumblr",
+      "destinations": {
+        "tumblr": {
+          "status": "published",
+          "url": "https://denwix.tumblr.com/post/836530706646728704",
+          "id": "836530706646728704",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "tumblr": "https://denwix.tumblr.com/post/836530706646728704"
+      }
+    },
+    {
+      "id": "e991f904c4c0",
+      "tool_url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+      "tool_name": "How Many Words Go in a Paragraph (Ideal Length)",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-20T14:51:19+00:00",
+      "published_at": null,
+      "status": "variant_failed",
+      "dry_run": false,
+      "title": "Paragraph Length Checklist: Quick Steps for Better Writing",
+      "path": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-paragraph-length-checklist-quick-steps-for-better-writing",
+      "words": 2091,
+      "screenshots": 3,
+      "tags": [
+        "writing tips",
+        "paragraph length",
+        "content editing",
+        "readability"
+      ],
+      "minhash": [
+        9210880938987998,
+        4027846479475471,
+        3330871149388063,
+        6539369744971597,
+        13903643363657045,
+        7925516802595158,
+        1384850242075953,
+        2411269146699932,
+        829636188744475,
+        9484603864732558,
+        1043775574765269,
+        4682572612420566,
+        22351358906587977,
+        3019280810861222,
+        4137682104568965,
+        16574373400070304,
+        2385501049037663,
+        3764727324415544,
+        5982974755158526,
+        7029249210550535,
+        759172398035752,
+        2210539072458354,
+        3173709785610055,
+        1044730476538031,
+        1662554729348201,
+        724439701583485,
+        873458367282575,
+        1881498848209298,
+        7939365488424485,
+        17062562181250881,
+        262487643482732,
+        2889815225976343,
+        18978893079821862,
+        11625613753617388,
+        263294283055874,
+        2265482570059509,
+        20378578585223037,
+        5366536298567811,
+        862546008410828,
+        433465767504585,
+        4972216798556801,
+        16250201582808905,
+        25936712475992939,
+        4780544332924927,
+        4539071664492278,
+        15512421593131569,
+        9475352181092165,
+        5067870156831523,
+        3457501497630538,
+        390240698545108,
+        133107702567532,
+        11374096091232753,
+        6131263082026275,
+        7100072463895088,
+        7205339010132294,
+        34766059923711891,
+        12016002727223145,
+        6398605684341210,
+        13102293160045817,
+        9204125684651917,
+        6525439160991003,
+        10977844091713130,
+        7114784932674475,
+        4741531632899120
+      ],
+      "variant_of": "711ae18da5d1",
+      "platform": "wordpress",
+      "destinations": {
+        "wordpress": {
+          "status": "check_failed",
+          "url": null,
+          "id": null,
+          "reason": "pre-publish check failed: 17 words in a row repeat the earlier article '2026-12-20-clarifying-common-misunderstandings-a-practical-paragraph'",
+          "style": 3
+        }
+      },
+      "urls": {}
     }
   ],
   "daily_promos": [
