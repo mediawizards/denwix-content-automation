@@ -1,0 +1,108 @@
+{
+  "title": "Fix JSON Errors: Practical Troubleshooting Guide",
+  "subtitle": "Learn how to find syntax breaks, read parser errors, and edit broken values using a free browser-based viewer.",
+  "description": "Learn how to fix JSON errors fast. Spot syntax breaks, check line numbers, edit bad values, and inspect data with this free in-browser tree viewer.",
+  "tags": [
+    "JSON",
+    "developer tools",
+    "troubleshooting",
+    "debugging"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "fix JSON errors",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "fix JSON errors",
+    "density": 0.87,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 69.79788769809947,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.843035703442833,
+    "fog": 8.164029388548181,
+    "smog": 8.67329146075317,
+    "ari": 7.459788693909772,
+    "wps": 13.36046511627907,
+    "spw": 1.4595300261096606,
+    "words": 1149,
+    "sentences": 86,
+    "poly_pct": 7.049608355091384,
+    "long": [
+      {
+        "words": 29,
+        "text": "If you need to clean up messy indentation across the entire file before editing, pairing your workflow with a JSON Formatter keeps your document neat and easy to read."
+      },
+      {
+        "words": 29,
+        "text": "If you need to compare two API responses to track down missing attributes, a companion tool like JSON Diff Online highlights differences between payloads before you inspect specific records."
+      },
+      {
+        "words": 26,
+        "text": "Use the tree and table views to fix JSON errors quickly, keep your private data safe in your browser, and keep your software projects moving forward."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T09:28:51+00:00",
+  "words": 1377,
+  "platform": "wordpress",
+  "variant_of": "articles/json-viewer/2026-12-20-mastering-json-viewer-online-from-tree-to-table-in-one-tool",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "JSON Formatter",
+        "url": "https://denwix.com/json-formatter/"
+      },
+      {
+        "anchor": "JSON Diff Online",
+        "url": "https://denwix.com/json-diff/"
+      },
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "JSON Stringify Online",
+        "url": "https://denwix.com/json-stringify/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
