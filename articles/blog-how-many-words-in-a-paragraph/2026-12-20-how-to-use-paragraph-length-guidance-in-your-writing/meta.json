@@ -1,0 +1,91 @@
+{
+  "title": "How to Use Paragraph Length Guidance in Your Writing Workflow",
+  "subtitle": "A practical workflow that places paragraph length rules inside larger projects",
+  "description": "Learn how paragraph length rules fit into content creation workflows, from drafting to publishing, with step‑by‑step guidance.",
+  "tags": [
+    "writing workflow",
+    "paragraph length",
+    "content creation",
+    "editing",
+    "blog writing"
+  ],
+  "tool": "How Many Words Go in a Paragraph (Ideal Length)",
+  "tool_url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "paragraph length",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "paragraph length",
+    "density": 0.84,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 61 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 55.97540624159271,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.70904761904762,
+    "fog": 11.975679311272533,
+    "smog": 11.614690334993394,
+    "ari": 9.314199623352167,
+    "wps": 13.11111111111111,
+    "spw": 1.62590799031477,
+    "words": 826,
+    "sentences": 63,
+    "poly_pct": 16.82808716707022,
+    "long": [
+      {
+        "words": 44,
+        "text": "The goal of this guide is to show how the How Many Words Go in a Paragraph (Ideal Length) tool can be woven into a larger writing process—from brainstorming to final proof‑read—so that every paragraph serves a single idea and keeps the reader engaged."
+      },
+      {
+        "words": 28,
+        "text": "For a deeper dive into how paragraph length can be applied to specific projects, visit the original blog post: How Many Words Go in a Paragraph (Ideal Length)."
+      },
+      {
+        "words": 27,
+        "text": "By embedding the How Many Words Go in a Paragraph (Ideal Length) checker into your writing workflow, you create a systematic approach to readability, consistency, and efficiency."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T15:38:27+00:00",
+  "words": 1023,
+  "platform": "wordpress",
+  "variant_of": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-troubleshooting-words-in-a-paragraph-how-to-fix-flow",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "How Many Words Go in a Paragraph (Ideal Length)",
+        "url": "https://denwix.com/blog/how-many-words-in-a-paragraph/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) guide section on Denwix with the \"The Right Paragraph Length for Each..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
