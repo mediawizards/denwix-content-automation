@@ -1,0 +1,95 @@
+{
+  "title": "How to Use a JSON Viewer Online: Step-by-Step Guide",
+  "subtitle": "Inspect nested data, search properties, and edit values right in your web browser.",
+  "description": "Learn how to use a JSON viewer online to explore complex data trees, inspect tables, find values, and copy paths without any server uploads.",
+  "tags": [
+    "JSON",
+    "Web Development",
+    "API Testing",
+    "Developer Tools"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "JSON viewer online",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "JSON viewer online",
+    "density": 0.75,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 60.247074369548415,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.225198886644389,
+    "fog": 9.335241056384573,
+    "smog": 9.707055575295549,
+    "ari": 8.561404261657188,
+    "wps": 13.561797752808989,
+    "spw": 1.5700082850041426,
+    "words": 1207,
+    "sentences": 89,
+    "poly_pct": 9.776304888152444,
+    "long": []
+  },
+  "generated_at": "2026-12-20T09:47:28+00:00",
+  "words": 1402,
+  "platform": "tumblr",
+  "variant_of": "articles/json-viewer/2026-12-20-mastering-json-viewer-online-from-tree-to-table-in-one-tool",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON viewer online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "JSON stringify online",
+        "url": "https://denwix.com/json-stringify/"
+      },
+      {
+        "anchor": "JSON diff online",
+        "url": "https://denwix.com/json-diff/"
+      },
+      {
+        "anchor": "JSON formatter",
+        "url": "https://denwix.com/json-formatter/"
+      },
+      {
+        "anchor": "JSON viewer online",
+        "url": "https://denwix.com/json-viewer/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
