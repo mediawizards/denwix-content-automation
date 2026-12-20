@@ -1,0 +1,87 @@
+{
+  "title": "How to Inspect JSON Data Without Costly Mistakes",
+  "subtitle": "Avoid broken syntax, missed values, and nesting headaches when working with raw API payloads.",
+  "description": "Learn how to inspect JSON data safely, spot missing values, avoid syntax mistakes, and navigate complex trees using a clean browser tool.",
+  "tags": [
+    "JSON",
+    "Web Development",
+    "API Testing",
+    "Data Tools"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "inspect JSON data",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "inspect JSON data",
+    "density": 0.77,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.10992735042737,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.642325735992401,
+    "fog": 8.858537511870844,
+    "smog": 9.444778638647367,
+    "ari": 7.81344729344729,
+    "wps": 11.7,
+    "spw": 1.5821462488129154,
+    "words": 1053,
+    "sentences": 90,
+    "poly_pct": 10.446343779677113,
+    "long": []
+  },
+  "generated_at": "2026-12-20T09:21:26+00:00",
+  "words": 1249,
+  "platform": "telegraph",
+  "variant_of": "articles/json-viewer/2026-12-20-mastering-json-viewer-online-from-tree-to-table-in-one-tool",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "JSON Formatter",
+        "url": "https://denwix.com/json-formatter/"
+      },
+      {
+        "anchor": "JSON Diff Online",
+        "url": "https://denwix.com/json-diff/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
