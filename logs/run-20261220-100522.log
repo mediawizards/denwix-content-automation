@@ -1,0 +1,103 @@
+2026-12-20T10:05:22Z INFO    [main] Run started (dry_run=False) log=run-20261220-100522.log
+2026-12-20T10:05:22Z INFO    [main] Platform articles waiting: 52, this run writes up to 6
+2026-12-20T10:05:23Z INFO    [main] === Own telegraph article for JSON Viewer Online | angle: explain the underlying concept, then show how the tool applies it
+2026-12-20T10:05:25Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-20T10:07:22Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:07:22Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 4 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 13% of words have 3+ syllables; avoid phrases: seamless
+2026-12-20T10:08:26Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:08:26Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 6 uses)
+2026-12-20T10:08:27Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-20T10:09:08Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:09:08Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.32%, 5 uses); readability: Flesch Reading Ease 48 (Hard), needs 60+; 15% of words have 3+ syllables; readability: 4 sentences run past 25 words (max 3)
+2026-12-20T10:09:36Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:09:36Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-20T10:09:36Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 48 (Hard), needs 60+; 15% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-20T10:09:59Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:10:06Z INFO    [cover] Cover image saved (46 KB)
+2026-12-20T10:10:13Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-20T10:10:21Z INFO    [main] Own article on telegraph: https://telegra.ph/JSON-Tree-Viewer-How-to-Inspect-and-Edit-Nested-Data-12-20
+2026-12-20T10:10:41Z INFO    [main] === Own wordpress article for JSON Viewer Online | angle: common mistakes and how to avoid them
+2026-12-20T10:10:42Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-20T10:12:11Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:12:11Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 4 uses); readability: Flesch Reading Ease 47 (Hard), needs 60+; 15% of words have 3+ syllables
+2026-12-20T10:13:22Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:13:22Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 4 uses)
+2026-12-20T10:15:19Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:15:19Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.43%, 6 uses)
+2026-12-20T10:16:15Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:16:16Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-20T10:16:16Z WARNING [main] Draft 'How to Inspect JSON Data: 5 Common Mistakes to Avoid' too similar to 'Canonical Host Redirects: Common Setup Mistakes to Avoid' (attempt 1)
+2026-12-20T10:16:22Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-20T10:16:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-20T10:18:22Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-20T10:18:22Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 4 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 13% of words have 3+ syllables
+2026-12-20T10:20:08Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:20:09Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-20T10:20:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-20T10:21:47Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:21:47Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 4 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-20T10:21:47Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-20T10:21:57Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-20T10:23:10Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:23:10Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-20T10:23:10Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-20T10:23:11Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-20T10:24:03Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:24:03Z WARNING [main] Draft 'JSON Viewer Online: Common Mistakes and How to Avoid Them' too similar to '7 Website Crawl Mistakes and How to Avoid Them' (attempt 2)
+2026-12-20T10:24:03Z ERROR   [main] Own article for wordpress failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 375, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-20T10:24:23Z INFO    [main] === Own tumblr article for JSON Viewer Online | angle: quick checklist for getting good results
+2026-12-20T10:26:14Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:26:14Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.46%, 6 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-20T10:27:18Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:27:18Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.23%, 3 uses)
+2026-12-20T10:29:57Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:29:57Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 4 uses); readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2026-12-20T10:31:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:31:27Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-20T10:31:27Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 10% of words have 3+ syllables
+2026-12-20T10:31:28Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-20T10:33:30Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:33:30Z WARNING [gemini] Readability pass 1 not kept (Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.49%, 8 uses))
+2026-12-20T10:33:30Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 10% of words have 3+ syllables
+2026-12-20T10:33:31Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-20T10:34:33Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:34:33Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 10% of words have 3+ syllables
+2026-12-20T10:34:33Z WARNING [main] Draft 'JSON Viewer Online Checklist: Inspect and Edit Data Fast' too similar to 'JSON Tree Viewer: How to Inspect and Edit Nested Data' (attempt 1)
+2026-12-20T10:35:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:35:55Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 4 uses)
+2026-12-20T10:35:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-20T10:37:24Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:37:24Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-20T10:37:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-20T10:38:59Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-20T10:38:59Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.37%, 5 uses)
+2026-12-20T10:40:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:40:23Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-20T10:40:23Z WARNING [main] Draft 'How to Use a JSON Viewer Online: A Quick Checklist' too similar to 'How to Redirect www to Non www: A Quick Setup Checklist' (attempt 2)
+2026-12-20T10:40:23Z ERROR   [main] Own article for tumblr failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 375, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-20T10:40:43Z INFO    [main] === Own netlify article for Diff Checker | angle: step-by-step beginner tutorial
+2026-12-20T10:41:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:41:17Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-20T10:42:26Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-20T10:42:27Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 4 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-20T10:42:28Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
