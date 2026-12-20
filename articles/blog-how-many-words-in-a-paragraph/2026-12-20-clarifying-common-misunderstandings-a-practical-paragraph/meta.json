@@ -1,0 +1,146 @@
+{
+  "title": "Clarifying Common Misunderstandings: A Practical Paragraph Length Guide",
+  "subtitle": "Why the rules around paragraph size often cause confusion and how to apply them correctly",
+  "description": "Discover a clear paragraph length guide that untangles common myths, shows ideal word counts for different writing contexts, and offers practical tips.",
+  "tags": [
+    "writing",
+    "paragraph length",
+    "content tips",
+    "editing"
+  ],
+  "tool": "How Many Words Go in a Paragraph (Ideal Length)",
+  "tool_url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "paragraph length guide",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "paragraph length guide",
+    "density": 0.6,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 71 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 57.756612630378726,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.343892014654752,
+    "fog": 11.935283562002319,
+    "smog": 11.552084857699999,
+    "ari": 8.703893790422072,
+    "wps": 12.641304347826088,
+    "spw": 1.6104901117798796,
+    "words": 1163,
+    "sentences": 92,
+    "poly_pct": 17.196904557179707,
+    "long": [
+      {
+        "words": 34,
+        "text": "The same thing happens when you draft a blog post or a school essay: you either write one‑sentence paragraphs that look choppy, or you let a single idea stretch across a wall of text."
+      },
+      {
+        "words": 34,
+        "text": "By focusing on the paragraph length guide—matching word‑count ranges to the writing context and always prioritizing a single, clear idea—you can produce clearer, more engaging content across blogs, essays, emails, fiction, and technical documents."
+      },
+      {
+        "words": 32,
+        "text": "In this article we’ll separate fact from fiction, walk through the typical word‑count ranges for several common writing situations, and give you concrete steps to decide when a new paragraph really belongs."
+      },
+      {
+        "words": 29,
+        "text": "The key is to let the content dictate the break, then use the paragraph length guide to verify that the paragraph sits within a sensible range for its medium."
+      },
+      {
+        "words": 27,
+        "text": "Word counts are useful only as a secondary check: if a paragraph exceeds the typical upper bound for its genre, it probably houses more than one idea."
+      },
+      {
+        "words": 27,
+        "text": "The visual impact of a paragraph is stronger on small screens, so leaning toward the lower end of the range (e.g., 40‑50 words for blogs) improves readability."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T11:11:00+00:00",
+  "words": 1420,
+  "platform": "telegraph",
+  "variant_of": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-troubleshooting-words-in-a-paragraph-how-to-fix-flow",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "How Many Words Go in a Paragraph (Ideal Length)",
+        "url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) guide section on Denwix with the \"The Right Paragraph Length for Each..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: full page view including the tool and its guide"
+    }
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 17% of words have 3+ syllables",
+      "readability: 6 sentences run past 25 words (max 3)",
+      "no screenshots in the article",
+      "title is 71 characters (Yoast prefers 60 or fewer)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 59",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'paragraph length guide': density 0.58%, 8 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.001,
+      "closest": "2026-12-20-troubleshooting-words-in-a-paragraph-how-to-fix-flow",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.001
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "paragraph length guide",
+      "density": 0.58,
+      "uses": 8,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": [
+        "title is 71 characters (Yoast prefers 60 or fewer)"
+      ]
+    }
+  }
+}

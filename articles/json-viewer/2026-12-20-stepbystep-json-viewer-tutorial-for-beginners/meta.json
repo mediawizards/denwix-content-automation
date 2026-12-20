@@ -1,0 +1,132 @@
+{
+  "title": "Step‑by‑Step JSON Viewer Tutorial for Beginners",
+  "subtitle": "Learn how to open, explore, search and edit JSON data using Denwix's free online viewer",
+  "description": "A beginner-friendly JSON viewer tutorial shows how to load, browse, search, copy paths and edit values with Denwix's free online tool.",
+  "tags": [
+    "JSON",
+    "viewer",
+    "tutorial",
+    "beginner",
+    "online tool"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "JSON viewer tutorial",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "JSON viewer tutorial",
+    "density": 0.51,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 70.59086455538954,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.487150856093482,
+    "fog": 7.940809823020003,
+    "smog": 8.62455149775513,
+    "ari": 6.170306609293704,
+    "wps": 12.373134328358208,
+    "spw": 1.4620024125452353,
+    "words": 829,
+    "sentences": 67,
+    "poly_pct": 7.478890229191797,
+    "long": [
+      {
+        "words": 29,
+        "text": "In this guide we will walk through the entire workflow: loading data, navigating the tree, using the table view, searching, copying paths, fixing common errors, and editing a value."
+      },
+      {
+        "words": 29,
+        "text": "By following the steps above you can load data, explore it as a tree or table, search for specific items, copy paths, edit values safely, and export the result."
+      },
+      {
+        "words": 26,
+        "text": "Give the free viewer a try next time you receive a raw API response – you’ll see the data much more clearly and avoid common syntax pitfalls."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T11:05:26+00:00",
+  "words": 1067,
+  "platform": "tumblr",
+  "variant_of": "articles/json-viewer/2026-12-20-mastering-json-viewer-online-from-tree-to-table-in-one-tool",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "no screenshots in the article"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 71",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'JSON viewer tutorial': density 0.5%, 5 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.006,
+      "closest": "2026-12-20-how-web-developers-use-a-json-viewer-to-speed-up-debugging",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.003
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "JSON viewer tutorial",
+      "density": 0.5,
+      "uses": 5,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
+}

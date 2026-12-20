@@ -1,0 +1,139 @@
+{
+  "title": "How to Use a Text Diff Tool for Easy Draft Comparison – Beginner Guide",
+  "subtitle": "Step‑by‑step tutorial for comparing two versions of any text with Denwix’s free Diff Checker",
+  "description": "Learn how to compare two drafts line by line with the free text diff tool from Denwix. No account, no uploads, just clear visual changes.",
+  "tags": [
+    "diff tool",
+    "text comparison",
+    "beginner tutorial",
+    "Denwix"
+  ],
+  "tool": "Diff Checker",
+  "tool_url": "https://denwix.com/diff-checker/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "text diff tool",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "text diff tool",
+    "density": 0.5,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 70 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 65.29468992045216,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.2318043053520356,
+    "fog": 9.22928616286372,
+    "smog": 9.701314574385464,
+    "ari": 7.927426208917733,
+    "wps": 12.397058823529411,
+    "spw": 1.5243179122182682,
+    "words": 843,
+    "sentences": 68,
+    "poly_pct": 10.676156583629894,
+    "long": [
+      {
+        "words": 27,
+        "text": "This guide walks you through Denwix’s free online Diff Checker, from opening the page to interpreting the results, using only the features listed on the official site."
+      },
+      {
+        "words": 26,
+        "text": "Whether you are a writer, editor, programmer, or anyone who needs to spot differences, the steps below will let you compare two texts quickly and accurately."
+      },
+      {
+        "words": 26,
+        "text": "For a typical article, word mode keeps the view tidy; for a script or CSV file, line mode makes it easy to see which rows changed."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T11:12:51+00:00",
+  "words": 1035,
+  "platform": "wordpress",
+  "variant_of": "articles/diff-checker/2026-12-20-checklist-to-compare-two-texts-for-fast-accurate-edits",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Diff Checker",
+        "url": "https://denwix.com/diff-checker/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Diff Checker on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Diff Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Diff Checker guide section on Denwix with the \"What a Diff Checker Shows You That Your Eyes Miss\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Diff Checker on Denwix: full page view including the tool and its guide"
+    }
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "no screenshots in the article",
+      "title is 70 characters (Yoast prefers 60 or fewer)",
+      "Yoast SEO: density 0.49% after screenshots were added"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 66",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'text diff tool': density 0.49%, 5 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.005,
+      "closest": "2026-12-20-common-misunderstandings-about-the-diff-checker-and-how-to",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": false,
+      "focus_keyphrase": "text diff tool",
+      "density": 0.49,
+      "uses": 5,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": false,
+        "meta_length_ok": true
+      },
+      "gaps": [
+        "density_ok"
+      ],
+      "warnings": [
+        "title is 70 characters (Yoast prefers 60 or fewer)"
+      ]
+    }
+  }
+}

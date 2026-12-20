@@ -1,0 +1,140 @@
+{
+  "title": "Common Misunderstandings About the Diff Checker and How to Clear Them",
+  "subtitle": "A practical guide that separates fact from myth for Denwix's free online diff tool",
+  "description": "Learn the truth behind common diff checker myths. This guide explains how Denwix's free Diff Checker works, step by step, with real examples.",
+  "tags": [
+    "diff checker",
+    "text comparison",
+    "online tools",
+    "Denwix"
+  ],
+  "tool": "Diff Checker",
+  "tool_url": "https://denwix.com/diff-checker/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "diff checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "diff checker",
+    "density": 1.32,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 69 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 60.360849524596944,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.947654678241701,
+    "fog": 9.82723806899086,
+    "smog": 10.145493431077039,
+    "ari": 8.686960865371368,
+    "wps": 12.508474576271187,
+    "spw": 1.58130081300813,
+    "words": 738,
+    "sentences": 59,
+    "poly_pct": 12.059620596205962,
+    "long": [
+      {
+        "words": 27,
+        "text": "In fact, many users do not know how the Diff Checker decides what to highlight, which mode to use, or whether their data ever leaves the browser."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T11:08:11+00:00",
+  "words": 987,
+  "platform": "netlify",
+  "variant_of": "articles/diff-checker/2026-12-20-checklist-to-compare-two-texts-for-fast-accurate-edits",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON Diff Online",
+        "url": "https://denwix.com/json-diff/"
+      },
+      {
+        "anchor": "Plagiarism Checker",
+        "url": "https://denwix.com/plagiarism-checker/"
+      },
+      {
+        "anchor": "Proxy Checker",
+        "url": "https://denwix.com/proxy-checker/"
+      },
+      {
+        "anchor": "Diff Checker",
+        "url": "https://denwix.com/diff-checker/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Diff Checker on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Diff Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Diff Checker guide section on Denwix with the \"What a Diff Checker Shows You That Your Eyes Miss\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Diff Checker on Denwix: full page view including the tool and its guide"
+    }
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "no screenshots in the article",
+      "title is 69 characters (Yoast prefers 60 or fewer)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 62",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'diff checker': density 1.5%, 14 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.007,
+      "closest": "2026-12-20-troubleshooting-common-issues-with-the-diff-checker-tool",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "diff checker",
+      "density": 1.5,
+      "uses": 14,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": [
+        "title is 69 characters (Yoast prefers 60 or fewer)"
+      ]
+    }
+  }
+}
