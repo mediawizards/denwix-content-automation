@@ -1,0 +1,92 @@
+{
+  "title": "How to Fit a Text Diff Tool into Your Editing Workflow",
+  "subtitle": "A step‑by‑step guide to using Denwix’s free Diff Checker while drafting and revising documents",
+  "description": "Learn how to slot the free Denwix text diff tool into your editing workflow. Follow a clear guide to compare drafts line by line or word by word.",
+  "tags": [
+    "text comparison",
+    "editing workflow",
+    "diff tool",
+    "Denwix"
+  ],
+  "tool": "Diff Checker",
+  "tool_url": "https://denwix.com/diff-checker/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "text diff tool",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "text diff tool",
+    "density": 0.51,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 65.59736314760511,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.260329640490934,
+    "fog": 9.803910068426198,
+    "smog": 10.125756701596842,
+    "ari": 7.436751384815899,
+    "wps": 12.681818181818182,
+    "spw": 1.5173237753882916,
+    "words": 837,
+    "sentences": 66,
+    "poly_pct": 11.827956989247312,
+    "long": [
+      {
+        "words": 27,
+        "text": "By placing the diff step right after you finish a revision, you catch accidental deletions, unintended wording changes, and formatting slips before they reach the final version."
+      },
+      {
+        "words": 26,
+        "text": "If you see a single missing space highlighted, you can toggle an ignore‑whitespace option (if available) to hide those tiny changes and focus on substantive edits."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T14:44:01+00:00",
+  "words": 1051,
+  "platform": "tumblr",
+  "variant_of": "articles/diff-checker/2026-12-20-checklist-to-compare-two-texts-for-fast-accurate-edits",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Denwix Diff Checker",
+        "url": "https://denwix.com/diff-checker/"
+      },
+      {
+        "anchor": "Keyword Density Checker",
+        "url": "https://denwix.com/keyword-density-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Diff Checker on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Diff Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Diff Checker guide section on Denwix with the \"What a Diff Checker Shows You That Your Eyes Miss\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Diff Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
