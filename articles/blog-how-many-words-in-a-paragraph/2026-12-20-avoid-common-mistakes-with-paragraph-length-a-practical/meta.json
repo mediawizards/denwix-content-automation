@@ -1,0 +1,87 @@
+{
+  "title": "Avoid Common Mistakes with Paragraph Length – A Practical Guide",
+  "subtitle": "Learn how to spot and fix paragraph length errors in blogs, essays, emails, and more.",
+  "description": "Discover common paragraph length mistakes and how to avoid them. Follow this practical guide for blogs, essays, emails, and fiction.",
+  "tags": [
+    "writing",
+    "paragraphs",
+    "content tips",
+    "editing",
+    "style guide"
+  ],
+  "tool": "How Many Words Go in a Paragraph (Ideal Length)",
+  "tool_url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "paragraph length guide",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "paragraph length guide",
+    "density": 0.5,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 63 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 66.6333198380567,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.233099415204681,
+    "fog": 10.688439046333784,
+    "smog": 10.760729042750562,
+    "ari": 8.234186234817813,
+    "wps": 13.153846153846153,
+    "spw": 1.4994152046783626,
+    "words": 855,
+    "sentences": 65,
+    "poly_pct": 13.567251461988304,
+    "long": [
+      {
+        "words": 38,
+        "text": "In the next few minutes you’ll see why a paragraph that’s too long or too short can hurt clarity, how different writing contexts change the ideal size, and simple steps to keep each paragraph in the right shape."
+      },
+      {
+        "words": 30,
+        "text": "Use the paragraph length guide to check your work, split when ideas change, and adjust for the specific context—whether you’re writing a blog, an essay, an email, or a story."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T18:34:11+00:00",
+  "words": 1060,
+  "platform": "tumblr",
+  "variant_of": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-troubleshooting-words-in-a-paragraph-how-to-fix-flow",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "How Many Words Go in a Paragraph (Ideal Length)",
+        "url": "https://denwix.com/blog/how-many-words-in-a-paragraph/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) guide section on Denwix with the \"The Right Paragraph Length for Each..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
