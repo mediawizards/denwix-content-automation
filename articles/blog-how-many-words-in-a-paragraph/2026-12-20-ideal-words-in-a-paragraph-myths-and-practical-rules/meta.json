@@ -1,0 +1,92 @@
+{
+  "title": "Ideal Words in a Paragraph: Myths and Practical Rules",
+  "subtitle": "Discover how many words belong in a paragraph across blogs, essays, emails, and fiction.",
+  "description": "Wondering how many words in a paragraph make sense? Learn ideal targets for web content, essays, emails, and stories with clear tips.",
+  "tags": [
+    "Writing Tips",
+    "Content Editing",
+    "Blogging",
+    "Paragraph Length"
+  ],
+  "tool": "How Many Words Go in a Paragraph (Ideal Length)",
+  "tool_url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "words in a paragraph",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "words in a paragraph",
+    "density": 0.51,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.69191610353184,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.596112711972463,
+    "fog": 11.019956649241363,
+    "smog": 10.98471626539197,
+    "ari": 8.420156190233328,
+    "wps": 12.963636363636363,
+    "spw": 1.5364656381486677,
+    "words": 1426,
+    "sentences": 110,
+    "poly_pct": 14.586255259467041,
+    "long": [
+      {
+        "words": 29,
+        "text": "A typical academic paragraph opens with a clear topic sentence, provides supporting facts and analysis, and ends with a sentence that ties the point back to your main thesis."
+      },
+      {
+        "words": 27,
+        "text": "This length allows room for an introductory topic sentence, supporting data or analysis, and a concluding remark that explains how the evidence ties into the larger argument."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T10:07:20+00:00",
+  "words": 1671,
+  "platform": "telegraph",
+  "variant_of": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-troubleshooting-words-in-a-paragraph-how-to-fix-flow",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "How Many Words Go in a Paragraph (Ideal Length)",
+        "url": "https://denwix.com/blog/how-many-words-in-a-paragraph/"
+      },
+      {
+        "anchor": "Title and Meta Description Length Checker",
+        "url": "https://denwix.com/title-description-length-checker/"
+      },
+      {
+        "anchor": "How Many Words Go in a Paragraph (Ideal Length)",
+        "url": "https://denwix.com/blog/how-many-words-in-a-paragraph/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) guide section on Denwix with the \"The Right Paragraph Length for Each..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "How Many Words Go in a Paragraph (Ideal Length) on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
