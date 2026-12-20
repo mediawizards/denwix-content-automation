@@ -1,0 +1,152 @@
+{
+  "title": "Simplify Your Site with a www to non-www Redirect",
+  "subtitle": "How a free tool turns a simple domain choice into a single‑hop, HTTPS‑only URL for Apache and Nginx",
+  "description": "Use a free generator to create a www to non‑www redirect with HTTPS in one hop for Apache or Nginx. No uploads, no loops, just clean rules.",
+  "tags": [
+    "web hosting",
+    "redirects",
+    "Apache",
+    "Nginx",
+    "SEO"
+  ],
+  "tool": "Redirect www To Non www",
+  "tool_url": "https://denwix.com/www-redirect-generator/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "www to non-www redirect",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "www to non-www redirect",
+    "density": 0.73,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 58.83580550310225,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.097284596708931,
+    "fog": 11.073925006743998,
+    "smog": 10.98471626539197,
+    "ari": 8.205343943889936,
+    "wps": 12.254545454545454,
+    "spw": 1.6023738872403561,
+    "words": 674,
+    "sentences": 55,
+    "poly_pct": 15.43026706231454,
+    "long": []
+  },
+  "generated_at": "2026-12-20T18:30:59+00:00",
+  "words": 927,
+  "platform": "telegraph",
+  "variant_of": "articles/www-redirect-generator/2026-12-16-how-to-redirect-www-to-non-www-a-quick-setup-checklist",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Redirect www To Non www",
+        "url": "https://denwix.com/www-redirect-generator/",
+        "inserted": true
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "http://www.example.com`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://example.com`,",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "http://`,",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`,",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://%1/$1",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "http://www.example.com/page`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://example.com/page`.",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://www.example.com$request_uri;",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://www.example.com$request_uri;",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "http://www`,",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "http://naked`,",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://www`,",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://naked`.",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`.",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Redirect www To Non www tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Redirect www To Non www working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Redirect www To Non www guide section on Denwix with the \"How the www and Non-www Redirect Generator Works, Step...\"..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Redirect www To Non www on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
