@@ -88,5 +88,45 @@
       "file": "full-page.png",
       "alt": "Diff Checker on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "Yoast SEO: density 0.49% after screenshots were added"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 66",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'text diff tool': density 0.49%, 5 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.011,
+      "closest": "2026-12-20-how-to-use-a-text-diff-tool-for-easy-draft-comparison",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": false,
+      "focus_keyphrase": "text diff tool",
+      "density": 0.49,
+      "uses": 5,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": false,
+        "meta_length_ok": true
+      },
+      "gaps": [
+        "density_ok"
+      ],
+      "warnings": []
+    }
+  }
 }
