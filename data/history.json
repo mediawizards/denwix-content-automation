@@ -3462,9 +3462,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 1,
-          "at": "2026-12-20T14:28:20+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; make the meta description 120-156 c",
+          "tries": 2,
+          "at": "2026-12-20T15:44:42+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -4106,9 +4106,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "JSONDecodeError: Expecting ',' delimiter: line 13 column 9828 (char 10318)",
-          "tries": 3,
-          "at": "2026-12-18T14:14:41+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3",
+          "tries": 1,
+          "at": "2026-12-20T15:33:41+00:00"
         },
         "wordpress": {
           "status": "published",
@@ -5603,9 +5603,9 @@
         },
         "wordpress": {
           "status": "failed",
-          "reason": "GeminiError: 429 quota on GEMINI_API_KEY_5",
-          "tries": 2,
-          "at": "2026-12-19T18:33:06+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (d",
+          "tries": 3,
+          "at": "2026-12-20T15:48:03+00:00"
         }
       }
     },
@@ -6328,18 +6328,24 @@
         },
         "netlify": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase",
-          "tries": 1,
-          "at": "2026-12-20T14:46:20+00:00"
+          "reason": "GeminiError: Article failed quality checks: missing focus keyphrase; too short: 0 words (minimum 1200); only 0 '##' sections (need at least 4); readability: no full sentences found; missing subtitle; no markdown t",
+          "tries": 2,
+          "at": "2026-12-20T15:42:11+00:00"
         },
         "wordpress": {
-          "status": "check_failed",
-          "url": null,
-          "id": null,
-          "reason": "pre-publish check failed: 17 words in a row repeat the earlier article '2026-12-20-clarifying-common-misunderstandings-a-practical-paragraph'",
-          "path": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-paragraph-length-checklist-quick-steps-for-better-writing",
+          "status": "published",
+          "url": "https://mediawizards8.wordpress.com/2026/12/20/how-to-use-paragraph-length-guidance-in-your-writing-workflow/",
+          "id": "45",
+          "reason": null,
+          "path": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-how-to-use-paragraph-length-guidance-in-your-writing",
+          "tries": 2,
+          "at": "2026-12-20T15:38:54+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 833 words (minimum 1200); only 0 '##' sections (need at least 4); readab",
           "tries": 1,
-          "at": "2026-12-20T14:51:26+00:00"
+          "at": "2026-12-20T15:40:43+00:00"
         }
       }
     },
@@ -7777,6 +7783,107 @@
         }
       },
       "urls": {}
+    },
+    {
+      "id": "0f10abaca761",
+      "tool_url": "https://denwix.com/blog/how-many-words-in-a-paragraph/",
+      "tool_name": "How Many Words Go in a Paragraph (Ideal Length)",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-20T15:38:47+00:00",
+      "published_at": "2026-12-20T15:38:47+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How to Use Paragraph Length Guidance in Your Writing Workflow",
+      "path": "articles/blog-how-many-words-in-a-paragraph/2026-12-20-how-to-use-paragraph-length-guidance-in-your-writing",
+      "words": 1023,
+      "screenshots": 3,
+      "tags": [
+        "writing workflow",
+        "paragraph length",
+        "content creation",
+        "editing",
+        "blog writing"
+      ],
+      "minhash": [
+        13487587017806745,
+        39080956035029046,
+        6143885838936348,
+        27838513283751886,
+        5810955151688478,
+        7974454470210360,
+        18363262027178100,
+        3668441964141263,
+        79954882755737934,
+        32837807173268432,
+        32487467000519801,
+        35072174004868259,
+        5249258869460725,
+        25411105312671407,
+        17111196468995199,
+        2207919048558132,
+        8460420813828106,
+        10933577987512165,
+        29239312539373837,
+        10967750416245973,
+        31352713387371326,
+        7424856130202468,
+        17366762855874474,
+        35168648035325928,
+        324455370417974,
+        17391774677840301,
+        2578756477812426,
+        6130728820017319,
+        3973828726368681,
+        9270804023957791,
+        13596223748767206,
+        24321475680510742,
+        16962543633242059,
+        23894759033374526,
+        1217683483863204,
+        34197664444828704,
+        18075731672149634,
+        6799049386706948,
+        8783780811282002,
+        168430271938534,
+        837394311722511,
+        3370494625178494,
+        38217573320878198,
+        25890663577016344,
+        23195121435398680,
+        45564036727641498,
+        5307522716098540,
+        5776533881762594,
+        5368247745225477,
+        14319542225464455,
+        6294640730925290,
+        7636783756154025,
+        27921435545721209,
+        22694278409247040,
+        56276556950860157,
+        13183563635679048,
+        38089723421995802,
+        4441200232448127,
+        4921004061529502,
+        5350209171168838,
+        2830021671768114,
+        711794944287697,
+        10713016721804801,
+        39253080765433763
+      ],
+      "variant_of": "711ae18da5d1",
+      "platform": "wordpress",
+      "destinations": {
+        "wordpress": {
+          "status": "published",
+          "url": "https://mediawizards8.wordpress.com/2026/12/20/how-to-use-paragraph-length-guidance-in-your-writing-workflow/",
+          "id": "45",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "wordpress": "https://mediawizards8.wordpress.com/2026/12/20/how-to-use-paragraph-length-guidance-in-your-writing-workflow/"
+      }
     }
   ],
   "daily_promos": [
