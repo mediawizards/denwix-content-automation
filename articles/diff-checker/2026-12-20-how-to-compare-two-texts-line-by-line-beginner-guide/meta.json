@@ -1,0 +1,83 @@
+{
+  "title": "How to Compare Two Texts Line by Line (Beginner Guide)",
+  "subtitle": "Spot every change, addition, and deletion between two drafts quickly without uploading files.",
+  "description": "Learn how to compare two texts line by line or word by word. Spot every change, addition, and deletion quickly in your browser with zero file uploads.",
+  "tags": [
+    "diff checker",
+    "text comparison",
+    "proofreading",
+    "editing tools"
+  ],
+  "tool": "Diff Checker",
+  "tool_url": "https://denwix.com/diff-checker/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "compare two texts",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "compare two texts",
+    "density": 0.52,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 74.06476747839751,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.082506240726193,
+    "fog": 8.062969363707778,
+    "smog": 8.6894789155246,
+    "ari": 6.940328620057606,
+    "wps": 12.694736842105263,
+    "spw": 1.4170812603648424,
+    "words": 1206,
+    "sentences": 95,
+    "poly_pct": 7.462686567164179,
+    "long": []
+  },
+  "generated_at": "2026-12-20T10:09:31+00:00",
+  "words": 1425,
+  "platform": "wordpress",
+  "variant_of": "articles/diff-checker/2026-12-20-checklist-to-compare-two-texts-for-fast-accurate-edits",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Diff Checker",
+        "url": "https://denwix.com/diff-checker/"
+      },
+      {
+        "anchor": "JSON Diff Online",
+        "url": "https://denwix.com/json-diff/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Diff Checker on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Diff Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Diff Checker guide section on Denwix with the \"What a Diff Checker Shows You That Your Eyes Miss\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Diff Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
