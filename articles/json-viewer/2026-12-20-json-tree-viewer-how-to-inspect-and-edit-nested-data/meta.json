@@ -1,0 +1,95 @@
+{
+  "title": "JSON Tree Viewer: How to Inspect and Edit Nested Data",
+  "subtitle": "Understand hierarchical data structures and inspect nested payloads with browser-based tree and table views.",
+  "description": "Inspect nested payloads with a free JSON tree viewer. Explore folding branches, switch to table view, copy exact paths, and edit values in your browser.",
+  "tags": [
+    "JSON",
+    "Web Development",
+    "Data Formats",
+    "Debugging"
+  ],
+  "tool": "JSON Viewer Online",
+  "tool_url": "https://denwix.com/json-viewer/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "JSON tree viewer",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "JSON tree viewer",
+    "density": 0.64,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 71.38621877450434,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.428617427778402,
+    "fog": 7.705920864294338,
+    "smog": 8.367124394513844,
+    "ari": 6.7857273813524515,
+    "wps": 12.584070796460177,
+    "spw": 1.450070323488045,
+    "words": 1422,
+    "sentences": 113,
+    "poly_pct": 6.680731364275668,
+    "long": []
+  },
+  "generated_at": "2026-12-20T10:10:06+00:00",
+  "words": 1613,
+  "platform": "telegraph",
+  "variant_of": "articles/json-viewer/2026-12-20-mastering-json-viewer-online-from-tree-to-table-in-one-tool",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "JSON tree viewer",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "JSON Formatter",
+        "url": "https://denwix.com/json-formatter/"
+      },
+      {
+        "anchor": "JSON Diff Online",
+        "url": "https://denwix.com/json-diff/"
+      },
+      {
+        "anchor": "JSON Stringify Online",
+        "url": "https://denwix.com/json-stringify/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "JSON Viewer Online tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "JSON Viewer Online working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "JSON Viewer Online guide section on Denwix with the \"See the JSON Viewer at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "JSON Viewer Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
