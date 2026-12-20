@@ -148,5 +148,43 @@
       "file": "full-page.png",
       "alt": "Redirect www To Non www on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": false,
+    "errors": [
+      "placeholder or leftover marker: '[['"
+    ],
+    "warnings": [],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 62",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'www to non-www redirect': density 1.25%, 11 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.001,
+      "closest": "2026-12-19-set-up-a-canonical-www-redirect-on-apache-or-nginx",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.001
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "www to non-www redirect",
+      "density": 1.25,
+      "uses": 11,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
