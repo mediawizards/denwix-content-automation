@@ -1,0 +1,93 @@
+{
+  "title": "Troubleshooting Common Issues with the Diff Checker Tool",
+  "subtitle": "A step‑by‑step guide to fix typical problems when comparing texts online",
+  "description": "Learn how to troubleshoot common problems with the free Diff Checker tool, fix display glitches, mode mismatches, and more for accurate text comparisons.",
+  "tags": [
+    "diff checker",
+    "text comparison",
+    "troubleshooting",
+    "online tools"
+  ],
+  "tool": "Diff Checker",
+  "tool_url": "https://denwix.com/diff-checker/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "diff checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "diff checker",
+    "density": 1.31,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 65.71477027536781,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.359133911731423,
+    "fog": 9.79483465358984,
+    "smog": 10.104522489648271,
+    "ari": 8.165050924179553,
+    "wps": 13.145454545454545,
+    "spw": 1.5103734439834025,
+    "words": 723,
+    "sentences": 55,
+    "poly_pct": 11.341632088520056,
+    "long": [
+      {
+        "words": 30,
+        "text": "You paste the original version on the left and the revised version on the right, but the colors don’t appear as expected, or the tool seems to miss a change."
+      },
+      {
+        "words": 26,
+        "text": "The Diff Checker offers two main ways to view differences: Line mode for code, lists, or any content organized by rows, and Word mode for prose."
+      },
+      {
+        "words": 26,
+        "text": "With these troubleshooting steps, the tool will reliably highlight every addition, deletion, and modification, letting you focus on the content rather than the mechanics of comparison."
+      }
+    ]
+  },
+  "generated_at": "2026-12-20T05:21:33+00:00",
+  "words": 943,
+  "platform": "whiz",
+  "variant_of": "articles/diff-checker/2026-12-20-checklist-to-compare-two-texts-for-fast-accurate-edits",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Diff Checker",
+        "url": "https://denwix.com/diff-checker/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Diff Checker on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Diff Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Diff Checker guide section on Denwix with the \"What a Diff Checker Shows You That Your Eyes Miss\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Diff Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
