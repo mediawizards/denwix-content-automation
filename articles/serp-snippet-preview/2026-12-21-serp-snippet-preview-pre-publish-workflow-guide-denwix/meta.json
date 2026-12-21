@@ -1,0 +1,83 @@
+{
+  "title": "SERP Snippet Preview: Pre-Publish Workflow Guide – Denwix",
+  "subtitle": "Learn how to preview search listings in pixels to stop cut-offs before you publish.",
+  "description": "Use a SERP snippet preview before publishing. Check pixel widths for desktop and mobile search listings to prevent cut-off titles and descriptions.",
+  "tags": [
+    "SEO",
+    "Metadata",
+    "Content Publishing",
+    "Webmaster Tools"
+  ],
+  "tool": "SERP Simulator",
+  "tool_url": "https://denwix.com/serp-snippet-preview/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "SERP snippet preview",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "SERP snippet preview",
+    "density": 0.72,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 56.29325658453698,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.307379212687625,
+    "fog": 10.525788728405551,
+    "smog": 10.597499098261224,
+    "ari": 8.917438402718776,
+    "wps": 11.672727272727272,
+    "spw": 1.6394080996884735,
+    "words": 1284,
+    "sentences": 110,
+    "poly_pct": 14.641744548286605,
+    "long": []
+  },
+  "generated_at": "2026-12-21T13:53:52+00:00",
+  "words": 1457,
+  "platform": "telegraph",
+  "variant_of": "articles/serp-snippet-preview/2026-12-21-serp-simulator-preview-your-title-in-pixels",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "SERP Simulator",
+        "url": "https://denwix.com/serp-snippet-preview/"
+      },
+      {
+        "anchor": "SERP Simulator",
+        "url": "https://denwix.com/serp-snippet-preview/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "SERP Simulator tool interface on Denwix with main tool area and the Check button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "SERP Simulator working area on Denwix with the Check button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "SERP Simulator guide section on Denwix with the \"How the SERP Snippet Preview Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "SERP Simulator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
