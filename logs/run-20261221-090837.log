@@ -1,0 +1,28 @@
+2026-12-21T09:08:37Z INFO    [main] Run started (dry_run=False) log=run-20261221-090837.log
+2026-12-21T09:08:53Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-21T09:08:53Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-21T09:08:53Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/serp-simulator-preview-your-title-in-pixels-3f7p
+2026-12-21T09:08:53Z WARNING [devto] dev.to PUT -> 429, waiting 1s
+2026-12-21T09:08:54Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/how-keyword-density-checker-helps-you-write-for-readers-and-search-engines-2efp
+2026-12-21T09:08:55Z INFO    [main] Platform articles waiting: 59, this run writes up to 6
+2026-12-21T09:08:55Z INFO    [main] === Own telegraph article for SERP Simulator | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-21T09:08:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-21T09:09:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-21T09:13:37Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-21T09:13:37Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.2%, 3 uses); readability: Flesch Reading Ease 48 (Hard), needs 60+; 17% of words have 3+ syllables
+2026-12-21T09:13:38Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-21T09:13:51Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-21T09:17:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-21T09:17:53Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-21T09:19:18Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-21T09:19:18Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-21T09:19:32Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-21T09:19:56Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-21T09:20:44Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-21T09:22:07Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-21T09:22:08Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-21T09:22:21Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-21T09:22:44Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-21T09:23:27Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 4/5 in 83s
+2026-12-21T09:24:50Z ERROR   [gemini] Gemini gemini-3.5-flash failed: ServerError 503
+2026-12-21T09:24:50Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (Gemini request failed after retries: ServerError); trying the next key

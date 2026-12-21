@@ -8190,7 +8190,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "fe3088f6edb0992f",
+          "checked_hash": true
         }
       },
       "urls": {
@@ -8321,7 +8323,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "21fc9f2c3e76f136",
+          "checked_hash": true
         }
       },
       "urls": {
