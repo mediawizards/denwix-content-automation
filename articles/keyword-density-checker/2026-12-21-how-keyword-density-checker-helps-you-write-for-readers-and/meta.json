@@ -1,0 +1,91 @@
+{
+  "title": "How Keyword Density Checker Helps You Write for Readers and Search Engines",
+  "subtitle": "Learn the concept of keyword density and use Denwix’s free tool to keep your content natural and effective",
+  "description": "Discover how the free Keyword Density Checker works, why keyword density matters, and step‑by‑step tips to use the tool without over‑optimising.",
+  "tags": [
+    "SEO",
+    "content writing",
+    "keyword analysis",
+    "Denwix tools"
+  ],
+  "tool": "Keyword Density Checker",
+  "tool_url": "https://denwix.com/keyword-density-checker/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "keyword density checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "keyword density checker",
+    "density": 0.65,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 74 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.761060126582294,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.14950723327306,
+    "fog": 10.908679927667272,
+    "smog": 10.914260884657427,
+    "ari": 8.672761301989155,
+    "wps": 14.107142857142858,
+    "spw": 1.5455696202531646,
+    "words": 790,
+    "sentences": 56,
+    "poly_pct": 13.164556962025317,
+    "long": [
+      {
+        "words": 29,
+        "text": "By focusing on a comfortable 1‑2 % band, favouring phrases, using synonyms, and re‑checking after edits, you can keep your content readable for humans while signaling relevance to search engines."
+      },
+      {
+        "words": 27,
+        "text": "Display results – A table ranks items from most to least frequent, with a green bar indicating the comfortable 1‑2 % zone and a red extension warning of overuse."
+      }
+    ]
+  },
+  "generated_at": "2026-12-21T05:19:47+00:00",
+  "words": 979,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Keyword Density Checker",
+        "url": "https://denwix.com/keyword-density-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "a bit short: 934 words (target 1200-1800)"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Keyword Density Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Keyword Density Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Keyword Density Checker guide section on Denwix with the \"What Is Keyword Density?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Keyword Density Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
