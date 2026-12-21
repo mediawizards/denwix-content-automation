@@ -80,5 +80,43 @@
       "file": "full-page.png",
       "alt": "Conversion Rate Calculator on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "readability: Flesch Reading Ease 49 (Hard), needs 60+; 17% of words have 3+ syllables"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 49",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'conversion rate calculation': density 0.75%, 11 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.0,
+      "closest": "",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "conversion rate calculation",
+      "density": 0.75,
+      "uses": 11,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }

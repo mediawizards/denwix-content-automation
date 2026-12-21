@@ -84,5 +84,47 @@
       "file": "full-page.png",
       "alt": "Code Beautifier on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": false,
+    "errors": [
+      "placeholder or leftover marker: '}}'"
+    ],
+    "warnings": [
+      "title is 65 characters (Yoast prefers 60 or fewer)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 60",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'code beautifier tutorial': density 0.63%, 6 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.002,
+      "closest": "2026-12-20-json-viewer-online-common-misunderstandings-explained",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "code beautifier tutorial",
+      "density": 0.63,
+      "uses": 6,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": [
+        "title is 65 characters (Yoast prefers 60 or fewer)"
+      ]
+    }
+  }
 }
