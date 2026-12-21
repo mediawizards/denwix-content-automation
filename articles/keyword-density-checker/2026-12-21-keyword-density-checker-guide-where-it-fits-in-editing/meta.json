@@ -1,0 +1,95 @@
+{
+  "title": "Keyword Density Checker Guide: Where It Fits in Editing",
+  "subtitle": "Learn how to use a keyword density checker during the editing phase to keep your writing natural and balanced.",
+  "description": "Learn when to use a keyword density checker in your writing workflow. Audit drafts, spot repeated phrases, and keep language natural.",
+  "tags": [
+    "content editing",
+    "keyword density",
+    "writing workflow",
+    "seo writing"
+  ],
+  "tool": "Keyword Density Checker",
+  "tool_url": "https://denwix.com/keyword-density-checker/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "keyword density checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "keyword density checker",
+    "density": 0.57,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 58.80639523156688,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.274031579444998,
+    "fog": 10.452808900234798,
+    "smog": 10.593083845674162,
+    "ari": 9.138491624513467,
+    "wps": 12.94949494949495,
+    "spw": 1.594383775351014,
+    "words": 1282,
+    "sentences": 99,
+    "poly_pct": 13.182527301092044,
+    "long": []
+  },
+  "generated_at": "2026-12-21T14:10:44+00:00",
+  "words": 1474,
+  "platform": "wordpress",
+  "variant_of": "articles/keyword-density-checker/2026-12-21-how-keyword-density-checker-helps-you-write-for-readers-and",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Keyword Density Checker",
+        "url": "https://denwix.com/keyword-density-checker/"
+      },
+      {
+        "anchor": "Keyword Density Checker",
+        "url": "https://denwix.com/keyword-density-checker/"
+      },
+      {
+        "anchor": "Keyword Combiner",
+        "url": "https://denwix.com/keyword-combiner/"
+      },
+      {
+        "anchor": "Diff Checker",
+        "url": "https://denwix.com/diff-checker/"
+      },
+      {
+        "anchor": "Plagiarism Checker",
+        "url": "https://denwix.com/plagiarism-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Keyword Density Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Keyword Density Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Keyword Density Checker guide section on Denwix with the \"What Is Keyword Density?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Keyword Density Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
