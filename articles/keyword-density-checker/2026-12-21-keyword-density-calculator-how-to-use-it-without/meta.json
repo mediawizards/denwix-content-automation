@@ -1,0 +1,100 @@
+{
+  "title": "Keyword Density Calculator: How to Use It Without Over‑Optimising",
+  "subtitle": "Learn how a simple online tool can help you keep your content readable and search‑friendly.",
+  "description": "Use a keyword density calculator to balance keyword use and readability. Find out how to apply a 1‑2% rule and avoid keyword stuffing.",
+  "tags": [
+    "keyword density",
+    "SEO tool",
+    "content writing",
+    "online checker",
+    "Denwix"
+  ],
+  "tool": "Keyword Density Checker",
+  "tool_url": "https://denwix.com/keyword-density-checker/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "keyword density calculator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "keyword density calculator",
+    "density": 1.45,
+    "uses": 15,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 65 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 72.23050000000002,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.364500000000003,
+    "fog": 9.450357142857143,
+    "smog": 9.853937321452467,
+    "ari": 6.327957589285717,
+    "wps": 12.8,
+    "spw": 1.4375,
+    "words": 896,
+    "sentences": 70,
+    "poly_pct": 10.825892857142858,
+    "long": [
+      {
+        "words": 31,
+        "text": "If “coffee” had appeared 12 times, the density would jump to 3 % and the bar would cross the red line, signalling that you might want to use synonyms or restructure sentences."
+      },
+      {
+        "words": 29,
+        "text": "The tool we’ll explore is a free online calculator that counts every word and phrase in your text, ranks them by frequency, and shows the percentage of each occurrence."
+      }
+    ]
+  },
+  "generated_at": "2026-12-21T05:23:38+00:00",
+  "words": 1091,
+  "platform": "telegraph",
+  "variant_of": "articles/keyword-density-checker/2026-12-21-how-keyword-density-checker-helps-you-write-for-readers-and",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "SEO Checker",
+        "url": "https://denwix.com/seo-checker/"
+      },
+      {
+        "anchor": "H1 Checker",
+        "url": "https://denwix.com/heading-tag-analyzer/"
+      },
+      {
+        "anchor": "Keyword Density Checker",
+        "url": "https://denwix.com/keyword-density-checker/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Keyword Density Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Keyword Density Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Keyword Density Checker guide section on Denwix with the \"What Is Keyword Density?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Keyword Density Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
