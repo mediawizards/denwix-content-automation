@@ -296,7 +296,7 @@
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: 429 quota on GEMINI_API_KEY_3",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-19T04:33:12+00:00"
         }
       },
@@ -821,7 +821,7 @@
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: all Gemini keys are out of quota for this run",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-19T04:33:32+00:00"
         }
       },
@@ -1001,7 +1001,7 @@
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: all Gemini keys are out of quota for this run",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-19T04:33:52+00:00"
         }
       }
@@ -1884,7 +1884,7 @@
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: all Gemini keys are out of quota for this run",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-19T04:34:12+00:00"
         }
       }
@@ -3142,7 +3142,7 @@
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: all Gemini keys are out of quota for this run",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-19T04:34:32+00:00"
         }
       }
@@ -3490,7 +3490,7 @@
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: all Gemini keys are out of quota for this run",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-19T05:16:50+00:00"
         }
       }
@@ -4125,7 +4125,7 @@
         "tumblr": {
           "status": "failed",
           "reason": "RuntimeError: tool no longer in the site scan",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-18T18:52:15+00:00"
         },
         "netlify": {
@@ -8096,6 +8096,399 @@
       "urls": {
         "tumblr": "https://denwix.tumblr.com/post/836545187409952768"
       }
+    },
+    {
+      "id": "90e217ff0130",
+      "tool_url": "https://denwix.com/serp-snippet-preview/",
+      "tool_name": "SERP Simulator",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-21T05:09:52+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "SERP Simulator: Preview Your Title in Pixels",
+      "path": "articles/serp-snippet-preview/2026-12-21-serp-simulator-preview-your-title-in-pixels",
+      "words": 1383,
+      "screenshots": 4,
+      "minhash": [
+        7985744390929457,
+        15117160235627659,
+        20478046912469262,
+        2610264583807686,
+        2213406098975347,
+        2679069788113639,
+        16594030798454022,
+        15850798515218467,
+        4734165808766553,
+        10062367029432942,
+        12262542031567525,
+        9444091168856121,
+        18943035405323118,
+        17141324840458046,
+        4765246956167411,
+        100093922664750,
+        34382501202198946,
+        33286878790953116,
+        3979125609789391,
+        3337732276361228,
+        15426950559617880,
+        16021318565191592,
+        3898059827170414,
+        6296847855508567,
+        3597754694956656,
+        2374139669355546,
+        18936389202284662,
+        1344414093876081,
+        44000452960884016,
+        14888805768263347,
+        3774736938389895,
+        36077923804528056,
+        47938954178920882,
+        34348292884281044,
+        11640131109922932,
+        1168852021565647,
+        5660426359078230,
+        17001281273225757,
+        22553994142649928,
+        26462315469385424,
+        4454579692695275,
+        15075973610581933,
+        38613393848055555,
+        19290899776466012,
+        7814131773302751,
+        7321901186822949,
+        7643484116356749,
+        2172941649518097,
+        9213744824391120,
+        14418312876690974,
+        2182504589269528,
+        14977384784609583,
+        5536602645475745,
+        12999450290608220,
+        4286125934796087,
+        10003440582268464,
+        25440976858367901,
+        10988143767153937,
+        6633247945791409,
+        5922831077295672,
+        1440951096285630,
+        68774762777690,
+        1002353346633152,
+        53144679621226388
+      ],
+      "tags": [
+        "SEO tools",
+        "SERP preview",
+        "Meta tags",
+        "Pixel measurement",
+        "Beginner guide"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "published",
+          "url": "https://dev.to/denwix/serp-simulator-preview-your-title-in-pixels-3f7p",
+          "id": "5324376",
+          "reason": null,
+          "publish_status": "public",
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {
+        "devto": "https://dev.to/denwix/serp-simulator-preview-your-title-in-pixels-3f7p"
+      },
+      "publish_reason": null,
+      "published_at": "2026-12-21T05:13:43+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117822623906228917",
+          "id": "117822623906228917",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-21T05:22:45.155425+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n55sa63cp42x",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n55sa63cp42x",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-21T05:22:46.378226+00:00",
+          "style": 4
+        }
+      }
+    },
+    {
+      "id": "bd881e45cf7c",
+      "tool_url": "https://denwix.com/xml-sitemap-generator/",
+      "tool_name": "XML Sitemap Generator",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-21T05:14:03+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "could not produce a non-duplicate article"
+    },
+    {
+      "id": "ab8c44106d20",
+      "tool_url": "https://denwix.com/keyword-density-checker/",
+      "tool_name": "Keyword Density Checker",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-21T05:19:47+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How Keyword Density Checker Helps You Write for Readers and Search Engines",
+      "path": "articles/keyword-density-checker/2026-12-21-how-keyword-density-checker-helps-you-write-for-readers-and",
+      "words": 979,
+      "screenshots": 4,
+      "minhash": [
+        3897027733355906,
+        211171092834257,
+        19759114127301738,
+        3334149634500125,
+        4224602683374320,
+        24432446111344615,
+        3514979971530196,
+        53510803501000228,
+        19093394207834878,
+        6404925504513030,
+        10705929607634891,
+        28428498467508733,
+        21696356859973032,
+        11815127139018867,
+        7136684783004657,
+        4463297661616233,
+        8441010548302666,
+        993526567275132,
+        16774495484530596,
+        4987910022716988,
+        20442496574474759,
+        23444246479385700,
+        2081765559629886,
+        26780724622143046,
+        35572745788748677,
+        55527025184754261,
+        48787427470255351,
+        14819236677549145,
+        65360912373903786,
+        20175773578655220,
+        7807318969910259,
+        5376699781220416,
+        793519525025664,
+        13113776483309116,
+        19815757957806356,
+        2812162137461382,
+        13500757929642464,
+        16514421339635256,
+        12003591177165368,
+        643657845386972,
+        8992618021170203,
+        12869318796707471,
+        9303676649752389,
+        14410670256412218,
+        46520504907088,
+        11095866736302464,
+        32820710416129640,
+        34396373938223074,
+        14522541866206606,
+        16861707195124240,
+        12869708624006193,
+        8627770034173250,
+        29534428717013553,
+        15564179672922807,
+        12729287073065475,
+        647372269706286,
+        11626998604704874,
+        17781263404558005,
+        32670226663299095,
+        13423474675838275,
+        11602454372981012,
+        12411762113167390,
+        66682800298903363,
+        13811593180277211
+      ],
+      "tags": [
+        "SEO",
+        "content writing",
+        "keyword analysis",
+        "Denwix tools"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "published",
+          "url": "https://dev.to/denwix/how-keyword-density-checker-helps-you-write-for-readers-and-search-engines-2efp",
+          "id": "5324424",
+          "reason": null,
+          "publish_status": "public",
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {
+        "devto": "https://dev.to/denwix/how-keyword-density-checker-helps-you-write-for-readers-and-search-engines-2efp"
+      },
+      "publish_reason": null,
+      "published_at": "2026-12-21T05:22:41+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117822623711991193",
+          "id": "117822623711991193",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-21T05:22:42.195337+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n55sa3eple2b",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n55sa3eple2b",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-21T05:22:43.511997+00:00",
+          "style": 4
+        },
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/Keyword-Density-Calculator-How-to-Use-It-Without-OverOptimising-12-21",
+          "id": "Keyword-Density-Calculator-How-to-Use-It-Without-OverOptimising-12-21",
+          "reason": null,
+          "path": "articles/keyword-density-checker/2026-12-21-keyword-density-calculator-how-to-use-it-without",
+          "tries": 1,
+          "at": "2026-12-21T05:23:55+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' heading",
+          "tries": 1,
+          "at": "2026-12-21T05:26:15+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: too short: 662 words (minimum 1200)",
+          "tries": 1,
+          "at": "2026-12-21T05:27:35+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' heading",
+          "tries": 1,
+          "at": "2026-12-21T05:29:17+00:00"
+        },
+        "whiz": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 853 words (minimum 1200)",
+          "tries": 1,
+          "at": "2026-12-21T05:30:45+00:00"
+        },
+        "netlify": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 838 words (minimum 1200)",
+          "tries": 1,
+          "at": "2026-12-21T05:31:43+00:00"
+        }
+      }
+    },
+    {
+      "id": "7fe8d57610cd",
+      "tool_url": "https://denwix.com/keyword-density-checker/",
+      "tool_name": "Keyword Density Checker",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-21T05:23:48+00:00",
+      "published_at": "2026-12-21T05:23:48+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Keyword Density Calculator: How to Use It Without Over‑Optimising",
+      "path": "articles/keyword-density-checker/2026-12-21-keyword-density-calculator-how-to-use-it-without",
+      "words": 1091,
+      "screenshots": 4,
+      "tags": [
+        "keyword density",
+        "SEO tool",
+        "content writing",
+        "online checker",
+        "Denwix"
+      ],
+      "minhash": [
+        18641548392793954,
+        14065502825399720,
+        1076138827959417,
+        56948046705899395,
+        3515587125050094,
+        24908479632114749,
+        3514979971530196,
+        6278185571670436,
+        21134288817582540,
+        28674912302825172,
+        10362803986303845,
+        22679181744925062,
+        44180800891820755,
+        46320513047640115,
+        32502483623145224,
+        19292339706936692,
+        869697858982713,
+        57109695855775770,
+        8283728214214562,
+        9358827903759077,
+        47724088646308141,
+        5904317032177779,
+        22051658763069427,
+        28190234612631777,
+        12903148103982261,
+        17619885660897117,
+        7521979676430514,
+        14554967982205733,
+        26508605516116508,
+        2578452739460803,
+        1912619294829946,
+        8594230675555112,
+        14334387419039558,
+        42795548166359137,
+        1034980428128828,
+        12113435460273494,
+        20420314025182969,
+        11132821817667635,
+        12352862855357416,
+        27909888474815386,
+        14247128131016358,
+        16542266075932430,
+        7706074622087324,
+        11737149210146788,
+        13715404998660341,
+        8330524499814395,
+        30847574601583619,
+        4827231076625821,
+        6479069099176387,
+        19200939226843430,
+        5150023904878618,
+        19364126015425625,
+        4320874006581786,
+        72550321390632024,
+        9430209550173911,
+        1032995123793549,
+        940853517952102,
+        1645410480875621,
+        1479698505445491,
+        9052072292206786,
+        1802619605550637,
+        8614853504923402,
+        9016734265664061,
+        198422378795760
+      ],
+      "variant_of": "ab8c44106d20",
+      "platform": "telegraph",
+      "destinations": {
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/Keyword-Density-Calculator-How-to-Use-It-Without-OverOptimising-12-21",
+          "id": "Keyword-Density-Calculator-How-to-Use-It-Without-OverOptimising-12-21",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "telegraph": "https://telegra.ph/Keyword-Density-Calculator-How-to-Use-It-Without-OverOptimising-12-21"
+      }
     }
   ],
   "daily_promos": [
@@ -8186,6 +8579,17 @@
       "copy": "gemini",
       "reason": null,
       "at": "2026-12-19T19:35:49+00:00"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "https://denwix.com/bbcode-to-html-converter/",
+      "name": "BBCode To HTML Converter",
+      "status": "published",
+      "id": "117822573249148271",
+      "post_url": "https://mastodon.social/@denwix/117822573249148271",
+      "copy": "gemini",
+      "reason": null,
+      "at": "2026-12-21T05:09:52+00:00"
     }
   ]
 }
