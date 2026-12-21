@@ -1,0 +1,89 @@
+{
+  "title": "Quick SERP Snippet Checklist for Better Search Results",
+  "subtitle": "A step‑by‑step guide to crafting titles and descriptions that stay intact on Google",
+  "description": "Follow this practical SERP snippet checklist to write titles and meta descriptions that avoid truncation and attract clicks. Free tool included.",
+  "tags": [
+    "SEO",
+    "SERP",
+    "Snippet",
+    "Meta Description",
+    "Title Tag"
+  ],
+  "tool": "SERP Simulator",
+  "tool_url": "https://denwix.com/serp-snippet-preview/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "SERP snippet checklist",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "SERP snippet checklist",
+    "density": 0.53,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.16439043390201,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.238121056321571,
+    "fog": 10.216436862195216,
+    "smog": 10.402958642113862,
+    "ari": 7.390378982628338,
+    "wps": 11.787878787878787,
+    "spw": 1.544987146529563,
+    "words": 778,
+    "sentences": 66,
+    "poly_pct": 13.753213367609254,
+    "long": [
+      {
+        "words": 34,
+        "text": "A 60‑character title on desktop may still overflow if it contains many wide letters like W or M. The simulator measures the exact pixel count, so you can see where the cut‑off point lands."
+      },
+      {
+        "words": 30,
+        "text": "By following this SERP snippet checklist, measuring pixel limits, and testing both desktop and mobile views, you keep the most important words visible and improve the chances of attracting traffic."
+      }
+    ]
+  },
+  "generated_at": "2026-12-21T14:35:38+00:00",
+  "words": 1032,
+  "platform": "telegraph",
+  "variant_of": "articles/serp-snippet-preview/2026-12-21-serp-simulator-preview-your-title-in-pixels",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "SERP Simulator",
+        "url": "https://denwix.com/serp-snippet-preview/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "SERP Simulator tool interface on Denwix with main tool area and the Check button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "SERP Simulator working area on Denwix with the Check button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "SERP Simulator guide section on Denwix with the \"How the SERP Snippet Preview Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "SERP Simulator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
