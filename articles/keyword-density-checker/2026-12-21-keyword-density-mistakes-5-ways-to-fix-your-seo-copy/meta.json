@@ -1,0 +1,117 @@
+{
+  "title": "Keyword Density Mistakes: 5 Ways to Fix Your SEO Copy",
+  "subtitle": "Avoid overstuffing and underuse errors with this practical guide to checking keyword balance in your text.",
+  "description": "Avoid common keyword density mistakes. Learn how to balance frequency for better readability and SEO using this free online tool.",
+  "tags": [
+    "SEO writing",
+    "keyword balance",
+    "content editing",
+    "web copy"
+  ],
+  "tool": "Keyword Density Checker",
+  "tool_url": "https://denwix.com/keyword-density-checker/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "keyword density",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "keyword density",
+    "density": 0.77,
+    "uses": 13,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 74.96772040975154,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 4.774270921477676,
+    "fog": 7.266584312829287,
+    "smog": 8.276538601714044,
+    "ari": 4.42183924942713,
+    "wps": 7.935643564356436,
+    "spw": 1.4635059263880223,
+    "words": 1603,
+    "sentences": 202,
+    "poly_pct": 10.230817217716782,
+    "long": []
+  },
+  "generated_at": "2026-12-21T14:41:08+00:00",
+  "words": 1806,
+  "platform": "tumblr",
+  "variant_of": "articles/keyword-density-checker/2026-12-21-how-keyword-density-checker-helps-you-write-for-readers-and",
+  "model": "groq:qwen/qwen3.8-27b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Keyword Density Checker",
+        "url": "https://denwix.com/keyword-density-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Keyword Density Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Keyword Density Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Keyword Density Checker guide section on Denwix with the \"What Is Keyword Density?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Keyword Density Checker on Denwix: full page view including the tool and its guide"
+    }
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "no screenshots in the article"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 75",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'keyword density': density 0.82%, 14 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.0,
+      "closest": "",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "keyword density",
+      "density": 0.82,
+      "uses": 14,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
+}
