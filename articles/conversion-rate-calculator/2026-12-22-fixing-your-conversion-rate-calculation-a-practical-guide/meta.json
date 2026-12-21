@@ -1,0 +1,84 @@
+{
+  "title": "Fixing Your Conversion Rate Calculation: A Practical Guide",
+  "subtitle": "Solve skewed metrics, avoid sample size traps, and find the real value behind your web traffic.",
+  "description": "Struggling with skewed data? Learn how to fix your conversion rate calculation, spot test errors, and measure real value without bad assumptions.",
+  "tags": [
+    "conversion rate",
+    "web analytics",
+    "ab testing",
+    "digital marketing"
+  ],
+  "tool": "Conversion Rate Calculator",
+  "tool_url": "https://denwix.com/conversion-rate-calculator/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "conversion rate calculation",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "conversion rate calculation",
+    "density": 0.79,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 49.544814448292954,
+    "band": "Hard",
+    "kind": "warn",
+    "fk": 9.75809665182253,
+    "fog": 12.497113640112158,
+    "smog": 11.987090874934651,
+    "ari": 10.573609104403765,
+    "wps": 13.72340425531915,
+    "spw": 1.6945736434108527,
+    "words": 1290,
+    "sentences": 94,
+    "poly_pct": 17.51937984496124,
+    "long": []
+  },
+  "generated_at": "2026-12-21T22:03:01+00:00",
+  "words": 1489,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Conversion Rate Calculator",
+        "url": "https://denwix.com/conversion-rate-calculator/"
+      },
+      {
+        "anchor": "CPM Calculator",
+        "url": "https://denwix.com/cpm-cpc-calculator/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "readability: Flesch Reading Ease 50 (Hard), needs 60+; 18% of words have 3+ syllables"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Conversion Rate Calculator tool interface on Denwix with main tool area and the Calculate button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Conversion Rate Calculator working area on Denwix with the Calculate button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Conversion Rate Calculator guide section on Denwix with the \"A Quick Walkthrough of the Conversion Rate Calculator\"..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Conversion Rate Calculator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
