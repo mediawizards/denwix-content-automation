@@ -95,5 +95,46 @@
       "file": "full-page.png",
       "alt": "Keyword Density Checker on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "readability: 4 sentences run past 25 words (max 3)",
+      "title is 77 characters (Yoast prefers 60 or fewer)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 62",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'keyword density checker': density 1.05%, 11 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.007,
+      "closest": "2026-12-21-keyword-density-checklist-quick-steps-for-better-seo-results",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.002
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "keyword density checker",
+      "density": 1.05,
+      "uses": 11,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": [
+        "title is 77 characters (Yoast prefers 60 or fewer)"
+      ]
+    }
+  }
 }
