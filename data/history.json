@@ -4105,13 +4105,10 @@
           "style": 4
         },
         "telegraph": {
-          "status": "check_failed",
-          "url": null,
-          "id": null,
-          "reason": "pre-publish check failed: placeholder or leftover marker: '[['",
-          "path": "articles/www-redirect-generator/2026-12-20-simplify-your-site-with-a-www-to-non-www-redirect",
-          "tries": 2,
-          "at": "2026-12-20T18:31:13+00:00"
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 3,
+          "at": "2026-12-21T19:17:03+00:00"
         },
         "wordpress": {
           "status": "published",
@@ -5606,9 +5603,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 3,
-          "at": "2026-12-19T15:24:49+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 2,
+          "at": "2026-12-21T19:42:38+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -8227,6 +8224,18 @@
           "path": "articles/serp-snippet-preview/2026-12-21-quick-serp-snippet-checklist-for-better-search-results",
           "tries": 1,
           "at": "2026-12-21T14:35:47+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 2,
+          "at": "2026-12-21T19:44:13+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-21T19:43:24+00:00"
         }
       }
     },
@@ -8371,10 +8380,13 @@
           "at": "2026-12-21T05:23:55+00:00"
         },
         "wordpress": {
-          "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 2,
-          "at": "2026-12-21T14:40:25+00:00"
+          "status": "published",
+          "url": "https://mediawizards8.wordpress.com/2026/12/22/how-teachers-can-use-a-keyword-density-checker-to-strengthen-lesson-materials/",
+          "id": "47",
+          "reason": null,
+          "path": "articles/keyword-density-checker/2026-12-22-how-teachers-can-use-a-keyword-density-checker-to",
+          "tries": 3,
+          "at": "2026-12-21T19:11:52+00:00"
         },
         "tumblr": {
           "status": "published",
@@ -8387,9 +8399,9 @@
         },
         "zyvop": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' heading",
-          "tries": 1,
-          "at": "2026-12-21T05:29:17+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 2,
+          "at": "2026-12-21T19:16:06+00:00"
         },
         "whiz": {
           "status": "failed",
@@ -8399,9 +8411,9 @@
         },
         "netlify": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 838 words (minimum 1200)",
-          "tries": 1,
-          "at": "2026-12-21T05:31:43+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 2,
+          "at": "2026-12-21T19:16:31+00:00"
         }
       }
     },
@@ -8706,6 +8718,247 @@
       "urls": {
         "tumblr": "https://denwix.tumblr.com/post/836621114651377664"
       }
+    },
+    {
+      "id": "d964188755fc",
+      "tool_url": "https://denwix.com/keyword-density-checker/",
+      "tool_name": "Keyword Density Checker",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-21T19:11:45+00:00",
+      "published_at": "2026-12-21T19:11:45+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How Teachers Can Use a Keyword Density Checker to Strengthen Lesson Materials",
+      "path": "articles/keyword-density-checker/2026-12-22-how-teachers-can-use-a-keyword-density-checker-to",
+      "words": 1108,
+      "screenshots": 4,
+      "tags": [
+        "Teaching",
+        "Content Writing",
+        "Keyword Tools",
+        "Education",
+        "Lesson Planning"
+      ],
+      "minhash": [
+        12456912405664758,
+        1559630340558171,
+        25604731229179923,
+        16820182578861636,
+        7779688111847365,
+        251386136997541,
+        3514979971530196,
+        7230798142751324,
+        38942435177203094,
+        14622101318902847,
+        4054243153887216,
+        813425109349484,
+        2576236189448764,
+        9660507163881238,
+        30954508023356984,
+        1342480872950696,
+        40627856746216054,
+        17200981394745921,
+        40771927625656639,
+        95084103373433,
+        32853871584695504,
+        25816123301855313,
+        36659947153646686,
+        16538787164768060,
+        245594205912134,
+        17119043011810824,
+        18054530646783519,
+        27095933320691356,
+        6932545106060470,
+        5440187439743916,
+        7072323719180373,
+        2797247042800995,
+        2637301008033027,
+        3203540740699411,
+        65363886157837651,
+        5682972045925181,
+        8823935090694206,
+        19611839825662427,
+        8120994609153647,
+        11592811377559654,
+        13350718367961489,
+        3997355420694620,
+        43398975134043268,
+        6377389805858967,
+        15296087605770650,
+        13372484280486398,
+        9468341827208070,
+        44398209024672704,
+        27715344872266727,
+        6059198017171825,
+        586822650498043,
+        49238122457349093,
+        6137101625041776,
+        4214645033791593,
+        6638438799811617,
+        13183563635679048,
+        7041010044434328,
+        15773484082435730,
+        27539692290572931,
+        10788786894140085,
+        1802619605550637,
+        14946704322901050,
+        12207596658997262,
+        5609144490676649
+      ],
+      "variant_of": "ab8c44106d20",
+      "platform": "wordpress",
+      "destinations": {
+        "wordpress": {
+          "status": "published",
+          "url": "https://mediawizards8.wordpress.com/2026/12/22/how-teachers-can-use-a-keyword-density-checker-to-strengthen-lesson-materials/",
+          "id": "47",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "wordpress": "https://mediawizards8.wordpress.com/2026/12/22/how-teachers-can-use-a-keyword-density-checker-to-strengthen-lesson-materials/"
+      }
+    },
+    {
+      "id": "b023324da614",
+      "tool_url": "https://denwix.com/meta-tag-generator/",
+      "tool_name": "Meta Tag Generator",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-21T19:17:24+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste"
+    },
+    {
+      "id": "e8e5d3b25cbf",
+      "tool_url": "https://denwix.com/blog/invalid-json/",
+      "tool_name": "Invalid JSON",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-21T19:21:30+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste"
+    },
+    {
+      "id": "cd00abe90f42",
+      "tool_url": "https://denwix.com/blog/security-headers/",
+      "tool_name": "Security Headers:",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-21T19:21:51+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste"
+    },
+    {
+      "id": "adbf084ac281",
+      "tool_url": "https://denwix.com/social-share-buttons-generator/",
+      "tool_name": "Social Share Buttons Generator",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-21T19:22:15+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "39924da2b66c",
+      "tool_url": "https://denwix.com/hosting-checker/",
+      "tool_name": "Website Hosting Checker",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-21T19:22:40+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste"
+    },
+    {
+      "id": "56d1b149fa51",
+      "tool_url": "https://denwix.com/json-stringify/",
+      "tool_name": "JSON Stringify Online",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-21T19:23:01+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: qwen/qwen3.8-27b: 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on output tokens per minute (OTPM):  (out of quota)"
+    },
+    {
+      "id": "085c10a8ede1",
+      "tool_url": "https://denwix.com/url-encoder-decoder/",
+      "tool_name": "URL Encoder Decoder",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-21T19:24:21+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: qwen/qwen3.8-27b: 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on output tokens per minute (OTPM):  (out of quota)"
+    },
+    {
+      "id": "c615ae5c6f8d",
+      "tool_url": "https://denwix.com/bar-graph-maker/",
+      "tool_name": "Bar Graph Maker",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-21T19:27:39+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: qwen/qwen3.8-27b: 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on output tokens per minute (OTPM):  (out of quota)"
+    },
+    {
+      "id": "4584ee6bfa9f",
+      "tool_url": "https://denwix.com/json-diff/",
+      "tool_name": "JSON Diff Online",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-21T19:37:31+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: qwen/qwen3.8-27b: 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on output tokens per minute (OTPM):  (out of quota)"
+    },
+    {
+      "id": "27767602ad21",
+      "tool_url": "https://denwix.com/json-formatter/",
+      "tool_name": "JSON Formatter",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-21T19:39:02+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "4e5b599ed981",
+      "tool_url": "https://denwix.com/csv-to-sql-converter/",
+      "tool_name": "CSV To SQL Converter",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-21T19:40:11+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "46398bbe97cb",
+      "tool_url": "https://denwix.com/text-repeater/",
+      "tool_name": "Text Repeater",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-21T19:41:02+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 429 {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 87 (out of quota)"
+    },
+    {
+      "id": "9b77e7a50379",
+      "tool_url": "https://denwix.com/blog/how-to-make-a-line-graph-in-excel/",
+      "tool_name": "Excel Line Graph: Blank Sheet to Finished Chart",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-21T19:41:51+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "acb5a1108c32",
+      "tool_url": "https://denwix.com/ai-image-generator/",
+      "tool_name": "Free AI Image Generator",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-21T19:42:12+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 429 {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 59 (out of quota)"
     }
   ],
   "daily_promos": [
@@ -8807,6 +9060,23 @@
       "copy": "gemini",
       "reason": null,
       "at": "2026-12-21T05:09:52+00:00"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://denwix.com/bmp-to-png-converter/",
+      "status": "waiting",
+      "at": "2026-12-21T19:17:24+00:00"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://denwix.com/bmp-to-png-converter/",
+      "name": "BMP to PNG Converter",
+      "status": "published",
+      "id": "117825938233894963",
+      "post_url": "https://mastodon.social/@denwix/117825938233894963",
+      "copy": "gemini",
+      "reason": null,
+      "at": "2026-12-21T19:25:37+00:00"
     }
   ]
 }
