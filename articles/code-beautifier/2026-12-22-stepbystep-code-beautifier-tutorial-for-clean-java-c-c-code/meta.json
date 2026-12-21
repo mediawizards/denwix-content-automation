@@ -1,0 +1,88 @@
+{
+  "title": "Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code",
+  "subtitle": "A beginner‑friendly guide to reformatting source files with Denwix's free online code beautifier",
+  "description": "Learn how to use Denwix's code beautifier tutorial to reindent Java, C, C++ and more. No sign‑up, no uploads, just clean code in minutes.",
+  "tags": [
+    "code beautifier",
+    "reindent",
+    "Java",
+    "C++",
+    "beginner tutorial"
+  ],
+  "tool": "Code Beautifier",
+  "tool_url": "https://denwix.com/code-beautifier/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "code beautifier tutorial",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "code beautifier tutorial",
+    "density": 0.68,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 65 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 60.17755534443907,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.887627148601478,
+    "fog": 10.795492907958112,
+    "smog": 10.800530605889856,
+    "ari": 8.221010339799392,
+    "wps": 12.163934426229508,
+    "spw": 1.587601078167116,
+    "words": 742,
+    "sentences": 61,
+    "poly_pct": 14.824797843665769,
+    "long": [
+      {
+        "words": 26,
+        "text": "If you copy a block of code into a new project and the indentation looks off, a quick fix is to run a code beautifier tutorial."
+      }
+    ]
+  },
+  "generated_at": "2026-12-21T22:07:29+00:00",
+  "words": 969,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Code Beautifier",
+        "url": "https://denwix.com/code-beautifier/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "a bit short: 919 words (target 1200-1800)"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Code Beautifier tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Code Beautifier working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Code Beautifier guide section on Denwix with the \"How the Code Beautifier Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Code Beautifier on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
