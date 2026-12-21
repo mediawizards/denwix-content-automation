@@ -1,0 +1,99 @@
+{
+  "title": "How Teachers Can Use a Keyword Density Checker to Strengthen Lesson Materials",
+  "subtitle": "Practical steps for educators to improve handouts, worksheets, and online content with keyword analysis",
+  "description": "Learn how teachers can use the free Keyword Density Checker to refine lesson handouts, improve readability, and keep key terms in the ideal 1‑2% range.",
+  "tags": [
+    "Teaching",
+    "Content Writing",
+    "Keyword Tools",
+    "Education",
+    "Lesson Planning"
+  ],
+  "tool": "Keyword Density Checker",
+  "tool_url": "https://denwix.com/keyword-density-checker/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "keyword density checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "keyword density checker",
+    "density": 0.7,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 77 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.20003636063893,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.03422900791325,
+    "fog": 10.442621629542792,
+    "smog": 10.584452764541059,
+    "ari": 9.015973402696364,
+    "wps": 13.328125,
+    "spw": 1.5615474794841735,
+    "words": 853,
+    "sentences": 64,
+    "poly_pct": 12.778429073856975,
+    "long": [
+      {
+        "words": 41,
+        "text": "By copying a draft, pasting it into the free online tool, and tweaking the text based on the displayed counts, educators can keep key vocabulary in the ideal 1‑2 % range, improve readability, and help students focus on the most important ideas."
+      },
+      {
+        "words": 29,
+        "text": "The content is solid, but the teacher worries that the term photosynthesis might appear too few times to stand out, while words like the and and dominate the page."
+      },
+      {
+        "words": 27,
+        "text": "With that data, the teacher can adjust wording, add synonyms, or trim unnecessary repeats, keeping the key term in the sweet spot of one to two percent."
+      },
+      {
+        "words": 26,
+        "text": "When a teacher sits down to draft a worksheet, the goal is clear: the material should be easy to read and highlight the most important concepts."
+      }
+    ]
+  },
+  "generated_at": "2026-12-21T19:11:26+00:00",
+  "words": 1108,
+  "platform": "wordpress",
+  "variant_of": "articles/keyword-density-checker/2026-12-21-how-keyword-density-checker-helps-you-write-for-readers-and",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Keyword Density Checker",
+        "url": "https://denwix.com/keyword-density-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Keyword Density Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Keyword Density Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Keyword Density Checker guide section on Denwix with the \"What Is Keyword Density?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Keyword Density Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
