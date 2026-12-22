@@ -9187,8 +9187,8 @@
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'",
-      "retries": 2,
-      "retry_at": "2026-12-22T05:26:48+00:00"
+      "retries": 3,
+      "retry_at": "2026-12-22T13:32:06+00:00"
     },
     {
       "id": "95a23a348ee2",
@@ -9516,9 +9516,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 1,
-          "at": "2026-12-22T05:31:04+00:00"
+          "reason": "RuntimeError: could not produce a non-duplicate article",
+          "tries": 2,
+          "at": "2026-12-22T13:50:25+00:00"
         },
         "wordpress": {
           "status": "failed",
