@@ -1,0 +1,91 @@
+{
+  "title": "How to Convert Square Feet to Square Meters for Business",
+  "subtitle": "Calculate commercial space and plot sizes accurately with a private browser-based tool.",
+  "description": "Learn how to convert square feet to square meters accurately for your business using a free browser tool that keeps your data safe.",
+  "tags": [
+    "area converter",
+    "unit conversion",
+    "business tools",
+    "real estate math"
+  ],
+  "tool": "Area Converter",
+  "tool_url": "https://denwix.com/area-converter/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "convert square feet to square meters",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "convert square feet to square meters",
+    "density": 0.27,
+    "uses": 3,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 46.54619760479045,
+    "band": "Hard",
+    "kind": "warn",
+    "fk": 9.628271044118659,
+    "fog": 12.03204625232294,
+    "smog": 11.482086540030519,
+    "ari": 10.651973983068345,
+    "wps": 11.517241379310345,
+    "spw": 1.7564870259481038,
+    "words": 1002,
+    "sentences": 87,
+    "poly_pct": 18.562874251497007,
+    "long": []
+  },
+  "generated_at": "2026-12-22T16:52:22+00:00",
+  "words": 1256,
+  "platform": "telegraph",
+  "variant_of": "articles/area-converter/2026-12-22-understanding-area-conversion-and-how-denwixs-area",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Area Converter",
+        "url": "https://denwix.com/area-converter/"
+      },
+      {
+        "anchor": "Area Converter",
+        "url": "https://denwix.com/area-converter/"
+      },
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Case Converter",
+        "url": "https://denwix.com/case-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Area Converter on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Area Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Area Converter guide section on Denwix with the \"Watch the Area Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Area Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
