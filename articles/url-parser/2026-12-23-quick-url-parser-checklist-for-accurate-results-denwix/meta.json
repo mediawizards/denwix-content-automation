@@ -1,0 +1,124 @@
+{
+  "title": "Quick URL Parser Checklist for Accurate Results – Denwix",
+  "subtitle": "A step‑by‑step guide to get reliable data from Denwix's free URL parser",
+  "description": "Learn a quick URL parser checklist to split any address accurately with Denwix's free tool. No sign‑up, no uploads—just reliable results.",
+  "tags": [
+    "URL parser",
+    "checklist",
+    "UTM parameters",
+    "web tools",
+    "Denwix"
+  ],
+  "tool": "URL Parser",
+  "tool_url": "https://denwix.com/url-parser/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "URL parser checklist",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "URL parser checklist",
+    "density": 0.59,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.45415631776072,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.511916026020106,
+    "fog": 9.659412576384781,
+    "smog": 10.022707527038516,
+    "ari": 7.551948304750642,
+    "wps": 12.491228070175438,
+    "spw": 1.5449438202247192,
+    "words": 712,
+    "sentences": 57,
+    "poly_pct": 11.657303370786517,
+    "long": [
+      {
+        "words": 28,
+        "text": "The interface is minimal: a large text box at the top, a Paste an address prompt, and a table that fills as soon as the URL is entered."
+      }
+    ]
+  },
+  "generated_at": "2026-12-22T20:31:56+00:00",
+  "words": 935,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Denwix URL Parser",
+        "url": "https://denwix.com/url-parser/"
+      },
+      {
+        "anchor": "URL Cleaner",
+        "url": "https://denwix.com/url-cleaner/"
+      },
+      {
+        "anchor": "Bulk URL Opener",
+        "url": "https://denwix.com/bulk-url-opener/"
+      },
+      {
+        "anchor": "URL Encoder Decoder",
+        "url": "https://denwix.com/url-encoder-decoder/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://Example.COM:443/Path/To/Page?utm_source=newsletter&utm_medium=email&utm_campaign=summer-sale#section2",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`.",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://example.com:443/`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://example.com/`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "quality_warnings": [
+    "a bit short: 902 words (target 1200-1800)"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "URL Parser on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "URL Parser working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "URL Parser guide section on Denwix with the \"Using the URL Parser: A Short Video Guide\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "URL Parser on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
