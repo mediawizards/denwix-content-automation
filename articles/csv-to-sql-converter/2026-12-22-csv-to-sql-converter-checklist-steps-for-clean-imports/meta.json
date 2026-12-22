@@ -1,0 +1,88 @@
+{
+  "title": "CSV to SQL Converter Checklist: Steps for Clean Imports",
+  "subtitle": "A quick checklist to convert CSV files into clean database statements without errors.",
+  "description": "Use a free CSV to SQL converter to turn spreadsheets into database rows. Follow this quick checklist to generate clean CREATE TABLE and INSERT statements.",
+  "tags": [
+    "Database",
+    "SQL",
+    "CSV",
+    "Data Tools"
+  ],
+  "tool": "CSV To SQL Converter",
+  "tool_url": "https://denwix.com/csv-to-sql-converter/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "CSV to SQL converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "CSV to SQL converter",
+    "density": 0.82,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 66.17890783961701,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.209717699498544,
+    "fog": 9.502449493386163,
+    "smog": 9.89405987194052,
+    "ari": 7.482209083967891,
+    "wps": 12.804597701149426,
+    "spw": 1.5089766606822261,
+    "words": 1114,
+    "sentences": 87,
+    "poly_pct": 10.951526032315979,
+    "long": [
+      {
+        "words": 30,
+        "text": "A dependable CSV to SQL converter helps you prepare safe database scripts, but you should always run your new SQL statements on a test database before touching a live table."
+      }
+    ]
+  },
+  "generated_at": "2026-12-22T10:18:33+00:00",
+  "words": 1286,
+  "platform": "telegraph",
+  "variant_of": "articles/csv-to-sql-converter/2026-12-22-convert-csv-to-sql-dialects-and-schema-design-guide",
+  "model": "gemini-3.7-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "CSV to SQL converter",
+        "url": "https://denwix.com/csv-to-sql-converter/"
+      },
+      {
+        "anchor": "CSV to SQL converter",
+        "url": "https://denwix.com/csv-to-sql-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "CSV To SQL Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "CSV To SQL Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "CSV To SQL Converter guide section on Denwix with the \"The CSV to SQL Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "CSV To SQL Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
