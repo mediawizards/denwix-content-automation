@@ -1,0 +1,95 @@
+{
+  "title": "CSV to SQL Converter Facts: Myths and Best Practices",
+  "subtitle": "Clear up common misunderstandings about database exports, file privacy, and query generation.",
+  "description": "Learn how a free CSV to SQL converter works in your browser. Clear up common myths about privacy, SQL dialects, and reverse exports.",
+  "tags": [
+    "csv to sql",
+    "databases",
+    "data conversion",
+    "sql queries"
+  ],
+  "tool": "CSV To SQL Converter",
+  "tool_url": "https://denwix.com/csv-to-sql-converter/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "csv to sql converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "csv to sql converter",
+    "density": 0.33,
+    "uses": 4,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 62.62110096397771,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.883318112633184,
+    "fog": 9.754439370877728,
+    "smog": 10.05340049950227,
+    "ari": 8.083505834601727,
+    "wps": 13.518518518518519,
+    "spw": 1.5424657534246575,
+    "words": 1095,
+    "sentences": 81,
+    "poly_pct": 10.867579908675799,
+    "long": []
+  },
+  "generated_at": "2026-12-22T13:40:44+00:00",
+  "words": 1268,
+  "platform": "telegraph",
+  "variant_of": "articles/csv-to-sql-converter/2026-12-22-convert-csv-to-sql-dialects-and-schema-design-guide",
+  "model": "gemini-3.7-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "CSV to SQL converter",
+        "url": "https://denwix.com/csv-to-sql-converter/"
+      },
+      {
+        "anchor": "CSV To SQL Converter",
+        "url": "https://denwix.com/csv-to-sql-converter/"
+      },
+      {
+        "anchor": "CSV to JSON Converter",
+        "url": "https://denwix.com/csv-to-json-converter/"
+      },
+      {
+        "anchor": "JSON to CSV Converter",
+        "url": "https://denwix.com/json-to-csv-converter/"
+      },
+      {
+        "anchor": "XML To CSV Converter",
+        "url": "https://denwix.com/xml-to-csv-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "CSV To SQL Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "CSV To SQL Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "CSV To SQL Converter guide section on Denwix with the \"The CSV to SQL Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "CSV To SQL Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
