@@ -1,25 +1,25 @@
 {
  "models": {
   "allam-2-7b": {
-   "fails": 1,
-   "last_ok": "2026-12-21T22:11:39.885581+00:00",
-   "rest_until": "2026-12-22T04:15:51.279501+00:00"
+   "fails": 0,
+   "last_ok": "2026-12-22T05:34:06.038976+00:00",
+   "rest_until": null
   },
   "openai/gpt-oss-120b": {
    "fails": 0,
-   "last_ok": "2026-12-21T22:10:02.321519+00:00",
+   "last_ok": "2026-12-22T05:22:44.692877+00:00",
    "rest_until": null
   },
   "openai/gpt-oss-20b": {
    "fails": 0,
-   "last_ok": "2026-12-21T22:11:37.918838+00:00",
+   "last_ok": "2026-12-22T05:22:21.704329+00:00",
    "rest_until": null
   },
   "qwen/qwen3.8-27b": {
    "fails": 0,
-   "last_ok": "2026-12-21T22:14:43.543438+00:00",
+   "last_ok": "2026-12-22T05:33:32.133323+00:00",
    "rest_until": null
   }
  },
- "preferred": "qwen/qwen3.8-27b"
+ "preferred": "allam-2-7b"
 }

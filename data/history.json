@@ -9052,7 +9052,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "9e67882f8a3240ff",
+          "checked_hash": true
         }
       },
       "urls": {
@@ -9184,7 +9186,9 @@
         }
       },
       "urls": {},
-      "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'"
+      "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'",
+      "retries": 2,
+      "retry_at": "2026-12-22T05:26:48+00:00"
     },
     {
       "id": "95a23a348ee2",
@@ -9278,7 +9282,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "40175e6d290e4657",
+          "checked_hash": true
         }
       },
       "urls": {
@@ -9307,33 +9313,228 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so",
-          "tries": 1,
-          "at": "2026-12-21T22:13:00+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 449 words (minimum 1200); readability: Flesch Reading Ease 58 (Fairly ha",
+          "tries": 2,
+          "at": "2026-12-22T05:22:48+00:00"
         },
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 1,
-          "at": "2026-12-21T22:13:55+00:00"
+          "tries": 2,
+          "at": "2026-12-22T05:23:10+00:00"
         },
         "tumblr": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 1,
-          "at": "2026-12-21T22:14:18+00:00"
+          "tries": 2,
+          "at": "2026-12-22T05:23:35+00:00"
         },
         "zyvop": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 1,
-          "at": "2026-12-21T22:15:51+00:00"
+          "tries": 2,
+          "at": "2026-12-22T05:24:11+00:00"
         },
         "netlify": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
           "tries": 1,
           "at": "2026-12-21T22:16:35+00:00"
+        }
+      }
+    },
+    {
+      "id": "01f371b2a3ff",
+      "tool_url": "https://denwix.com/json-to-csv-converter/",
+      "tool_name": "JSON to CSV Converter",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-22T05:08:30+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 735 words (minimum 1200); readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 14% of words have 3+ syllables"
+    },
+    {
+      "id": "9635062198cf",
+      "tool_url": "https://denwix.com/blog/how-to-minify-javascript/",
+      "tool_name": "How to Minify JavaScript",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-22T05:13:13+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; too short: 744 words (minimum 1200); readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 18% of words have 3+ syllables"
+    },
+    {
+      "id": "0d3a33b3f80a",
+      "tool_url": "https://denwix.com/color-code-picker/",
+      "tool_name": "Color Code Picker",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-22T05:14:54+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: too short: 872 words (minimum 1200)"
+    },
+    {
+      "id": "29935c22d20b",
+      "tool_url": "https://denwix.com/keyword-combiner/",
+      "tool_name": "Keyword Combiner",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-22T05:16:40+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.09%, 1 uses); readability: 4 sentences run past 25 words (max 3)"
+    },
+    {
+      "id": "79d51be1e1f7",
+      "tool_url": "https://denwix.com/json-formatter/",
+      "tool_name": "JSON Formatter",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-22T05:18:56+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.39%, 3 uses); too short: 852 words (minimum 1200)"
+    },
+    {
+      "id": "7ab239472138",
+      "tool_url": "https://denwix.com/csv-to-sql-converter/",
+      "tool_name": "CSV To SQL Converter",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-22T05:26:57+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Convert CSV to SQL: Dialects and Schema Design Guide",
+      "path": "articles/csv-to-sql-converter/2026-12-22-convert-csv-to-sql-dialects-and-schema-design-guide",
+      "words": 1252,
+      "screenshots": 4,
+      "minhash": [
+        10262116625296802,
+        8998993741543592,
+        321778609443037,
+        7157822727695624,
+        22461456137494841,
+        4541726833778765,
+        18462381462897478,
+        6130491595509428,
+        8165558938317575,
+        12972367124705694,
+        5135706036683686,
+        9164832150393837,
+        12295148378531411,
+        2107776507308093,
+        8372551068666783,
+        35424245464215695,
+        1744133949569000,
+        3729944375225086,
+        96161839943407,
+        31213377861409082,
+        7205576309152970,
+        5106817357524983,
+        480092415759079,
+        15905185227192683,
+        2020098445074907,
+        23153873026456632,
+        525977698560428,
+        4519216845357733,
+        259107356649327,
+        18627020336309461,
+        1115943447868541,
+        8450825659164921,
+        48173398008702901,
+        5396564545872302,
+        8734105223051409,
+        28042252183131879,
+        43563588807162268,
+        2457461456072629,
+        28175991891736210,
+        5303802869590117,
+        2560974307080188,
+        3361688086155543,
+        9696233694568079,
+        31887739460311839,
+        31204798611697431,
+        868671017941469,
+        30377862395856977,
+        24560870636336029,
+        577370365085379,
+        12352191725933767,
+        8405909767328211,
+        23275642343281380,
+        51788765620748938,
+        20943734029025016,
+        9431759657977447,
+        10495601168662251,
+        10954312821721916,
+        14159475496095521,
+        626412539991826,
+        11235730237132560,
+        16290517795726808,
+        30128371673818790,
+        8128764409302661,
+        12651899397642279
+      ],
+      "tags": [
+        "Databases",
+        "SQL",
+        "CSV",
+        "Data Conversion"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "published",
+          "url": "https://dev.to/denwix/convert-csv-to-sql-dialects-and-schema-design-guide-43ae",
+          "id": "5334897",
+          "reason": null,
+          "publish_status": "public",
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {
+        "devto": "https://dev.to/denwix/convert-csv-to-sql-dialects-and-schema-design-guide-43ae"
+      },
+      "publish_reason": null,
+      "published_at": "2026-12-22T05:30:39+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117828317394643640",
+          "id": "117828317394643640",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-22T05:30:40.933189+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n5ad5be5mu2b",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n5ad5be5mu2b",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-22T05:30:42.506573+00:00",
+          "style": 4
+        },
+        "telegraph": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-22T05:31:04+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-22T05:31:38+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-22T05:32:25+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-22T05:33:07+00:00"
         }
       }
     }

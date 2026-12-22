@@ -90,5 +90,41 @@
       "file": "full-page.png",
       "alt": "CSV To SQL Converter on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 69",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'convert CSV to SQL': density 0.33%, 4 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.0,
+      "closest": "",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "convert CSV to SQL",
+      "density": 0.33,
+      "uses": 4,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
