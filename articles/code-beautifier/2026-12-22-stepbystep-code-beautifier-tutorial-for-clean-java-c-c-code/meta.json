@@ -91,6 +91,7 @@
       "placeholder or leftover marker: '}}'"
     ],
     "warnings": [
+      "no screenshots in the article",
       "title is 65 characters (Yoast prefers 60 or fewer)"
     ],
     "checked": [
@@ -100,7 +101,7 @@
       "originality",
       "images",
       "links",
-      "Yoast SEO for 'code beautifier tutorial': density 0.63%, 6 uses"
+      "Yoast SEO for 'code beautifier tutorial': density 0.66%, 6 uses"
     ],
     "originality": {
       "max_overlap_with_own_articles": 0.002,
@@ -111,7 +112,7 @@
     "yoast": {
       "ok": true,
       "focus_keyphrase": "code beautifier tutorial",
-      "density": 0.63,
+      "density": 0.66,
       "uses": 6,
       "checks": {
         "keyphrase_in_title": true,
