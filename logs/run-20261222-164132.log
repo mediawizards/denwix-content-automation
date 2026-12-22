@@ -1,0 +1,109 @@
+2026-12-22T16:41:32Z INFO    [main] Run started (dry_run=False) log=run-20261222-164132.log
+2026-12-22T16:41:48Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-22T16:41:48Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-22T16:41:48Z INFO    [main] Platform articles waiting: 67, this run writes up to 6
+2026-12-22T16:41:49Z INFO    [main] === Own telegraph article for Area Converter | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-22T16:41:58Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-22T16:43:59Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T16:44:21Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-22T16:44:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-22T16:44:34Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-22T16:44:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-22T16:44:46Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-22T16:45:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-22T16:45:32Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-22T16:45:37Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-22T16:45:50Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 21s
+2026-12-22T16:46:12Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 40s
+2026-12-22T16:46:52Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 80s
+2026-12-22T16:48:12Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-22T16:48:12Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-22T16:48:22Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 2/5 in 20s
+2026-12-22T16:48:43Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 41s
+2026-12-22T16:49:24Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-22T16:50:45Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ClientError 429
+2026-12-22T16:51:48Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 1)
+2026-12-22T16:51:48Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 42 (Hard), needs 60+; 20% of words have 3+ syllables
+2026-12-22T16:51:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-22T16:51:59Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-22T16:51:59Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY_5); switching to Groq
+2026-12-22T16:51:59Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-22T16:51:59Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-22T16:52:02Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-22T16:52:02Z WARNING [gemini] Readability pass 1 not kept (too short: 897 words (minimum 1200))
+2026-12-22T16:52:02Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 42 (Hard), needs 60+; 20% of words have 3+ syllables
+2026-12-22T16:52:14Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-22T16:52:17Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-22T16:52:17Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 47 (Hard), needs 60+; 19% of words have 3+ syllables
+2026-12-22T16:52:22Z INFO    [cover] Cover image saved (46 KB)
+2026-12-22T16:52:30Z INFO    [checker] Check note: readability: Flesch Reading Ease 47 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-22T16:52:30Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-22T16:52:37Z INFO    [main] Own article on telegraph: https://telegra.ph/How-to-Convert-Square-Feet-to-Square-Meters-for-Business-12-22
+2026-12-22T16:52:57Z INFO    [main] === Own wordpress article for CSV To SQL Converter | angle: quick checklist for getting good results
+2026-12-22T16:53:01Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-22T16:53:01Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 4 uses); readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 14% of words have 3+ syllables; a bit short: 996 words (target 1200-1800)
+2026-12-22T16:53:14Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-22T16:53:14Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 3 uses); a bit short: 1077 words (target 1200-1800)
+2026-12-22T16:53:50Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-22T16:53:50Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.39%, 4 uses); readability: 4 sentences run past 25 words (max 3); a bit short: 1032 words (target 1200-1800)
+2026-12-22T16:53:50Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-22T16:53:52Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-22T16:53:52Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-22T16:53:52Z INFO    [gemini] Readability pass 1/2: readability: 4 sentences run past 25 words (max 3)
+2026-12-22T16:53:54Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-22T16:53:54Z WARNING [gemini] Readability pass 1 not kept (no better)
+2026-12-22T16:53:54Z INFO    [gemini] Readability pass 2/2: readability: 4 sentences run past 25 words (max 3)
+2026-12-22T16:54:17Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-22T16:54:23Z INFO    [cover] Cover image saved (61 KB)
+2026-12-22T16:54:32Z INFO    [checker] Check note: title is 66 characters (Yoast prefers 60 or fewer)
+2026-12-22T16:54:32Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-22T16:54:49Z INFO    [main] Own article on wordpress: https://mediawizards8.wordpress.com/2026/12/22/quick-checklist-for-getting-good-results-with-csv-to-sql-converter/
+2026-12-22T16:55:09Z INFO    [main] === Own tumblr article for CSV To SQL Converter | angle: troubleshooting guide for typical problems
+2026-12-22T16:55:10Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-22T16:55:10Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 675 words (minimum 1200); readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-22T16:55:21Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_requ); next model
+2026-12-22T16:55:24Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-22T16:55:24Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.44%, 4 uses); a bit short: 960 words (target 1200-1800)
+2026-12-22T16:55:24Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-22T16:55:24Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-22T16:55:24Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-22T16:55:24Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-22T16:55:24Z ERROR   [main] Own article for tumblr failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call
+    text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/groq_writer.py", line 200, in complete
+    raise GroqError(f"all Groq models failed; last: {last[:200]}")
+src.groq_writer.GroqError: all Groq models failed; last: allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 387, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 284, in _call
+    raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+src.gemini_writer.GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed
+2026-12-22T16:55:44Z INFO    [main] === Own zyvop article for CSV To SQL Converter | angle: troubleshooting guide for typical problems
+2026-12-22T16:55:44Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-22T16:55:44Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-22T16:55:49Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-22T16:55:49Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings
+2026-12-22T16:55:49Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-22T16:55:49Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-22T16:55:49Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-22T16:55:57Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 429 {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on toke); next model
+2026-12-22T16:55:57Z WARNING [main] Gemini quota is used up; the remaining platform articles wait for the next run
+2026-12-22T16:55:57Z INFO    [scheduler] Articles to create this run: 0
+2026-12-22T16:55:57Z INFO    [main] Nothing to do this run
