@@ -1,0 +1,95 @@
+{
+  "title": "Troubleshooting Common CSV to SQL Conversion Problems with Denwix",
+  "subtitle": "Step‑by‑step fixes for errors you may hit when turning CSV data into SQL statements",
+  "description": "Learn how to solve typical CSV to SQL conversion issues using Denwix's free online CSV to SQL converter. Practical tips and fixes for smooth data import.",
+  "tags": [
+    "CSV",
+    "SQL",
+    "Data conversion",
+    "Denwix",
+    "Troubleshooting"
+  ],
+  "tool": "CSV To SQL Converter",
+  "tool_url": "https://denwix.com/csv-to-sql-converter/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "CSV to SQL conversion",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "CSV to SQL conversion",
+    "density": 0.37,
+    "uses": 4,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 65 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.93290555835014,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.7560204979879295,
+    "fog": 9.690744466800806,
+    "smog": 10.043148649842895,
+    "ari": 7.79379888707243,
+    "wps": 12.619718309859154,
+    "spw": 1.5613839285714286,
+    "words": 896,
+    "sentences": 71,
+    "poly_pct": 11.607142857142858,
+    "long": [
+      {
+        "words": 29,
+        "text": "The tool can handle large files, but you may want to increase the Rows per INSERT batch size or split the file into smaller chunks for easier database import."
+      },
+      {
+        "words": 27,
+        "text": "By checking delimiter detection, header rows, inferred types, dialect selection, batch size, and character encoding, you can resolve the most common CSV to SQL conversion problems quickly."
+      },
+      {
+        "words": 26,
+        "text": "This guide walks through the most common problems you may meet, explains why they happen, and shows concrete steps to fix them without leaving the browser."
+      }
+    ]
+  },
+  "generated_at": "2026-12-22T13:43:15+00:00",
+  "words": 1147,
+  "platform": "wordpress",
+  "variant_of": "articles/csv-to-sql-converter/2026-12-22-convert-csv-to-sql-dialects-and-schema-design-guide",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "CSV To SQL Converter",
+        "url": "https://denwix.com/csv-to-sql-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "CSV To SQL Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "CSV To SQL Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "CSV To SQL Converter guide section on Denwix with the \"The CSV to SQL Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "CSV To SQL Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
