@@ -1,0 +1,36 @@
+2026-12-22T10:06:05Z INFO    [main] Run started (dry_run=False) log=run-20261222-100605.log
+2026-12-22T10:06:05Z INFO    [main] Self-repair: retrying publish of 'Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code' (attempt 3)
+2026-12-22T10:06:12Z ERROR   [checker] Check failed: placeholder or leftover marker: '}}'
+2026-12-22T10:06:12Z INFO    [checker] Check note: title is 65 characters (Yoast prefers 60 or fewer)
+2026-12-22T10:06:12Z INFO    [checker] Pre-publish check FAILED (1 errors, 1 warnings)
+2026-12-22T10:06:12Z WARNING [main] Not published to devto: pre-publish check failed: placeholder or leftover marker: '}}'
+2026-12-22T10:06:12Z INFO    [main] Platform articles waiting: 66, this run writes up to 6
+2026-12-22T10:06:13Z INFO    [main] === Own telegraph article for CSV To SQL Converter | angle: quick checklist for getting good results
+2026-12-22T10:06:32Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-22T10:06:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-22T10:07:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-22T10:10:10Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2026-12-22T10:10:11Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 46 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-22T10:10:28Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-22T10:10:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-22T10:11:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-22T10:12:29Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-22T10:12:29Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-22T10:12:40Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-22T10:13:00Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-22T10:13:00Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-22T10:17:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-22T10:17:55Z WARNING [main] Draft 'CSV to SQL Converter Checklist: How to Export Clean Data' too similar to 'Audio to Base64 Converter Checklist: How to Encode Sound Files Cleanly' (attempt 1)
+2026-12-22T10:17:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T10:20:07Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-22T10:20:08Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-22T10:20:43Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-22T10:20:43Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-22T10:20:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T10:21:00Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T10:25:59Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-22T10:25:59Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-22T10:28:47Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-22T10:28:47Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-22T10:28:47Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-22T10:28:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s

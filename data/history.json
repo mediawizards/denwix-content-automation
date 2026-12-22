@@ -9485,7 +9485,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "f1e3716d1e886acf",
+          "checked_hash": true
         }
       },
       "urls": {

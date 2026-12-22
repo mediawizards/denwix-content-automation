@@ -1,0 +1,111 @@
+2026-12-22T09:08:52Z INFO    [main] Run started (dry_run=False) log=run-20261222-090852.log
+2026-12-22T09:09:16Z INFO    [scanner] No sitemap URLs found; falling back to homepage links
+2026-12-22T09:09:18Z INFO    [scanner] Discovered 13 relevant URLs
+2026-12-22T09:09:18Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-22T09:09:19Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/convert-csv-to-sql-dialects-and-schema-design-guide-43ae
+2026-12-22T09:09:19Z INFO    [main] Self-repair: retrying publish of 'Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code' (attempt 3)
+2026-12-22T09:09:19Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/history.json
+	modified:   data/tools.json
+
+Untracked fil
+2026-12-22T09:09:20Z ERROR   [checker] Check failed: placeholder or leftover marker: '}}'
+2026-12-22T09:09:20Z INFO    [checker] Check note: no screenshots in the article
+2026-12-22T09:09:20Z INFO    [checker] Check note: title is 65 characters (Yoast prefers 60 or fewer)
+2026-12-22T09:09:20Z INFO    [checker] Pre-publish check FAILED (1 errors, 2 warnings)
+2026-12-22T09:09:20Z WARNING [main] Not published to devto: pre-publish check failed: placeholder or leftover marker: '}}'
+2026-12-22T09:09:21Z INFO    [main] Platform articles waiting: 66, this run writes up to 6
+2026-12-22T09:09:21Z INFO    [main] === Own telegraph article for CSV To SQL Converter | angle: quick checklist for getting good results
+2026-12-22T09:12:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-22T09:12:55Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-22T09:13:00Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T09:13:11Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T09:13:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-22T09:14:16Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-22T09:15:39Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-22T09:15:40Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-22T09:15:52Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-22T09:16:19Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-22T09:19:45Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 4)
+2026-12-22T09:19:45Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-22T09:19:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T09:21:32Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-22T09:21:32Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-22T09:22:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-22T09:22:46Z WARNING [main] Draft 'Convert CSV to SQL: A Quick Checklist for Clean Data' too similar to 'Webcam and Mic Test: Quick Checklist for Clear Calls' (attempt 1)
+2026-12-22T09:22:53Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T09:25:19Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-22T09:25:19Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; readability: Flesch Reading Ease 50 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-22T09:25:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T09:25:32Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T09:25:54Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 40s
+2026-12-22T09:26:35Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-22T09:28:03Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-22T09:28:04Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T09:28:16Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-22T09:28:37Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-22T09:29:24Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-22T09:30:47Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-22T09:33:11Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-22T09:33:25Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-22T09:33:48Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-22T09:34:54Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 4/5 in 83s
+2026-12-22T09:36:27Z ERROR   [gemini] Gemini gemini-3.5-flash failed: ServerError 503
+2026-12-22T09:36:27Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (Gemini request failed after retries: ServerError); trying the next key
+2026-12-22T09:36:33Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-22T09:36:44Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-22T09:37:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-22T09:37:54Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 80s
+2026-12-22T09:40:00Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-22T09:40:01Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-22T09:40:13Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-22T09:40:36Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-22T09:41:21Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 83s
+2026-12-22T09:42:44Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-22T09:45:15Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T09:45:26Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T09:45:49Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-22T09:46:31Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 4/5 in 83s
+2026-12-22T09:47:59Z ERROR   [gemini] Gemini gemini-3.5-flash failed: ServerError 503
+2026-12-22T09:47:59Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (Gemini request failed after retries: ServerError); trying the next key
+2026-12-22T09:48:01Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T09:48:13Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-22T09:48:37Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 40s
+2026-12-22T09:49:18Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-22T09:53:26Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-22T09:53:27Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-22T09:55:03Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 2)
+2026-12-22T09:55:03Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-22T09:55:03Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-22T09:55:18Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T09:55:40Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-22T09:58:56Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-22T09:59:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-22T10:00:20Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-22T10:03:01Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2026-12-22T10:03:01Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-22T10:05:13Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T10:06:31Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T10:06:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-22T10:07:38Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-22T10:07:41Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-22T10:08:31Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-22T10:08:56Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-22T10:09:39Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-22T10:11:53Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-22T10:11:54Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-22T10:12:09Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-22T10:12:31Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-22T10:18:33Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 4)
+2026-12-22T10:18:33Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-22T10:18:33Z INFO    [cover] Cover image saved (57 KB)
+2026-12-22T10:18:41Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-22T10:18:48Z INFO    [main] Own article on telegraph: https://telegra.ph/CSV-to-SQL-Converter-Checklist-Steps-for-Clean-Imports-12-22
+2026-12-22T10:19:08Z INFO    [main] === Own wordpress article for CSV To SQL Converter | angle: frequently misunderstood points, clarified
+2026-12-22T10:19:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-22T10:19:43Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
