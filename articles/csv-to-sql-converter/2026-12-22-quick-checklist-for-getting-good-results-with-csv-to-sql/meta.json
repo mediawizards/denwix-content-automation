@@ -1,0 +1,94 @@
+{
+  "title": "Quick Checklist for Getting Good Results with CSV to SQL Converter",
+  "subtitle": "A practical step‑by‑step guide to turn spreadsheet data into reliable INSERT statements",
+  "description": "Follow this quick checklist to use Denwix's CSV to SQL Converter effectively and generate clean INSERT statements for any database.",
+  "tags": [
+    "CSV",
+    "SQL",
+    "Data Import",
+    "Conversion Checklist"
+  ],
+  "tool": "CSV To SQL Converter",
+  "tool_url": "https://denwix.com/csv-to-sql-converter/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "CSV to SQL",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "CSV to SQL",
+    "density": 0.59,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 66 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.42739185400089,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.732056921506022,
+    "fog": 10.051125626023115,
+    "smog": 10.304147371880717,
+    "ari": 7.849476652782059,
+    "wps": 12.23943661971831,
+    "spw": 1.571921749136939,
+    "words": 869,
+    "sentences": 71,
+    "poly_pct": 12.88837744533947,
+    "long": []
+  },
+  "generated_at": "2026-12-22T16:54:23+00:00",
+  "words": 1074,
+  "platform": "wordpress",
+  "variant_of": "articles/csv-to-sql-converter/2026-12-22-convert-csv-to-sql-dialects-and-schema-design-guide",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "CSV to JSON Converter",
+        "url": "https://denwix.com/csv-to-json-converter/"
+      },
+      {
+        "anchor": "JSON to CSV Converter",
+        "url": "https://denwix.com/json-to-csv-converter/"
+      },
+      {
+        "anchor": "XML To CSV Converter",
+        "url": "https://denwix.com/xml-to-csv-converter/"
+      },
+      {
+        "anchor": "CSV To SQL Converter",
+        "url": "https://denwix.com/csv-to-sql-converter/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "CSV To SQL Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "CSV To SQL Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "CSV To SQL Converter guide section on Denwix with the \"The CSV to SQL Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "CSV To SQL Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
