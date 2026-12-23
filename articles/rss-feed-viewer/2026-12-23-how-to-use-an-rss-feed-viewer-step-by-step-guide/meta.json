@@ -108,5 +108,44 @@
       "file": "full-page.png",
       "alt": "RSS Feed Viewer on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 13% of words have 3+ syllables",
+      "readability: 5 sentences run past 25 words (max 3)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 57",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'RSS feed viewer': density 0.77%, 14 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.008,
+      "closest": "2026-12-23-how-to-view-rss-feeds-common-feed-myths-clarified",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "RSS feed viewer",
+      "density": 0.77,
+      "uses": 14,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
