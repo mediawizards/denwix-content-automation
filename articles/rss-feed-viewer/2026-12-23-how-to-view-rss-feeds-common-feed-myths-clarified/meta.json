@@ -93,5 +93,41 @@
       "file": "full-page.png",
       "alt": "RSS Feed Viewer on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 66",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'view RSS feeds': density 0.73%, 11 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.005,
+      "closest": "2026-12-22-convert-csv-to-sql-dialects-and-schema-design-guide",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "view RSS feeds",
+      "density": 0.73,
+      "uses": 11,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
