@@ -1,0 +1,81 @@
+{
+  "title": "RSS Feed Viewer Troubleshooting: Fix Common Errors",
+  "subtitle": "Solve parsing issues, format errors, and display problems with this free online tool.",
+  "description": "Fix RSS parsing errors, blank feeds, and format issues. A practical troubleshooting guide for the Denwix RSS Feed Viewer tool.",
+  "tags": [
+    "RSS Troubleshooting",
+    "Feed Errors",
+    "XML Parsing",
+    "Feed Viewer",
+    "Denwix Tools"
+  ],
+  "tool": "RSS Feed Viewer",
+  "tool_url": "https://denwix.com/rss-feed-viewer/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "RSS feed viewer",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "RSS feed viewer",
+    "density": 0.67,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 85.25113286863274,
+    "band": "Easy",
+    "kind": "ok",
+    "fk": 3.5924328150134066,
+    "fog": 5.904303127792673,
+    "smog": 7.24861992348623,
+    "ari": 2.5720857908847172,
+    "wps": 8.952,
+    "spw": 1.3297587131367292,
+    "words": 1119,
+    "sentences": 125,
+    "poly_pct": 5.80875781948168,
+    "long": []
+  },
+  "generated_at": "2026-12-23T13:22:54+00:00",
+  "words": 1279,
+  "platform": "telegraph",
+  "variant_of": "articles/rss-feed-viewer/2026-12-23-rss-feed-viewer-workflow-paste-check-and-export",
+  "model": "groq:allam-2-7b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "RSS Feed Viewer",
+        "url": "https://denwix.com/rss-feed-viewer/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "RSS Feed Viewer on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "RSS Feed Viewer working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "RSS Feed Viewer guide section on Denwix with the \"Watch the RSS Feed Viewer in Use\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "RSS Feed Viewer on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
