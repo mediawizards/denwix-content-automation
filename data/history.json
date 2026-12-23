@@ -10060,7 +10060,9 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "f63eeb9638832721",
+          "checked_hash": true
         }
       },
       "urls": {

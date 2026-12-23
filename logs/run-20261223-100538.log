@@ -1,0 +1,54 @@
+2026-12-23T10:05:38Z INFO    [main] Run started (dry_run=False) log=run-20261223-100538.log
+2026-12-23T10:05:38Z INFO    [main] Platform articles waiting: 63, this run writes up to 6
+2026-12-23T10:05:38Z INFO    [main] === Own telegraph article for RSS Feed Viewer | angle: explain the underlying concept, then show how the tool applies it
+2026-12-23T10:05:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-23T10:06:43Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-23T10:09:05Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-23T10:09:55Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-23T10:11:19Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-23T10:11:30Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T10:12:30Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-23T10:12:54Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-23T10:13:35Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 83s
+2026-12-23T10:15:04Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-23T10:15:05Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T10:15:18Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-23T10:15:45Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-23T10:16:29Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-23T10:18:17Z ERROR   [gemini] Gemini gemini-3.5-flash failed: ServerError 503
+2026-12-23T10:18:17Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (Gemini request failed after retries: ServerError); trying the next key
+2026-12-23T10:18:20Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-23T10:18:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-23T10:18:59Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-23T10:19:44Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-23T10:21:08Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-23T10:21:10Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-23T10:21:26Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-23T10:21:51Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-23T10:22:38Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 80s
+2026-12-23T10:24:55Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-23T10:26:04Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 1)
+2026-12-23T10:26:04Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.38%, 5 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-23T10:26:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-23T10:26:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-23T10:26:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-23T10:30:33Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-23T10:31:59Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-23T10:32:16Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T10:32:34Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-23T10:33:25Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 40s
+2026-12-23T10:34:07Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-23T10:35:32Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-23T10:35:49Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-23T10:36:03Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-23T10:36:25Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-23T10:37:32Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-23T10:40:06Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 5)
+2026-12-23T10:40:06Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 5 uses)
+2026-12-23T10:40:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-23T10:42:54Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-23T10:42:54Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 50 (Hard), needs 60+; 17% of words have 3+ syllables
+2026-12-23T10:42:54Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-23T10:43:28Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-23T10:43:28Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-23T10:43:28Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 50 (Fairly hard), needs 60+; 17% of words have 3+ syllables
