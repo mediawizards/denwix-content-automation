@@ -1,0 +1,90 @@
+{
+  "title": "How a Teacher Can Use an RSS Feed Viewer to Organize Classroom Resources",
+  "subtitle": "Turn raw RSS, Atom, and OPML files into tidy lists for lesson planning and student updates",
+  "description": "Learn practical ways a teacher can use the RSS Feed Viewer to read, convert, and share RSS, Atom, and OPML feeds without signing up.",
+  "tags": [
+    "Teaching",
+    "RSS",
+    "Online Tools",
+    "Lesson Planning"
+  ],
+  "tool": "RSS Feed Viewer",
+  "tool_url": "https://denwix.com/rss-feed-viewer/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "RSS feed viewer",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "RSS feed viewer",
+    "density": 1.0,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 72 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.8180138052084,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.673624831947421,
+    "fog": 9.839411442513569,
+    "smog": 10.09500201776142,
+    "ari": 7.505432704277247,
+    "wps": 13.907894736842104,
+    "spw": 1.511825922421949,
+    "words": 1057,
+    "sentences": 76,
+    "poly_pct": 10.690633869441816,
+    "long": [
+      {
+        "words": 27,
+        "text": "Whether you are building a newsletter, tracking resource updates, or giving students a curated list of reading material, the tool can read RSS, Atom, and OPML files."
+      },
+      {
+        "words": 26,
+        "text": "An RSS feed viewer may sound like a niche utility, but for teachers it offers a fast, private way to turn messy XML into useful information."
+      }
+    ]
+  },
+  "generated_at": "2026-12-23T05:21:09+00:00",
+  "words": 1302,
+  "platform": "zyvop",
+  "variant_of": "articles/rss-feed-viewer/2026-12-23-rss-feed-viewer-workflow-paste-check-and-export",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "RSS Feed Viewer page",
+        "url": "https://denwix.com/rss-feed-viewer/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "RSS Feed Viewer on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "RSS Feed Viewer working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "RSS Feed Viewer guide section on Denwix with the \"Watch the RSS Feed Viewer in Use\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "RSS Feed Viewer on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
