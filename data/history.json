@@ -4107,7 +4107,7 @@
         "telegraph": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-21T19:17:03+00:00"
         },
         "wordpress": {
@@ -9084,8 +9084,8 @@
         "telegraph": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
-          "tries": 2,
-          "at": "2026-12-23T14:21:32+00:00"
+          "tries": 3,
+          "at": "2026-12-23T20:25:04+00:00"
         }
       }
     },
@@ -9329,8 +9329,8 @@
         "tumblr": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 2,
-          "at": "2026-12-22T05:23:35+00:00"
+          "tries": 3,
+          "at": "2026-12-23T20:26:09+00:00"
         },
         "zyvop": {
           "status": "failed",
@@ -9889,8 +9889,8 @@
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 1,
-          "at": "2026-12-22T20:53:29+00:00"
+          "tries": 2,
+          "at": "2026-12-23T20:25:25+00:00"
         },
         "tumblr": {
           "status": "failed",
@@ -9906,9 +9906,9 @@
         },
         "whiz": {
           "status": "failed",
-          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
-          "tries": 1,
-          "at": "2026-12-22T20:54:54+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 2,
+          "at": "2026-12-23T20:26:48+00:00"
         },
         "netlify": {
           "status": "failed",
@@ -10437,6 +10437,146 @@
       "urls": {
         "telegraph": "https://telegra.ph/RSS-Feed-Viewer-Troubleshooting-Fix-Common-Errors-12-23"
       }
+    },
+    {
+      "id": "45793d6af358",
+      "tool_url": "https://denwix.com/css-preprocessor-converter/",
+      "tool_name": "Less to CSS, SCSS to CSS",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-23T19:59:23+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.12%, 1 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 17% of words have 3+ syllables; a bit short: 977 words (target 1200-1800)"
+    },
+    {
+      "id": "c9d599ca8e8d",
+      "tool_url": "https://denwix.com/dns-records-checker/",
+      "tool_name": "DNS Record Checker",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-23T20:04:25+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.42%, 4 uses); a bit short: 1023 words (target 1200-1800)"
+    },
+    {
+      "id": "2e05f8d3584a",
+      "tool_url": "https://denwix.com/lazy-loading-checker/",
+      "tool_name": "Lazy Loading Checker",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-23T20:07:38+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 5 uses)"
+    },
+    {
+      "id": "31c17048846e",
+      "tool_url": "https://denwix.com/random-data-generator/",
+      "tool_name": "Random Data Generator",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-23T20:09:40+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "e842abdcc780",
+      "tool_url": "https://denwix.com/json-to-yaml-converter/",
+      "tool_name": "JSON to YAML Converter",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-23T20:11:01+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "df85bc4a1939",
+      "tool_url": "https://denwix.com/blog/title-tag-seo/",
+      "tool_name": "Title Tag SEO",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-23T20:11:44+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 429 {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 16 (out of quota)"
+    },
+    {
+      "id": "f857329edd49",
+      "tool_url": "https://denwix.com/text-to-speech/",
+      "tool_name": "Free Text to Speech",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-23T20:12:25+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: qwen/qwen3.8-27b: 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on output tokens per minute (OTPM):  (out of quota)"
+    },
+    {
+      "id": "bf87848f6835",
+      "tool_url": "https://denwix.com/blog/compress-images-for-email/",
+      "tool_name": "Compressing Images for Email (Step by Step)",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-23T20:15:27+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.08%, 1 uses)"
+    },
+    {
+      "id": "cd41329408b0",
+      "tool_url": "https://denwix.com/javascript-minifier/",
+      "tool_name": "JavaScript Minifier",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-23T20:22:34+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste"
+    },
+    {
+      "id": "f44c7c42018c",
+      "tool_url": "https://denwix.com/anchor-text-generator/",
+      "tool_name": "Anchor Text Generator",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-23T20:23:29+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste"
+    },
+    {
+      "id": "cc958c4bf34d",
+      "tool_url": "https://denwix.com/base64-encode-decode/",
+      "tool_name": "Base64 Decode and Encode",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-23T20:23:49+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "16c4479c19fc",
+      "tool_url": "https://denwix.com/bar-graph-maker/",
+      "tool_name": "Bar Graph Maker",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-23T20:24:10+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 429 {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 21 (out of quota)"
+    },
+    {
+      "id": "640834928d49",
+      "tool_url": "https://denwix.com/json-diff/",
+      "tool_name": "JSON Diff Online",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-23T20:24:42+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste"
+    },
+    {
+      "id": "04efa5fb6601",
+      "tool_url": "https://denwix.com/gzip-compressor/",
+      "tool_name": "Gzip Compressor",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-23T20:25:03+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
     }
   ],
   "daily_promos": [
@@ -10577,6 +10717,17 @@
       "copy": "gemini",
       "reason": null,
       "at": "2026-12-22T20:55:36+00:00"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://denwix.com/base64-encode-decode/",
+      "name": "Base64 Decode and Encode",
+      "status": "published",
+      "id": "117837395596233629",
+      "post_url": "https://mastodon.social/@denwix/117837395596233629",
+      "copy": "gemini",
+      "reason": null,
+      "at": "2026-12-23T19:59:23+00:00"
     }
   ]
 }
