@@ -1,0 +1,225 @@
+2026-12-23T14:08:28Z INFO    [main] Run started (dry_run=False) log=run-20261223-140828.log
+2026-12-23T14:08:45Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-23T14:08:45Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-23T14:08:45Z INFO    [main] Platform articles waiting: 62, this run writes up to 6
+2026-12-23T14:08:46Z INFO    [main] === Own telegraph article for URL Parser | angle: workflow guide: where this tool fits in a bigger task
+2026-12-23T14:09:04Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T14:09:17Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-23T14:09:42Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-23T14:10:23Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-23T14:10:23Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-23T14:10:35Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-23T14:10:43Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T14:10:56Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-23T14:11:18Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 40s
+2026-12-23T14:12:07Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 83s
+2026-12-23T14:13:54Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-23T14:13:54Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-23T14:14:45Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 2)
+2026-12-23T14:14:45Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 48 (Hard), needs 60+; 17% of words have 3+ syllables
+2026-12-23T14:14:45Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-23T14:14:57Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-23T14:17:25Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T14:17:37Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-23T14:18:00Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T14:18:14Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-23T14:18:34Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-23T14:18:34Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY_5); switching to Groq
+2026-12-23T14:18:34Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-23T14:18:34Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-23T14:18:35Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-23T14:18:38Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T14:18:38Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.49%, 5 uses); readability: 4 sentences run past 25 words (max 3); a bit short: 1065 words (target 1200-1800)
+2026-12-23T14:18:38Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T14:18:40Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T14:18:40Z WARNING [gemini] Draft 3 needs work: too short: 660 words (minimum 1200); no markdown table section
+2026-12-23T14:18:42Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T14:18:42Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 3 uses)
+2026-12-23T14:18:42Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T14:18:44Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T14:18:44Z WARNING [gemini] Yoast fix pass 2: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 3 uses)
+2026-12-23T14:18:44Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T14:18:44Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T14:19:25Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-23T14:19:28Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-23T14:19:28Z WARNING [gemini] Yoast fix pass 3: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 4 uses)
+2026-12-23T14:19:28Z ERROR   [main] Own article for telegraph failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 409, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: too short: 660 words (minimum 1200); no markdown table section
+2026-12-23T14:19:48Z INFO    [main] === Own wordpress article for RSS Feed Viewer | angle: step-by-step beginner tutorial
+2026-12-23T14:19:54Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-23T14:19:54Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.22%, 4 uses)
+2026-12-23T14:20:00Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T14:20:00Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T14:20:00Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T14:20:00Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on token); next model
+2026-12-23T14:20:00Z ERROR   [main] Own article for wordpress failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call
+    text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/groq_writer.py", line 200, in complete
+    raise GroqError(f"all Groq models failed; last: {last[:200]}")
+src.groq_writer.GroqError: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 387, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 284, in _call
+    raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+src.gemini_writer.GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+2026-12-23T14:20:20Z INFO    [main] === Own tumblr article for URL Parser | angle: explain the underlying concept, then show how the tool applies it
+2026-12-23T14:20:20Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T14:20:20Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T14:20:20Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T14:20:20Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on token); next model
+2026-12-23T14:20:20Z ERROR   [main] Own article for tumblr failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call
+    text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/groq_writer.py", line 200, in complete
+    raise GroqError(f"all Groq models failed; last: {last[:200]}")
+src.groq_writer.GroqError: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 387, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 284, in _call
+    raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+src.gemini_writer.GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+2026-12-23T14:20:40Z INFO    [main] === Own whiz article for RSS Feed Viewer | angle: quick checklist for getting good results
+2026-12-23T14:20:50Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-23T14:20:50Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)
+2026-12-23T14:20:51Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T14:20:51Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T14:20:51Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T14:20:51Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on token); next model
+2026-12-23T14:20:51Z ERROR   [main] Own article for whiz failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call
+    text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/groq_writer.py", line 200, in complete
+    raise GroqError(f"all Groq models failed; last: {last[:200]}")
+src.groq_writer.GroqError: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 387, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 284, in _call
+    raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+src.gemini_writer.GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+2026-12-23T14:21:11Z INFO    [main] === Own netlify article for RSS Feed Viewer | angle: quick checklist for getting good results
+2026-12-23T14:21:11Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T14:21:11Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T14:21:11Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T14:21:12Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-23T14:21:12Z ERROR   [main] Own article for netlify failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call
+    text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/groq_writer.py", line 200, in complete
+    raise GroqError(f"all Groq models failed; last: {last[:200]}")
+src.groq_writer.GroqError: all Groq models failed; last: allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 387, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 284, in _call
+    raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+src.gemini_writer.GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed
+2026-12-23T14:21:32Z INFO    [main] === Own telegraph article for Conversion Rate Calculator | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-23T14:21:32Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T14:21:32Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T14:21:32Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T14:21:32Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on token); next model
+2026-12-23T14:21:32Z ERROR   [main] Own article for telegraph failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call
+    text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/groq_writer.py", line 200, in complete
+    raise GroqError(f"all Groq models failed; last: {last[:200]}")
+src.groq_writer.GroqError: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 387, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 284, in _call
+    raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+src.gemini_writer.GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requeste
+2026-12-23T14:21:52Z INFO    [scheduler] Articles to create this run: 0
+2026-12-23T14:21:52Z INFO    [main] Nothing to do this run

@@ -9083,9 +9083,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 1,
-          "at": "2026-12-21T22:16:57+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 2,
+          "at": "2026-12-23T14:21:32+00:00"
         }
       }
     },
@@ -9882,9 +9882,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
-          "tries": 1,
-          "at": "2026-12-22T20:53:08+00:00"
+          "reason": "GeminiError: Article failed quality checks: too short: 660 words (minimum 1200); no markdown table section",
+          "tries": 2,
+          "at": "2026-12-23T14:19:28+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -9894,9 +9894,9 @@
         },
         "tumblr": {
           "status": "failed",
-          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 1,
-          "at": "2026-12-22T20:53:55+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 2,
+          "at": "2026-12-23T14:20:20+00:00"
         },
         "zyvop": {
           "status": "failed",
@@ -10100,9 +10100,9 @@
         },
         "wordpress": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: too short: 801 words (minimum 1200)",
-          "tries": 1,
-          "at": "2026-12-23T05:16:52+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 2,
+          "at": "2026-12-23T14:20:00+00:00"
         },
         "tumblr": {
           "status": "published",
@@ -10124,15 +10124,15 @@
         },
         "whiz": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 1,
-          "at": "2026-12-23T05:24:23+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 2,
+          "at": "2026-12-23T14:20:51+00:00"
         },
         "netlify": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 1,
-          "at": "2026-12-23T05:26:41+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 2,
+          "at": "2026-12-23T14:21:12+00:00"
         }
       }
     },
