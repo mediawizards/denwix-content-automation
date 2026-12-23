@@ -1,0 +1,75 @@
+2026-12-23T13:08:06Z INFO    [main] Run started (dry_run=False) log=run-20261223-130806.log
+2026-12-23T13:08:06Z INFO    [main] Platform articles waiting: 63, this run writes up to 6
+2026-12-23T13:08:06Z INFO    [main] === Own telegraph article for RSS Feed Viewer | angle: troubleshooting guide for typical problems
+2026-12-23T13:08:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-23T13:08:19Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-23T13:08:35Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-23T13:08:48Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-23T13:08:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-23T13:09:01Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-23T13:09:01Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-23T13:09:17Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-23T13:09:39Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-23T13:09:39Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-23T13:09:51Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 20s
+2026-12-23T13:10:12Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 41s
+2026-12-23T13:10:53Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 82s
+2026-12-23T13:12:15Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-23T13:12:15Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-23T13:12:26Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-23T13:12:47Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 3/5 in 40s
+2026-12-23T13:13:28Z WARNING [gemini] Gemini gemini-3.7-flash transient error 429 (ClientError); retry 4/5 in 83s
+2026-12-23T13:15:51Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-23T13:18:05Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-23T13:18:30Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-23T13:18:53Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-23T13:19:41Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-23T13:21:03Z ERROR   [gemini] Gemini gemini-3.5-flash failed: ServerError 503
+2026-12-23T13:21:03Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (Gemini request failed after retries: ServerError); trying the next key
+2026-12-23T13:21:03Z WARNING [gemini] Gemini failed (Gemini request failed after retries: ServerError); switching to Groq
+2026-12-23T13:21:03Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-23T13:21:03Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-23T13:21:09Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-23T13:21:09Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.16%, 3 uses); no markdown table section
+2026-12-23T13:21:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-23T13:21:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-23T13:21:44Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-23T13:21:44Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY_5); switching to Groq
+2026-12-23T13:21:48Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-23T13:21:48Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 5 uses); readability: score 85 with 9-word sentences reads chopped; join some short sentences
+2026-12-23T13:21:48Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T13:21:48Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:21:50Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:21:50Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 2 uses); too short: 666 words (minimum 1200)
+2026-12-23T13:21:51Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T13:21:51Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:21:51Z INFO    [groq] Groq allam-2-7b answered
+2026-12-23T13:21:52Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (n
+2026-12-23T13:22:00Z INFO    [groq] Groq allam-2-7b answered
+2026-12-23T13:22:00Z WARNING [gemini] Yoast fix pass 2: still Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (n
+2026-12-23T13:22:29Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 429 {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_demand` on toke); next model
+2026-12-23T13:22:31Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:22:31Z INFO    [gemini] Yoast fix pass 3 worked
+2026-12-23T13:22:31Z INFO    [gemini] Readability pass 1/2: readability: score 85 with 9-word sentences reads chopped; join some short sentences
+2026-12-23T13:22:31Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:22:31Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T13:22:38Z INFO    [groq] Groq allam-2-7b answered
+2026-12-23T13:22:39Z WARNING [gemini] Readability pass 1 not kept (Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.0%, 0 uses); too short: 0 words (minimum 1200); only 0 '##' sections (need at least 4))
+2026-12-23T13:22:39Z INFO    [gemini] Readability pass 2/2: readability: score 85 with 9-word sentences reads chopped; join some short sentences
+2026-12-23T13:22:53Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-23T13:22:53Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:22:54Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T13:22:54Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T13:22:54Z WARNING [gemini] Readability pass 2 failed: Gemini and Groq both failed: all Groq models failed; last: qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+2026-12-23T13:22:54Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: score 85 with 9-word sentences reads chopped; join some short sentences
+2026-12-23T13:22:54Z INFO    [cover] Cover image saved (39 KB)
+2026-12-23T13:23:03Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-23T13:23:11Z INFO    [main] Own article on telegraph: https://telegra.ph/RSS-Feed-Viewer-Troubleshooting-Fix-Common-Errors-12-23
+2026-12-23T13:23:31Z INFO    [main] === Own wordpress article for RSS Feed Viewer | angle: quick checklist for getting good results
+2026-12-23T13:23:32Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-23T13:23:32Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:23:33Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T13:23:33Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T13:23:33Z WARNING [main] Gemini quota is used up; the remaining platform articles wait for the next run
+2026-12-23T13:23:33Z INFO    [scheduler] Articles to create this run: 0
+2026-12-23T13:23:33Z INFO    [main] Nothing to do this run

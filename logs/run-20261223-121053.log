@@ -1,0 +1,230 @@
+2026-12-23T12:10:53Z INFO    [main] Run started (dry_run=False) log=run-20261223-121053.log
+2026-12-23T12:11:09Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-23T12:11:09Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-23T12:11:10Z INFO    [main] Platform articles waiting: 63, this run writes up to 6
+2026-12-23T12:11:10Z INFO    [main] === Own telegraph article for RSS Feed Viewer | angle: step-by-step beginner tutorial
+2026-12-23T12:11:18Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-23T12:11:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-23T12:15:38Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-23T12:15:38Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.49%, 7 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 13% of words have 3+ syllables; avoid phrases: seamless
+2026-12-23T12:15:45Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-23T12:16:02Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-23T12:16:32Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-23T12:17:15Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-23T12:24:00Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-23T12:24:00Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 6 uses)
+2026-12-23T12:26:54Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-23T12:26:54Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 5 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-23T12:26:55Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T12:27:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-23T12:30:00Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-23T12:30:01Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-23T12:30:01Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-23T12:30:04Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-23T12:30:17Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-23T12:30:41Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-23T12:31:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-23T12:36:06Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 5)
+2026-12-23T12:36:07Z WARNING [main] Draft 'How to Use an RSS Feed Viewer: A Step-by-Step Guide' too similar to 'the Denwix page (14 words copied in a row)' (attempt 1)
+2026-12-23T12:36:07Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-23T12:43:40Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-23T12:44:03Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-23T12:44:44Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-23T12:45:39Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-23T12:45:50Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-23T12:45:50Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-23T12:46:02Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-23T12:46:29Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-23T12:50:40Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-23T12:50:40Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.37%, 6 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 12% of words have 3+ syllables; readability: 4 sentences run past 25 words (max 3)
+2026-12-23T12:50:42Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-23T12:50:56Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-23T12:52:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-23T12:52:46Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-23T12:54:11Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-23T12:54:11Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.23%, 4 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-23T12:56:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-23T12:56:23Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-23T12:56:23Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-23T12:56:23Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-23T12:56:35Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-23T12:56:35Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY_5); switching to Groq
+2026-12-23T12:56:35Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-23T12:56:35Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-23T12:56:38Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T12:56:38Z WARNING [gemini] Readability pass 1 not kept (no better)
+2026-12-23T12:56:38Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-23T12:56:47Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T12:56:47Z WARNING [gemini] Readability pass 2 not kept (no better)
+2026-12-23T12:56:47Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-23T12:56:52Z INFO    [cover] Cover image saved (40 KB)
+2026-12-23T12:57:01Z INFO    [checker] Check note: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-23T12:57:01Z INFO    [checker] Check note: readability: 5 sentences run past 25 words (max 3)
+2026-12-23T12:57:01Z INFO    [checker] Pre-publish check PASSED (0 errors, 2 warnings)
+2026-12-23T12:57:08Z INFO    [main] Own article on telegraph: https://telegra.ph/How-to-Use-an-RSS-Feed-Viewer-Step-by-Step-Guide-12-23
+2026-12-23T12:57:28Z INFO    [main] === Own wordpress article for RSS Feed Viewer | angle: troubleshooting guide for typical problems
+2026-12-23T12:57:46Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T12:57:46Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 875 words (minimum 1200)
+2026-12-23T12:58:44Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T12:58:44Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 2 uses)
+2026-12-23T12:59:20Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T12:59:20Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 718 words (minimum 1200)
+2026-12-23T12:59:23Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T12:59:23Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-23T12:59:23Z WARNING [main] Draft 'Troubleshooting Common Issues in the Denwix RSS Feed Viewer' too similar to 'Troubleshooting Common Issues with the Diff Checker Tool' (attempt 1)
+2026-12-23T13:00:03Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:00:03Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.13%, 1 uses); too short: 799 words (minimum 1200)
+2026-12-23T13:00:36Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:00:36Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 2 uses); a bit short: 921 words (target 1200-1800)
+2026-12-23T13:01:11Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:01:11Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.22%, 2 uses); a bit short: 980 words (target 1200-1800)
+2026-12-23T13:01:56Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:01:56Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: make the meta description 120-156 characters
+2026-12-23T13:01:58Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:01:58Z WARNING [gemini] Yoast fix pass 2: still Yoast SEO: make the meta description 120-156 characters
+2026-12-23T13:02:45Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:02:45Z WARNING [gemini] Yoast fix pass 3: still Yoast SEO: make the meta description 120-156 characters
+2026-12-23T13:02:45Z ERROR   [main] Own article for wordpress failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 409, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.22%, 2 uses); a bit short: 980 words (target 1200-1800)
+2026-12-23T13:03:05Z INFO    [main] === Own tumblr article for URL Parser | angle: step-by-step beginner tutorial
+2026-12-23T13:03:08Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:03:08Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 13% of words have 3+ syllables; a bit short: 985 words (target 1200-1800)
+2026-12-23T13:03:57Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:03:57Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; a bit short: 909 words (target 1200-1800)
+2026-12-23T13:04:09Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_requ); next model
+2026-12-23T13:04:12Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:04:12Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 2 uses); a bit short: 1018 words (target 1200-1800)
+2026-12-23T13:04:14Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:04:14Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 4 uses)
+2026-12-23T13:04:40Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:04:40Z INFO    [gemini] Yoast fix pass 2 worked
+2026-12-23T13:04:40Z WARNING [main] Draft 'Step‑by‑Step URL Parser Tutorial for Beginners' too similar to 'Step‑by‑Step JSON Viewer Tutorial for Beginners' (attempt 1)
+2026-12-23T13:05:15Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:05:15Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.23%, 2 uses); a bit short: 922 words (target 1200-1800)
+2026-12-23T13:05:50Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:05:50Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.25%, 2 uses); too short: 869 words (minimum 1200)
+2026-12-23T13:06:24Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:06:24Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.18%, 2 uses)
+2026-12-23T13:06:54Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:06:54Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 4 uses)
+2026-12-23T13:07:22Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:07:22Z WARNING [gemini] Yoast fix pass 2: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.44%, 5 uses)
+2026-12-23T13:07:53Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:07:53Z INFO    [gemini] Yoast fix pass 3 worked
+2026-12-23T13:07:53Z WARNING [main] Draft 'Step‑By‑Step URL Parser Tutorial for Beginners' too similar to 'Step‑by‑Step JSON Viewer Tutorial for Beginners' (attempt 2)
+2026-12-23T13:07:53Z ERROR   [main] Own article for tumblr failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 375, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-23T13:08:13Z INFO    [main] === Own whiz article for RSS Feed Viewer | angle: quick checklist for getting good results
+2026-12-23T13:08:19Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:08:19Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 2 uses); too short: 873 words (minimum 1200)
+2026-12-23T13:08:54Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:08:54Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 2 uses); readability: 4 sentences run past 25 words (max 3); a bit short: 986 words (target 1200-1800)
+2026-12-23T13:09:25Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:09:25Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 4 uses); readability: 5 sentences run past 25 words (max 3); a bit short: 1047 words (target 1200-1800)
+2026-12-23T13:09:56Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:09:56Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-23T13:09:56Z INFO    [gemini] Readability pass 1/2: readability: 5 sentences run past 25 words (max 3)
+2026-12-23T13:10:29Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:10:29Z WARNING [main] Draft 'Quick Checklist for Getting Good Results with the RSS Feed Viewer' too similar to 'Quick Checklist for Getting Good Results with CSV to SQL Converter' (attempt 1)
+2026-12-23T13:10:54Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:10:54Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.12%, 1 uses); too short: 882 words (minimum 1200)
+2026-12-23T13:11:10Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-23T13:11:10Z WARNING [gemini] Draft 2 needs work: a bit short: 949 words (target 1200-1800)
+2026-12-23T13:11:11Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:11:12Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:11:12Z WARNING [gemini] Draft 3 needs work: too short: 735 words (minimum 1200)
+2026-12-23T13:11:12Z WARNING [main] Draft 'Quick Checklist for Getting Good Results with the RSS Feed Viewer' too similar to 'Quick Checklist for Getting Good Results with CSV to SQL Converter' (attempt 2)
+2026-12-23T13:11:12Z ERROR   [main] Own article for whiz failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 375, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-23T13:11:32Z INFO    [main] === Own netlify article for RSS Feed Viewer | angle: frequently misunderstood points, clarified
+2026-12-23T13:11:34Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:11:34Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 521 words (minimum 1200)
+2026-12-23T13:11:43Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:11:43Z WARNING [gemini] Draft 2 needs work: too short: 875 words (minimum 1200)
+2026-12-23T13:12:15Z INFO    [groq] Groq openai/gpt-oss-20b answered
+2026-12-23T13:12:15Z WARNING [gemini] Draft 3 needs work: too short: 848 words (minimum 1200)
+2026-12-23T13:12:15Z ERROR   [main] Own article for netlify failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 409, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: too short: 848 words (minimum 1200)
+2026-12-23T13:12:35Z INFO    [main] === Own telegraph article for URL Parser | angle: frequently misunderstood points, clarified
+2026-12-23T13:12:35Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T13:12:35Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:12:36Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-23T13:12:43Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-23T13:12:43Z WARNING [gemini] Draft 1 needs work: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 17% of words have 3+ syllables
+2026-12-23T13:13:02Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-23T13:13:02Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings
+2026-12-23T13:13:15Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-23T13:13:15Z WARNING [groq] Groq openai/gpt-oss-120b failed (openai/gpt-oss-120b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `); next model
+2026-12-23T13:13:15Z WARNING [groq] Groq openai/gpt-oss-20b failed (openai/gpt-oss-20b: 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on); next model
+2026-12-23T13:13:16Z WARNING [groq] Groq allam-2-7b failed (allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_erro); next model
+2026-12-23T13:13:16Z ERROR   [main] Own article for telegraph failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 282, in _call
+    text = self._groq.complete(SYSTEM_INSTRUCTION, prompt, json_mode=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/groq_writer.py", line 200, in complete
+    raise GroqError(f"all Groq models failed; last: {last[:200]}")
+src.groq_writer.GroqError: all Groq models failed; last: allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 445, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 517, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 369, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 387, in generate
+    raw = self._call(build_prompt(tool, angle, intro, related, self.settings, avoid_titles, feedback))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 284, in _call
+    raise GeminiError(f"Gemini and Groq both failed: {exc}" + (" (out of quota)" if "429" in str(exc) else "")) from exc
+src.gemini_writer.GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed
+2026-12-23T13:13:36Z INFO    [scheduler] Articles to create this run: 0
+2026-12-23T13:13:36Z INFO    [main] Nothing to do this run
