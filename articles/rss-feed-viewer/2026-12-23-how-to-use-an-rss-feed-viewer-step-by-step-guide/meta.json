@@ -1,0 +1,112 @@
+{
+  "title": "How to Use an RSS Feed Viewer: Step-by-Step Guide",
+  "subtitle": "Turn messy XML feeds and OPML files into clean, readable lists and structured data right in your browser.",
+  "description": "Learn how to read feeds and export data with this free RSS feed viewer. Open RSS, Atom, and OPML files right in your web browser.",
+  "tags": [
+    "RSS Feed Viewer",
+    "RSS to JSON",
+    "OPML Viewer",
+    "Atom Feed"
+  ],
+  "tool": "RSS Feed Viewer",
+  "tool_url": "https://denwix.com/rss-feed-viewer/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "RSS feed viewer",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "RSS feed viewer",
+    "density": 0.56,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 56.639803750198666,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.61281582710949,
+    "fog": 10.657428889242016,
+    "smog": 10.738412736547279,
+    "ari": 8.688688820912127,
+    "wps": 13.096774193548388,
+    "spw": 1.6182266009852218,
+    "words": 1624,
+    "sentences": 124,
+    "poly_pct": 13.54679802955665,
+    "long": [
+      {
+        "words": 33,
+        "text": "If you maintain your own website feed and notice that items are missing, switch between formatted XML and minified XML to trace tag nesting errors without squinting at continuous lines of unindented code."
+      },
+      {
+        "words": 32,
+        "text": "Whether you need to review a single article summary, audit an OPML backup, or convert feed data into JSON for a custom project, the RSS Feed Viewer provides a quick, secure solution."
+      },
+      {
+        "words": 29,
+        "text": "When you paste your XML markup into the input box, the tool automatically identifies the specification used by the file and renders the content in a clean reader view."
+      },
+      {
+        "words": 26,
+        "text": "If a feed fails to display, open the file in your browser to check if the server returned valid XML rather than an HTML error page."
+      },
+      {
+        "words": 26,
+        "text": "Once your feed is loaded, you can copy or save the data as a clean JSON object, a CSV spreadsheet file, formatted XML, or minified XML."
+      }
+    ]
+  },
+  "generated_at": "2026-12-23T12:56:52+00:00",
+  "words": 1886,
+  "platform": "telegraph",
+  "variant_of": "articles/rss-feed-viewer/2026-12-23-rss-feed-viewer-workflow-paste-check-and-export",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "RSS Feed Viewer",
+        "url": "https://denwix.com/rss-feed-viewer/"
+      },
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "CSV Editor Online",
+        "url": "https://denwix.com/csv-viewer-editor/"
+      },
+      {
+        "anchor": "RSS Feed Viewer",
+        "url": "https://denwix.com/rss-feed-viewer/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "RSS Feed Viewer on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "RSS Feed Viewer working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "RSS Feed Viewer guide section on Denwix with the \"Watch the RSS Feed Viewer in Use\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "RSS Feed Viewer on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
