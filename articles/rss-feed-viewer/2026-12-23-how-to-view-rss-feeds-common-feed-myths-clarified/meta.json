@@ -1,0 +1,97 @@
+{
+  "title": "How to View RSS Feeds: Common Feed Myths Clarified",
+  "subtitle": "Learn how feeds work, bust common misconceptions, and inspect RSS, Atom, or OPML files without installing extra apps.",
+  "description": "Learn how to view RSS feeds with ease. Clear up common feed myths and turn raw XML or OPML lists into readable text, JSON, or CSV without server uploads.",
+  "tags": [
+    "RSS",
+    "Atom",
+    "OPML",
+    "Web Development",
+    "Data Formats"
+  ],
+  "tool": "RSS Feed Viewer",
+  "tool_url": "https://denwix.com/rss-feed-viewer/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "view RSS feeds",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "view RSS feeds",
+    "density": 0.75,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 65.5989511294672,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.261971906314766,
+    "fog": 9.14611836191976,
+    "smog": 9.620705864424389,
+    "ari": 7.369143744289524,
+    "wps": 12.689320388349515,
+    "spw": 1.5172149961744452,
+    "words": 1307,
+    "sentences": 103,
+    "poly_pct": 10.175975516449885,
+    "long": [
+      {
+        "words": 26,
+        "text": "You can select the CSV output option to turn your feed items into rows and columns, which you can copy or save as a spreadsheet file."
+      }
+    ]
+  },
+  "generated_at": "2026-12-23T09:42:04+00:00",
+  "words": 1512,
+  "platform": "telegraph",
+  "variant_of": "articles/rss-feed-viewer/2026-12-23-rss-feed-viewer-workflow-paste-check-and-export",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "RSS Feed Viewer",
+        "url": "https://denwix.com/rss-feed-viewer/"
+      },
+      {
+        "anchor": "RSS Feed Viewer",
+        "url": "https://denwix.com/rss-feed-viewer/"
+      },
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "CSV Editor Online",
+        "url": "https://denwix.com/csv-viewer-editor/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "RSS Feed Viewer on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "RSS Feed Viewer working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "RSS Feed Viewer guide section on Denwix with the \"Watch the RSS Feed Viewer in Use\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "RSS Feed Viewer on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
