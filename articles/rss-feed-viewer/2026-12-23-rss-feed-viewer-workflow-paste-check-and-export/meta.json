@@ -1,0 +1,86 @@
+{
+  "title": "RSS Feed Viewer Workflow: Paste, Check, and Export",
+  "subtitle": "A practical guide to using the Denwix RSS Feed Viewer in your daily feed management tasks.",
+  "description": "Learn how to use the RSS Feed Viewer to check XML feeds. Paste data, inspect items, and export to JSON or CSV for your workflow.",
+  "tags": [
+    "RSS Feed Viewer",
+    "XML Tools",
+    "Data Conversion",
+    "Web Development"
+  ],
+  "tool": "RSS Feed Viewer",
+  "tool_url": "https://denwix.com/rss-feed-viewer/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "RSS Feed Viewer",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "RSS Feed Viewer",
+    "density": 0.63,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 78.21196469217338,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.136708351168998,
+    "fog": 7.480365818028632,
+    "smog": 8.36337917850381,
+    "ari": 4.386698329222639,
+    "wps": 11.216049382716049,
+    "spw": 1.3858007705008255,
+    "words": 1817,
+    "sentences": 162,
+    "poly_pct": 7.484865162355531,
+    "long": []
+  },
+  "generated_at": "2026-12-23T05:08:21+00:00",
+  "words": 2009,
+  "model": "groq:qwen/qwen3.8-27b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "RSS Feed Viewer",
+        "url": "https://denwix.com/rss-feed-viewer/"
+      },
+      {
+        "anchor": "JSON Viewer Online",
+        "url": "https://denwix.com/json-viewer/"
+      },
+      {
+        "anchor": "CSV Editor Online",
+        "url": "https://denwix.com/csv-viewer-editor/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "RSS Feed Viewer on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "RSS Feed Viewer working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "RSS Feed Viewer guide section on Denwix with the \"Watch the RSS Feed Viewer in Use\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "RSS Feed Viewer on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
