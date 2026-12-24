@@ -1,0 +1,112 @@
+{
+  "title": "How to Troubleshoot Broken Links on Any Web Page",
+  "subtitle": "A step-by-step troubleshooting guide to diagnose missing images, dead redirects, and server error codes.",
+  "description": "Learn how to troubleshoot broken links, identify dead images, follow redirect chains, and separate real 404s from bot walls on any page.",
+  "tags": [
+    "Broken Links",
+    "Web Maintenance",
+    "Link Audit",
+    "Site Health"
+  ],
+  "tool": "Broken Link Checker",
+  "tool_url": "https://denwix.com/broken-link-checker/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "troubleshoot broken links",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "troubleshoot broken links",
+    "density": 0.6,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 55.30778562653566,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 9.156078448578452,
+    "fog": 11.612811512811513,
+    "smog": 11.42172307716925,
+    "ari": 10.143925938925939,
+    "wps": 14.535714285714286,
+    "spw": 1.6167076167076166,
+    "words": 1221,
+    "sentences": 84,
+    "poly_pct": 14.496314496314497,
+    "long": [
+      {
+        "words": 28,
+        "text": "If you also need to review relationships and anchor phrasing across those same elements, you can use the Link Extractor to inspect rel attributes alongside visible anchor text."
+      },
+      {
+        "words": 28,
+        "text": "By following each redirect sequence to its final destination and separating defensive bot screens from true 404 errors, the Broken Link Checker gives you a clear fix list."
+      },
+      {
+        "words": 26,
+        "text": "If the same URL appears four times throughout a single article, the tool tests it once while recording the total number of appearances on that page."
+      },
+      {
+        "words": 26,
+        "text": "When an automated test pings these platforms, their servers often respond with a 403 Forbidden, a 429 Too Many Requests, or custom codes like LinkedIn's 999."
+      }
+    ]
+  },
+  "generated_at": "2026-12-24T19:58:23+00:00",
+  "words": 1528,
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Broken Link Checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      },
+      {
+        "anchor": "Broken Link Checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://`,",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "quality_warnings": [
+    "readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables",
+    "readability: 4 sentences run past 25 words (max 3)"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Broken Link Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Broken Link Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Broken Link Checker guide section on Denwix with the \"How the Broken Link Checker Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Broken Link Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
