@@ -1,0 +1,96 @@
+{
+  "title": "Technical SEO Checklist: How to Audit Your Site",
+  "subtitle": "Use this step-by-step checklist to find crawl issues, fix broken redirects, and optimize your website setup.",
+  "description": "Follow this technical SEO checklist to find crawl errors, fix redirects, configure robots.txt, and improve site search performance with practical steps.",
+  "tags": [
+    "Technical SEO",
+    "SEO Checklist",
+    "Site Audit",
+    "Web Crawling"
+  ],
+  "tool": "HTML, Content and SEO Guides",
+  "tool_url": "https://denwix.com/blog/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "technical SEO checklist",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "technical SEO checklist",
+    "density": 0.56,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 75.02194690975193,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.388238344739094,
+    "fog": 7.254555175363558,
+    "smog": 8.25012833911315,
+    "ari": 6.597398417450812,
+    "wps": 10.4375,
+    "spw": 1.4328485885372113,
+    "words": 1169,
+    "sentences": 112,
+    "poly_pct": 7.698887938408896,
+    "long": [
+      {
+        "words": 26,
+        "text": "These chains happen when page A points to page B. Then page B routes right back to page A. Fix these mistakes inside your server settings."
+      }
+    ]
+  },
+  "generated_at": "2026-12-24T14:35:30+00:00",
+  "words": 1394,
+  "platform": "telegraph",
+  "variant_of": "articles/blog/2026-12-24-using-technical-seo-guides-in-your-site-audit-workflow",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      },
+      {
+        "anchor": "Denwix SEO Crawler:",
+        "url": "https://denwix.com/denwix-seo-crawler/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "HTML Minifier",
+        "url": "https://denwix.com/html-minifier/"
+      },
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "HTML, Content and SEO Guides guide section on Denwix with the \"Security, DNS and Email Guides\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
