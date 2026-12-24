@@ -10577,6 +10577,223 @@
       "status": "failed",
       "dry_run": false,
       "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "aceec4e84c12",
+      "tool_url": "https://denwix.com/temperature-converter/",
+      "tool_name": "Temperature Converter",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-24T05:08:56+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Convert Temperature Units for Technical Reports – Denwix",
+      "path": "articles/temperature-converter/2026-12-24-convert-temperature-units-for-technical-reports-denwix",
+      "words": 1484,
+      "screenshots": 4,
+      "minhash": [
+        2235309170975176,
+        9167267438220421,
+        4921430055730020,
+        3842823450434751,
+        4142470771396918,
+        20000492387283683,
+        2228750934880669,
+        33660324089102127,
+        5710249018568695,
+        1475810977595663,
+        36920305695419060,
+        46765528979602533,
+        11971545542399523,
+        15566142826085721,
+        15095608023031967,
+        5292384089673265,
+        22185519815334142,
+        2796455421518191,
+        4943895672055829,
+        31990587313040700,
+        25766316553210326,
+        1513942834975343,
+        14286454486225698,
+        42581132110737764,
+        752774322987275,
+        2697492393837849,
+        6136930735639954,
+        1062405565328337,
+        3126510840651055,
+        2326280411638026,
+        6464025670435986,
+        24991808435118309,
+        984484270608703,
+        59822357998907270,
+        29838154880507296,
+        3552172905288039,
+        28481268988599605,
+        29371224723797780,
+        1989518853489771,
+        23939447857954920,
+        7493738888001775,
+        12617602503091038,
+        17072852418787186,
+        31627148259909455,
+        2565219596997691,
+        24704625183954143,
+        2020179039762097,
+        45361392654528050,
+        20606323270049806,
+        33458503650886541,
+        5557691429920629,
+        6944762500814950,
+        7109902062022865,
+        2354413740974663,
+        18129858386205201,
+        21331258842897747,
+        11485235947806949,
+        6695621867171931,
+        28235717203899544,
+        28148296139863814,
+        15831368567635495,
+        616526425915625,
+        7647424600801696,
+        2757395645332358
+      ],
+      "tags": [
+        "Temperature Conversion",
+        "Technical Writing",
+        "Unit Converter",
+        "Data Workflow"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "published",
+          "url": "https://dev.to/denwix/convert-temperature-units-for-technical-reports-denwix-1p85",
+          "id": "5354880",
+          "reason": null,
+          "publish_status": "public",
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {
+        "devto": "https://dev.to/denwix/convert-temperature-units-for-technical-reports-denwix-1p85"
+      },
+      "publish_reason": null,
+      "published_at": "2026-12-24T05:17:23+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117839645918222760",
+          "id": "117839645918222760",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T05:31:41.126530+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n5fe4vtcmt2j",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n5fe4vtcmt2j",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T05:31:42.589026+00:00",
+          "style": 4
+        },
+        "telegraph": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3",
+          "tries": 1,
+          "at": "2026-12-24T05:33:18+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (d",
+          "tries": 1,
+          "at": "2026-12-24T05:35:29+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 1,
+          "at": "2026-12-24T05:35:49+00:00"
+        },
+        "zyvop": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 1,
+          "at": "2026-12-24T05:36:10+00:00"
+        },
+        "whiz": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-24T05:36:30+00:00"
+        },
+        "netlify": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-24T05:37:06+00:00"
+        }
+      }
+    },
+    {
+      "id": "ffbab29f930e",
+      "tool_url": "https://denwix.com/open-graph-generator/",
+      "tool_name": "Open Graph Generator",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-24T05:17:43+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "could not produce a non-duplicate article"
+    },
+    {
+      "id": "49e23858d588",
+      "tool_url": "https://denwix.com/duplicate-line-remover/",
+      "tool_name": "Remove Duplicate Lines",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-24T05:22:15+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 4 uses); readability: 4 sentences run past 25 words (max 3); a bit short: 1070 words (target 1200-1800)"
+    },
+    {
+      "id": "03506d6801cf",
+      "tool_url": "https://denwix.com/javascript-obfuscator/",
+      "tool_name": "JavaScript Obfuscator",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-24T05:24:37+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 709 words (minimum 1200); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 18% of words have 3+ syllables"
+    },
+    {
+      "id": "d1e2c3d5dae4",
+      "tool_url": "https://denwix.com/json-to-csv-converter/",
+      "tool_name": "JSON to CSV Converter",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-24T05:26:40+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: put the focus keyphrase in the title; use the focus keyphrase (or all its words) in at least two '## ' headings"
+    },
+    {
+      "id": "fc0ba1274e6d",
+      "tool_url": "https://denwix.com/social-share-buttons-generator/",
+      "tool_name": "Social Share Buttons Generator",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-24T05:28:40+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.28%, 2 uses); too short: 749 words (minimum 1200)"
+    },
+    {
+      "id": "2e6ea1c7fb57",
+      "tool_url": "https://denwix.com/blog/ssl-certificate-expired/",
+      "tool_name": "SSL Certificate Expired?",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-24T05:29:57+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 17% of words have 3+ syllables; a bit short: 1019 words (target 1200-1800)"
     }
   ],
   "daily_promos": [
