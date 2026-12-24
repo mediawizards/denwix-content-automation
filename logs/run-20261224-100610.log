@@ -1,0 +1,58 @@
+2026-12-24T10:06:10Z INFO    [main] Run started (dry_run=False) log=run-20261224-100610.log
+2026-12-24T10:06:10Z INFO    [main] Platform articles wait until today's dev.to articles are published (Gemini quota)
+2026-12-24T10:06:10Z INFO    [scheduler] Articles to create this run: 2
+2026-12-24T10:06:10Z WARNING [duplicates] Only 5 of 6 requested topics available (cooldown/duplicates)
+2026-12-24T10:06:11Z INFO    [main] === Image Converter | angle: quick checklist for getting good results
+2026-12-24T10:06:14Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-24T10:06:37Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-24T10:09:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-24T10:09:46Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.35%, 4 uses); readability: Flesch Reading Ease 50 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-24T10:13:28Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-24T10:13:28Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-24T10:13:56Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-24T10:13:56Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 3 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 15% of words have 3+ syllables
+2026-12-24T10:14:02Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-24T10:14:59Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-24T10:14:59Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-24T10:14:59Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 48 (Hard), needs 60+; 15% of words have 3+ syllables
+2026-12-24T10:15:32Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-24T10:15:38Z INFO    [screenshots] Tool area: button target (Convert to PNG)
+2026-12-24T10:15:38Z INFO    [screenshots] Saved tool-interface.png (122 KB)
+2026-12-24T10:15:39Z INFO    [screenshots] Saved tool-panel.png (79 KB)
+2026-12-24T10:15:39Z INFO    [screenshots] Saved page-guide.png (175 KB)
+2026-12-24T10:15:41Z INFO    [screenshots] Saved full-page.png (1377 KB)
+2026-12-24T10:15:41Z INFO    [cover] Cover image saved (76 KB)
+2026-12-24T10:15:50Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-24T10:15:50Z INFO    [devto] dev.to confirmed article 5357218 (public)
+2026-12-24T10:16:10Z INFO    [main] === HTML, Content and SEO Guides | angle: workflow guide: where this tool fits in a bigger task
+2026-12-24T10:19:53Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-24T10:19:53Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 4 uses); readability: Flesch Reading Ease 39 (Hard), needs 60+; 20% of words have 3+ syllables
+2026-12-24T10:19:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-24T10:20:59Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-24T10:21:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-24T10:22:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-24T10:26:41Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 5)
+2026-12-24T10:26:41Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-24T10:27:51Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-24T10:28:07Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-24T10:28:40Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-24T10:34:12Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2026-12-24T10:34:19Z INFO    [screenshots] Saved tool-interface.png (238 KB)
+2026-12-24T10:34:20Z INFO    [screenshots] Saved page-guide.png (298 KB)
+2026-12-24T10:34:22Z INFO    [screenshots] Saved full-page.png (1760 KB)
+2026-12-24T10:34:22Z INFO    [cover] Cover image saved (87 KB)
+2026-12-24T10:35:29Z WARNING [devto] dev.to GET failed: ReadTimeout (attempt 1)
+2026-12-24T10:35:40Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-24T10:35:41Z INFO    [devto] dev.to confirmed article 5357418 (public)
+2026-12-24T10:35:43Z INFO    [syndication] Cross-posted to mastodon: https://mastodon.social/@denwix/117840841429396952
+2026-12-24T10:35:44Z INFO    [syndication] Cross-posted to bluesky: https://bsky.app/profile/denwix.bsky.social/post/3n5fv4kneni2f
+2026-12-24T10:35:45Z INFO    [syndication] Cross-posted to mastodon: https://mastodon.social/@denwix/117840841621025238
+2026-12-24T10:35:46Z INFO    [syndication] Cross-posted to bluesky: https://bsky.app/profile/denwix.bsky.social/post/3n5fv4n427y2f
+2026-12-24T10:35:47Z INFO    [main] Platform articles waiting: 64, this run writes up to 6
+2026-12-24T10:35:47Z INFO    [main] === Own telegraph article for HTML, Content and SEO Guides | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-24T10:37:47Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-24T10:37:47Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 42 (Hard), needs 60+; 19% of words have 3+ syllables; readability: 4 sentences run past 25 words (max 3)
+2026-12-24T10:37:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-24T10:39:42Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-24T10:39:42Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 5 uses); readability: Flesch Reading Ease 42 (Hard), needs 60+; 19% of words have 3+ syllables
+2026-12-24T10:39:44Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s

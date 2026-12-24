@@ -1,0 +1,28 @@
+2026-12-24T09:08:58Z INFO    [main] Run started (dry_run=False) log=run-20261224-090858.log
+2026-12-24T09:09:26Z INFO    [scanner] No sitemap URLs found; falling back to homepage links
+2026-12-24T09:09:28Z INFO    [scanner] Discovered 13 relevant URLs
+2026-12-24T09:09:28Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-24T09:09:28Z INFO    [main] Synced dev.to post with the repo article: https://dev.to/denwix/convert-temperature-units-for-technical-reports-denwix-1p85
+2026-12-24T09:09:28Z INFO    [main] Platform articles wait until today's dev.to articles are published (Gemini quota)
+2026-12-24T09:09:28Z INFO    [scheduler] Articles to create this run: 2
+2026-12-24T09:09:29Z INFO    [main] === Schema Markup Generator | angle: troubleshooting guide for typical problems
+2026-12-24T09:09:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-24T09:09:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-24T09:14:11Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-24T09:14:11Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 47 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-24T09:14:12Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-24T09:14:28Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-24T09:18:15Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-24T09:18:15Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.37%, 5 uses)
+2026-12-24T09:20:35Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-24T09:20:35Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-24T09:24:04Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-24T09:24:04Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-24T09:24:04Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-24T09:24:14Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-24T09:24:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-24T09:24:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-24T09:25:38Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-24T09:27:09Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-24T09:27:11Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-24T09:27:27Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 22s
