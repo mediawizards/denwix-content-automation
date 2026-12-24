@@ -9187,8 +9187,8 @@
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'",
-      "retries": 2,
-      "retry_at": "2026-12-24T16:26:39+00:00"
+      "retries": 3,
+      "retry_at": "2026-12-24T19:57:44+00:00"
     },
     {
       "id": "95a23a348ee2",
@@ -9535,7 +9535,7 @@
         "tumblr": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-22T16:55:24+00:00"
         },
         "zyvop": {
@@ -11498,6 +11498,287 @@
       "urls": {
         "telegraph": "https://telegra.ph/How-a-Browser-Image-Converter-Works-Without-Uploads-12-24"
       }
+    },
+    {
+      "id": "533f29d0ba4e",
+      "tool_url": "https://denwix.com/broken-link-checker/",
+      "tool_name": "Broken Link Checker",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-24T19:58:23+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How to Troubleshoot Broken Links on Any Web Page",
+      "path": "articles/broken-link-checker/2026-12-25-how-to-troubleshoot-broken-links-on-any-web-page",
+      "words": 1528,
+      "screenshots": 4,
+      "minhash": [
+        27579229116573072,
+        17477020646200006,
+        18610407505443140,
+        10330421933526901,
+        19715911060059247,
+        2122463286677201,
+        30320989218824183,
+        13589804487765171,
+        15666058556349209,
+        11571942928942629,
+        1912950215723593,
+        69716193992247,
+        5488211386286255,
+        6530935525058343,
+        18067442354099070,
+        5554819934825172,
+        3724680505478451,
+        22836621434998871,
+        39599648351776285,
+        2411109093431594,
+        33164767513269299,
+        2611575103020480,
+        19469548739925776,
+        11989715901828296,
+        5682507230471556,
+        11567909299695447,
+        3054040102265060,
+        3955390351522503,
+        18666074811532239,
+        7216821901018425,
+        877334963789361,
+        8622366767964872,
+        4463212405477282,
+        137047832325654,
+        10148009733351100,
+        55062878695924779,
+        33833180408707445,
+        7413717787719465,
+        2339112944478141,
+        11061751747566003,
+        12339163044648500,
+        3817051761412216,
+        331602771023904,
+        4018243139684641,
+        3966855304539388,
+        40119242714823809,
+        48151644808019248,
+        11520265556318143,
+        8968066538408070,
+        31606604612127727,
+        21186173507027419,
+        1946268098638689,
+        3508031932340532,
+        1565198815324768,
+        14465844936106267,
+        6838455023000261,
+        13466339387601905,
+        14519909435463468,
+        921011264430583,
+        23983768279717834,
+        1377876016563556,
+        12902508397671004,
+        9112521466754137,
+        2915139456745777
+      ],
+      "tags": [
+        "Broken Links",
+        "Web Maintenance",
+        "Link Audit",
+        "Site Health"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "published",
+          "url": "https://dev.to/denwix/how-to-troubleshoot-broken-links-on-any-web-page-3opk",
+          "id": "5361513",
+          "reason": null,
+          "publish_status": "public",
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {
+        "devto": "https://dev.to/denwix/how-to-troubleshoot-broken-links-on-any-web-page-3opk"
+      },
+      "publish_reason": null,
+      "published_at": "2026-12-24T20:07:43+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117843105373276762",
+          "id": "117843105373276762",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T20:11:27.687213+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n5gvc2vpjt2z",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n5gvc2vpjt2z",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T20:11:29.071614+00:00",
+          "style": 4
+        }
+      }
+    },
+    {
+      "id": "a6c73a4ec816",
+      "tool_url": "https://denwix.com/json-formatter/",
+      "tool_name": "JSON Formatter",
+      "angle": "quick checklist for getting good results",
+      "created_at": "2026-12-24T20:08:03+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.3%, 2 uses); too short: 694 words (minimum 1200)"
+    },
+    {
+      "id": "21181c42a9fa",
+      "tool_url": "https://denwix.com/svg-to-jpg-converter/",
+      "tool_name": "SVG to JPG Converter",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-24T20:09:24+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.47%, 4 uses); too short: 889 words (minimum 1200)"
+    },
+    {
+      "id": "84a9c93f13c2",
+      "tool_url": "https://denwix.com/shortlink-generator/",
+      "tool_name": "Short Link Generator",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-24T20:10:19+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How a Short Link Generator Fits Into Your Content Sharing Workflow",
+      "path": "articles/shortlink-generator/2026-12-25-how-a-short-link-generator-fits-into-your-content-sharing",
+      "words": 1032,
+      "screenshots": 4,
+      "minhash": [
+        17599395057652168,
+        42614380989749348,
+        7745980142171774,
+        20151109060792036,
+        18296147971785993,
+        7312852898467824,
+        19976610809663383,
+        7194574429800174,
+        13320792228493657,
+        20274075214388507,
+        19246529444874499,
+        5352049734037438,
+        5875353991538953,
+        6901832211744075,
+        2152270883550508,
+        59388911138500494,
+        2679725379787930,
+        31820216322154417,
+        1651065298997775,
+        30610794824409542,
+        19113329201769001,
+        21122607546705145,
+        9258257043348856,
+        18940572094149169,
+        428953520257263,
+        49184853082544122,
+        27028976992393898,
+        7238242784785699,
+        41412065867946058,
+        292111706704478,
+        8109864422818095,
+        68236536833613984,
+        19295592707167511,
+        626548664823315,
+        2343419689544453,
+        23315218250554107,
+        4371079369317372,
+        29297587146807307,
+        3366169566482068,
+        350246366563839,
+        41345118037178471,
+        4333438397996062,
+        31201852843702974,
+        11810151121462689,
+        10808313872752630,
+        74446193530300178,
+        47841563295404434,
+        30863075688646119,
+        17873158632190581,
+        18304504830920728,
+        34279353859286942,
+        18261438330064102,
+        13420380317725148,
+        4368988989075630,
+        48349034509436113,
+        10918765986071732,
+        3681667628062278,
+        7361491196370522,
+        60574519243696887,
+        5179141067259615,
+        9984372022768711,
+        8036114982525343,
+        4129337017649135,
+        19862954992091713
+      ],
+      "tags": [
+        "short links",
+        "content workflow",
+        "Denwix",
+        "URL shortening",
+        "marketing tools"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "published",
+          "url": "https://dev.to/denwix/how-a-short-link-generator-fits-into-your-content-sharing-workflow-21b8",
+          "id": "5361522",
+          "reason": null,
+          "publish_status": "public",
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {
+        "devto": "https://dev.to/denwix/how-a-short-link-generator-fits-into-your-content-sharing-workflow-21b8"
+      },
+      "publish_reason": null,
+      "published_at": "2026-12-24T20:11:22+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117843105150405750",
+          "id": "117843105150405750",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T20:11:24.199969+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n5gvbxszar23",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n5gvbxszar23",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T20:11:25.786018+00:00",
+          "style": 4
+        },
+        "telegraph": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-24T20:13:38+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-24T20:13:59+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-24T20:14:30+00:00"
+        }
+      }
     }
   ],
   "daily_promos": [
@@ -11649,6 +11930,17 @@
       "copy": "gemini",
       "reason": null,
       "at": "2026-12-23T19:59:23+00:00"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "https://denwix.com/bcrypt-generator/",
+      "name": "Bcrypt Generator",
+      "status": "published",
+      "id": "117843053964232540",
+      "post_url": "https://mastodon.social/@denwix/117843053964232540",
+      "copy": "gemini",
+      "reason": null,
+      "at": "2026-12-24T19:58:23+00:00"
     }
   ]
 }

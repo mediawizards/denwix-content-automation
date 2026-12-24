@@ -108,5 +108,44 @@
       "file": "full-page.png",
       "alt": "Broken Link Checker on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables",
+      "readability: 4 sentences run past 25 words (max 3)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 55",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'troubleshoot broken links': density 0.57%, 8 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.001,
+      "closest": "2026-12-20-how-to-compare-two-texts-line-by-line-beginner-guide",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "troubleshoot broken links",
+      "density": 0.57,
+      "uses": 8,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
