@@ -89,5 +89,41 @@
       "file": "full-page.png",
       "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 67",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'SEO troubleshooting guide': density 0.6%, 6 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.003,
+      "closest": "2026-12-16-fixing-common-redirect-errors-301-and-302-setup-guide",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "SEO troubleshooting guide",
+      "density": 0.6,
+      "uses": 6,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
