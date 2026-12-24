@@ -9181,14 +9181,14 @@
           "id": null,
           "reason": "pre-publish check failed: placeholder or leftover marker: '}}'",
           "publish_status": null,
-          "images": true,
+          "images": false,
           "check_ok": false
         }
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'",
-      "retries": 1,
-      "retry_at": "2026-12-24T15:05:40+00:00"
+      "retries": 2,
+      "retry_at": "2026-12-24T16:26:39+00:00"
     },
     {
       "id": "95a23a348ee2",
@@ -10918,6 +10918,15 @@
           "tries": 1,
           "at": "2026-12-24T13:16:44.076376+00:00",
           "style": 4
+        },
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/How-a-Browser-Image-Converter-Works-Without-Uploads-12-24",
+          "id": "How-a-Browser-Image-Converter-Works-Without-Uploads-12-24",
+          "reason": null,
+          "path": "articles/image-converter/2026-12-24-how-a-browser-image-converter-works-without-uploads",
+          "tries": 1,
+          "at": "2026-12-24T16:43:23+00:00"
         }
       }
     },
@@ -11388,6 +11397,106 @@
       },
       "urls": {
         "telegraph": "https://telegra.ph/Fix-Technical-SEO-Mistakes-Common-Errors-and-Easy-Fixes-12-24"
+      }
+    },
+    {
+      "id": "245de5d379c7",
+      "tool_url": "https://denwix.com/image-converter/",
+      "tool_name": "Image Converter",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-24T16:43:16+00:00",
+      "published_at": "2026-12-24T16:43:16+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How a Browser Image Converter Works Without Uploads",
+      "path": "articles/image-converter/2026-12-24-how-a-browser-image-converter-works-without-uploads",
+      "words": 1516,
+      "screenshots": 4,
+      "tags": [
+        "image converter",
+        "image formats",
+        "browser tools",
+        "file compression"
+      ],
+      "minhash": [
+        9585881493370590,
+        3412203633889828,
+        1406925387268948,
+        8879283983973207,
+        8151142227751762,
+        3047627106594993,
+        12370452766437235,
+        20671283881764971,
+        12977538524315141,
+        4556153213304907,
+        21891830882590711,
+        13656908762287473,
+        5979340716817822,
+        17814703583584808,
+        14867594500579716,
+        9453559204604969,
+        49225797153737047,
+        19079440200146382,
+        10065389590222842,
+        6088948592001277,
+        8044687096648512,
+        2169342592165603,
+        319833935717830,
+        23241952605506762,
+        1280003590357544,
+        11943167636738611,
+        17508458720653071,
+        10114288807069630,
+        212497219840885,
+        1317358450126780,
+        9816235185793109,
+        4343946371404779,
+        573585980902993,
+        29608260209693814,
+        12305258750409747,
+        425237809513737,
+        14126710828118796,
+        3769010422692208,
+        16528163370093769,
+        998024773646795,
+        13057227270233692,
+        17047560437496161,
+        22450437152885530,
+        13455219802418688,
+        1842498106825736,
+        12577956031719639,
+        3219990782747003,
+        39150535367713700,
+        2882708259876735,
+        912164257767693,
+        34965324670978715,
+        2427704689145679,
+        7880750691550765,
+        16480602208849563,
+        508272884534347,
+        18102572448057175,
+        11395287300558588,
+        49685214645240999,
+        8728040957881045,
+        15086876759979397,
+        18483911386116381,
+        24042321954361973,
+        25731573911543447,
+        19489938789356736
+      ],
+      "variant_of": "543511a5238c",
+      "platform": "telegraph",
+      "destinations": {
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/How-a-Browser-Image-Converter-Works-Without-Uploads-12-24",
+          "id": "How-a-Browser-Image-Converter-Works-Without-Uploads-12-24",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "telegraph": "https://telegra.ph/How-a-Browser-Image-Converter-Works-Without-Uploads-12-24"
       }
     }
   ],
