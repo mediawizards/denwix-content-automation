@@ -1,0 +1,96 @@
+{
+  "title": "Fix Technical SEO Mistakes: Common Errors and Easy Fixes",
+  "subtitle": "Avoid common crawling, markup, and DNS pitfalls that damage search visibility and site performance.",
+  "description": "Learn how to fix technical SEO mistakes, from redirect loops and robots.txt blocks to SPF errors, before they hurt your traffic and search rankings.",
+  "tags": [
+    "Technical SEO",
+    "Robots txt",
+    "Redirects",
+    "Web Development"
+  ],
+  "tool": "HTML, Content and SEO Guides",
+  "tool_url": "https://denwix.com/blog/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "technical SEO mistakes",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "technical SEO mistakes",
+    "density": 0.61,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 56.39009088711629,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.65672806381436,
+    "fog": 10.793579888808315,
+    "smog": 10.833999350413345,
+    "ari": 9.595194585448393,
+    "wps": 13.133333333333333,
+    "spw": 1.6207396664249456,
+    "words": 1379,
+    "sentences": 105,
+    "poly_pct": 13.850616388687454,
+    "long": [
+      {
+        "words": 28,
+        "text": "It often occurs when page A points to page B. Then, page B points back to page A. You can fix it by editing your server rewrite rules."
+      }
+    ]
+  },
+  "generated_at": "2026-12-24T15:15:29+00:00",
+  "words": 1601,
+  "platform": "telegraph",
+  "variant_of": "articles/blog/2026-12-24-using-technical-seo-guides-in-your-site-audit-workflow",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      },
+      {
+        "anchor": "Denwix SEO Crawler",
+        "url": "https://denwix.com/denwix-seo-crawler/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "HTML Minifier",
+        "url": "https://denwix.com/html-minifier/"
+      },
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "HTML, Content and SEO Guides guide section on Denwix with the \"Security, DNS and Email Guides\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
