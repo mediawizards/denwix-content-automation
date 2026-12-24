@@ -1,0 +1,93 @@
+{
+  "title": "Practical SEO Troubleshooting Guide for Common Site Issues",
+  "subtitle": "Step‑by‑step fixes for the typical problems that hurt rankings and crawlability",
+  "description": "A hands‑on SEO troubleshooting guide that shows how to fix common crawl, redirect and markup issues using Denwix guides and tools.",
+  "tags": [
+    "SEO",
+    "troubleshooting",
+    "crawl errors",
+    "redirects",
+    "schema"
+  ],
+  "tool": "HTML, Content and SEO Guides",
+  "tool_url": "https://denwix.com/blog/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "SEO troubleshooting guide",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "SEO troubleshooting guide",
+    "density": 0.63,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.8505091635171,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.758690722384657,
+    "fog": 8.84663766669044,
+    "smog": 9.429241890294046,
+    "ari": 7.496384154603149,
+    "wps": 10.243243243243244,
+    "spw": 1.5554089709762533,
+    "words": 758,
+    "sentences": 74,
+    "poly_pct": 11.87335092348285,
+    "long": [
+      {
+        "words": 29,
+        "text": "When a robot is blocked, a redirect chain is broken, or schema is malformed, the engine can’t read your content correctly, leading to lower visibility and slower traffic growth."
+      }
+    ]
+  },
+  "generated_at": "2026-12-24T13:44:00+00:00",
+  "words": 1045,
+  "platform": "tumblr",
+  "variant_of": "articles/blog/2026-12-24-using-technical-seo-guides-in-your-site-audit-workflow",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/",
+        "inserted": true
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "/blog/",
+        "reason": "not a Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://example.com/robots.txt`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "HTML, Content and SEO Guides guide section on Denwix with the \"Security, DNS and Email Guides\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
