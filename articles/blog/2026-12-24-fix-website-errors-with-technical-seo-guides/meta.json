@@ -1,0 +1,96 @@
+{
+  "title": "Fix Website Errors with Technical SEO Guides",
+  "subtitle": "Learn how to audit your website, clear crawl errors, and fix meta tags step by step.",
+  "description": "Use our technical SEO guides to audit website issues, fix crawl errors, and update HTML tags step by step. Learn more with Denwix.",
+  "tags": [
+    "Technical SEO",
+    "Site Audit",
+    "HTML Guides",
+    "Web Development"
+  ],
+  "tool": "HTML, Content and SEO Guides",
+  "tool_url": "https://denwix.com/blog/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "technical SEO guides",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "technical SEO guides",
+    "density": 0.6,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 58.2908352731223,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.217022811918063,
+    "fog": 10.156579764121664,
+    "smog": 10.380263240014207,
+    "ari": 9.524618559900684,
+    "wps": 12.430555555555555,
+    "spw": 1.606703910614525,
+    "words": 895,
+    "sentences": 72,
+    "poly_pct": 12.960893854748603,
+    "long": [
+      {
+        "words": 29,
+        "text": "A redirect loop happens when page A points to page B, which then points back to page A. Browsers stop loading the page and show ERRTOOMANYREDIRECTS to avoid loops."
+      }
+    ]
+  },
+  "generated_at": "2026-12-24T15:02:27+00:00",
+  "words": 1082,
+  "platform": "wordpress",
+  "variant_of": "articles/blog/2026-12-24-using-technical-seo-guides-in-your-site-audit-workflow",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      },
+      {
+        "anchor": "Denwix SEO Crawler:",
+        "url": "https://denwix.com/denwix-seo-crawler/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "HTML Minifier",
+        "url": "https://denwix.com/html-minifier/"
+      },
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "HTML, Content and SEO Guides guide section on Denwix with the \"Security, DNS and Email Guides\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
