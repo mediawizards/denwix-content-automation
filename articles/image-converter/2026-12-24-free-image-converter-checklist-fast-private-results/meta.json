@@ -1,0 +1,83 @@
+{
+  "title": "Free Image Converter Checklist: Fast, Private Results",
+  "subtitle": "Follow this practical checklist to switch image formats directly in your browser without sending files to remote servers.",
+  "description": "Run this free image converter checklist to turn your pictures into clean PNG, JPG, or WebP files right in your browser without uploading anything.",
+  "tags": [
+    "image conversion",
+    "webp",
+    "file formats",
+    "privacy",
+    "batch tools"
+  ],
+  "tool": "Image Converter",
+  "tool_url": "https://denwix.com/image-converter/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "free image converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "free image converter",
+    "density": 0.58,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.622005494505515,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.9938278388278405,
+    "fog": 8.33919413919414,
+    "smog": 9.083904225613518,
+    "ari": 7.158653846153847,
+    "wps": 10.5,
+    "spw": 1.5668498168498168,
+    "words": 1092,
+    "sentences": 104,
+    "poly_pct": 10.347985347985349,
+    "long": []
+  },
+  "generated_at": "2026-12-24T10:06:11+00:00",
+  "words": 1313,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "free image converter",
+        "url": "https://denwix.com/image-converter/"
+      },
+      {
+        "anchor": "Image Converter",
+        "url": "https://denwix.com/image-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Image Converter tool interface on Denwix with main tool area and the Convert to PNG button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Image Converter working area on Denwix with the Convert to PNG button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Image Converter guide section on Denwix with the \"The Job This Image Converter Handles\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Image Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
