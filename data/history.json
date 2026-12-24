@@ -9187,8 +9187,8 @@
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'",
-      "retries": 3,
-      "retry_at": "2026-12-22T13:32:06+00:00"
+      "retries": 1,
+      "retry_at": "2026-12-24T15:05:40+00:00"
     },
     {
       "id": "95a23a348ee2",
@@ -9520,7 +9520,7 @@
         "telegraph": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally ",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-22T14:38:16+00:00"
         },
         "wordpress": {
@@ -11043,10 +11043,13 @@
           "style": 4
         },
         "telegraph": {
-          "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '#",
-          "tries": 1,
-          "at": "2026-12-24T13:38:15+00:00"
+          "status": "published",
+          "url": "https://telegra.ph/Fix-Technical-SEO-Mistakes-Common-Errors-and-Easy-Fixes-12-24",
+          "id": "Fix-Technical-SEO-Mistakes-Common-Errors-and-Easy-Fixes-12-24",
+          "reason": null,
+          "path": "articles/blog/2026-12-24-fix-technical-seo-mistakes-common-errors-and-easy-fixes",
+          "tries": 2,
+          "at": "2026-12-24T15:15:48+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -11285,6 +11288,106 @@
       },
       "urls": {
         "zyvop": "https://zyvop.com/html-seo-guide-how-to-use-denwix-s-guides-to-fix-technical-issues-uh1vg"
+      }
+    },
+    {
+      "id": "b980dd0216a3",
+      "tool_url": "https://denwix.com/blog/",
+      "tool_name": "HTML, Content and SEO Guides",
+      "angle": "common mistakes and how to avoid them",
+      "created_at": "2026-12-24T15:15:42+00:00",
+      "published_at": "2026-12-24T15:15:42+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Fix Technical SEO Mistakes: Common Errors and Easy Fixes",
+      "path": "articles/blog/2026-12-24-fix-technical-seo-mistakes-common-errors-and-easy-fixes",
+      "words": 1601,
+      "screenshots": 3,
+      "tags": [
+        "Technical SEO",
+        "Robots txt",
+        "Redirects",
+        "Web Development"
+      ],
+      "minhash": [
+        7955186896511557,
+        10698542540782874,
+        7751643354275366,
+        4289024648777765,
+        13175147725432630,
+        8784632242553376,
+        5961575749946594,
+        3027061821240065,
+        16225437340603163,
+        4426395770484432,
+        7961042886148637,
+        5761642711408718,
+        23595904164581061,
+        12758520202482768,
+        25209957898833364,
+        1568653504844032,
+        6207785536643635,
+        595922812050656,
+        8479202293743184,
+        5433784029560854,
+        45868988601938244,
+        9787568854824289,
+        3945159414809516,
+        8522622081135302,
+        3804650492329969,
+        15567641649912462,
+        20342272637478018,
+        9692840643306503,
+        13233549030553181,
+        4382106258655243,
+        1482705289861321,
+        2823450071758411,
+        24535609418288022,
+        1965016969795994,
+        17926523647790424,
+        17555214652334012,
+        8200956828899461,
+        28033367326473809,
+        638153335201670,
+        1094940955194367,
+        3724686732626146,
+        408431107275020,
+        13772028504868763,
+        63534784001599580,
+        13470154661547984,
+        7057099975329292,
+        2589869384289729,
+        6971107284931315,
+        1164157245646449,
+        10191086081777323,
+        1889901439185414,
+        17519132085357095,
+        5358249881377473,
+        31332766738531104,
+        4998484956143516,
+        19796740467431721,
+        13873003509863410,
+        1283765419359593,
+        4548211163339926,
+        34311053953880758,
+        1175965707170820,
+        1075761244043069,
+        3090133963619449,
+        7043369561884702
+      ],
+      "variant_of": "16bc7a0fa791",
+      "platform": "telegraph",
+      "destinations": {
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/Fix-Technical-SEO-Mistakes-Common-Errors-and-Easy-Fixes-12-24",
+          "id": "Fix-Technical-SEO-Mistakes-Common-Errors-and-Easy-Fixes-12-24",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "telegraph": "https://telegra.ph/Fix-Technical-SEO-Mistakes-Common-Errors-and-Easy-Fixes-12-24"
       }
     }
   ],
