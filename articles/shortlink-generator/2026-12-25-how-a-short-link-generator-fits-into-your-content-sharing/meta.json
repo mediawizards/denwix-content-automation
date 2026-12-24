@@ -1,0 +1,89 @@
+{
+  "title": "How a Short Link Generator Fits Into Your Content Sharing Workflow",
+  "subtitle": "A step‑by‑step guide to using Denwix’s free short link tool within larger marketing tasks",
+  "description": "Learn how to integrate Denwix short link generator into your workflow. Get practical steps, tips, and FAQs for using short links effectively.",
+  "tags": [
+    "short links",
+    "content workflow",
+    "Denwix",
+    "URL shortening",
+    "marketing tools"
+  ],
+  "tool": "Short Link Generator",
+  "tool_url": "https://denwix.com/shortlink-generator/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "short link generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "short link generator",
+    "density": 1.23,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 66 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.47169304691917,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.337552289429059,
+    "fog": 9.665747706222552,
+    "smog": 10.029511997678465,
+    "ari": 7.556972431186676,
+    "wps": 12.360655737704919,
+    "spw": 1.5344827586206897,
+    "words": 754,
+    "sentences": 61,
+    "poly_pct": 11.803713527851459,
+    "long": [
+      {
+        "words": 27,
+        "text": "In this guide we’ll walk through the exact place a short link generator occupies in a typical workflow, from drafting the original page to measuring the results."
+      }
+    ]
+  },
+  "generated_at": "2026-12-24T20:10:19+00:00",
+  "words": 1032,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "a bit short: 964 words (target 1200-1800)"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Short Link Generator tool interface on Denwix with main tool area and the Create short link button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Short Link Generator working area on Denwix with the Create short link button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Short Link Generator guide section on Denwix with the \"What Does a Short Link Generator Do for You?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
