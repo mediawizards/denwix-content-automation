@@ -1,0 +1,93 @@
+{
+  "title": "HTML SEO Guide: How to Use Denwix’s Guides to Fix Technical Issues",
+  "subtitle": "Learn the core concepts behind HTML SEO and see how Denwix’s free guides help you solve common problems.",
+  "description": "Discover the HTML SEO guide that explains core concepts and shows practical steps to fix issues with Denwix’s free tools. Get clear, actionable help.",
+  "tags": [
+    "HTML SEO",
+    "Technical SEO",
+    "Content Guides",
+    "Web Development"
+  ],
+  "tool": "HTML, Content and SEO Guides",
+  "tool_url": "https://denwix.com/blog/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "HTML SEO guide",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "HTML SEO guide",
+    "density": 0.65,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 66 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 66.67991539746677,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.724404965420778,
+    "fog": 8.785834175149585,
+    "smog": 9.4024194843672,
+    "ari": 6.9022134586991974,
+    "wps": 11.132352941176471,
+    "spw": 1.5231175693527081,
+    "words": 757,
+    "sentences": 68,
+    "poly_pct": 10.83223249669749,
+    "long": [
+      {
+        "words": 34,
+        "text": "An HTML SEO guide gives you the building blocks: it explains why each element matters, what signals search engines look for, and how to adjust your markup so that crawlers understand your content correctly."
+      },
+      {
+        "words": 28,
+        "text": "The problem many site owners face is: they know they need to fix HTML issues, but they don’t know what to look for or how to correct it."
+      }
+    ]
+  },
+  "generated_at": "2026-12-24T13:45:46+00:00",
+  "words": 987,
+  "platform": "zyvop",
+  "variant_of": "articles/blog/2026-12-24-using-technical-seo-guides-in-your-site-audit-workflow",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/",
+        "inserted": true
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://schema.org\",",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "HTML, Content and SEO Guides guide section on Denwix with the \"Security, DNS and Email Guides\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
