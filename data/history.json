@@ -10890,14 +10890,36 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "d2e955853ab3ea66",
+          "checked_hash": true
         }
       },
       "urls": {
         "devto": "https://dev.to/denwix/free-image-converter-checklist-fast-private-results-1jmf"
       },
       "publish_reason": null,
-      "published_at": "2026-12-24T10:15:50+00:00"
+      "published_at": "2026-12-24T10:15:50+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117841250779092560",
+          "id": "117841250779092560",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T13:16:43.073004+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n5g64h2s5q2z",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n5g64h2s5q2z",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T13:16:44.076376+00:00",
+          "style": 4
+        }
+      }
     },
     {
       "id": "16bc7a0fa791",
@@ -10991,14 +11013,279 @@
           "reason": null,
           "publish_status": "public",
           "images": true,
-          "check_ok": true
+          "check_ok": true,
+          "body_hash": "716b79d78f99e32f",
+          "checked_hash": true
         }
       },
       "urls": {
         "devto": "https://dev.to/denwix/using-technical-seo-guides-in-your-site-audit-workflow-38fd"
       },
       "publish_reason": null,
-      "published_at": "2026-12-24T10:35:41+00:00"
+      "published_at": "2026-12-24T10:35:41+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117841250589542221",
+          "id": "117841250589542221",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T13:16:40.235296+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n5g64eql5q2z",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n5g64eql5q2z",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-24T13:16:41.650180+00:00",
+          "style": 4
+        },
+        "telegraph": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '#",
+          "tries": 1,
+          "at": "2026-12-24T13:38:15+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3",
+          "tries": 1,
+          "at": "2026-12-24T13:41:03+00:00"
+        },
+        "tumblr": {
+          "status": "published",
+          "url": "https://denwix.tumblr.com/post/836889319093452800",
+          "id": "836889319093452800",
+          "reason": null,
+          "path": "articles/blog/2026-12-24-practical-seo-troubleshooting-guide-for-common-site-issues",
+          "tries": 1,
+          "at": "2026-12-24T13:44:16+00:00"
+        },
+        "zyvop": {
+          "status": "published",
+          "url": "https://zyvop.com/html-seo-guide-how-to-use-denwix-s-guides-to-fix-technical-issues-uh1vg",
+          "id": "f30dcb9f-3829-4bb5-a17a-1b1972a90f5d",
+          "reason": null,
+          "path": "articles/blog/2026-12-24-html-seo-guide-how-to-use-denwixs-guides-to-fix-technical",
+          "tries": 1,
+          "at": "2026-12-24T13:46:02+00:00"
+        },
+        "whiz": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-24T13:48:08+00:00"
+        },
+        "netlify": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-24T13:48:49+00:00"
+        }
+      }
+    },
+    {
+      "id": "c89d9d03d258",
+      "tool_url": "https://denwix.com/blog/",
+      "tool_name": "HTML, Content and SEO Guides",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-24T13:44:09+00:00",
+      "published_at": "2026-12-24T13:44:09+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Practical SEO Troubleshooting Guide for Common Site Issues",
+      "path": "articles/blog/2026-12-24-practical-seo-troubleshooting-guide-for-common-site-issues",
+      "words": 1045,
+      "screenshots": 3,
+      "tags": [
+        "SEO",
+        "troubleshooting",
+        "crawl errors",
+        "redirects",
+        "schema"
+      ],
+      "minhash": [
+        35232494658228304,
+        4175084696160729,
+        30749321152812797,
+        12365554528309537,
+        25443579864291726,
+        17542826477558218,
+        5103804510094974,
+        7364858675603075,
+        22738035420447196,
+        17978387763340154,
+        10250266098017803,
+        6852961908508123,
+        5464441653508561,
+        78740415215622492,
+        11006752953965532,
+        1906551188768967,
+        11552450552041577,
+        8167750099497502,
+        15769430021448733,
+        3511710925681136,
+        61906571855617957,
+        11602964255304547,
+        15453660014003969,
+        54486032694370740,
+        35597083422498629,
+        109504843647382927,
+        6030840185225500,
+        45479367627751955,
+        25871109450459733,
+        806238744409034,
+        28278620846095303,
+        40941100180682098,
+        2391755143538684,
+        10004626463377378,
+        18444623983038709,
+        66055532566438616,
+        37971969826042457,
+        31715052732119484,
+        37916302699610378,
+        51643650766251313,
+        10639128876950100,
+        3541311220929464,
+        26461089569752,
+        6537342298676617,
+        25744498023285277,
+        14098094750801135,
+        3808223350279849,
+        7991917076949559,
+        5910661358201263,
+        41776463231135354,
+        5732861470746340,
+        1738652062966680,
+        679897387358175,
+        37866950559018875,
+        908008378835414,
+        605931414996963,
+        532768428722097,
+        10952919762488619,
+        20335812618259657,
+        66933585313699428,
+        4010228761074410,
+        26839358138133465,
+        3790110897558480,
+        79941601456558356
+      ],
+      "variant_of": "16bc7a0fa791",
+      "platform": "tumblr",
+      "destinations": {
+        "tumblr": {
+          "status": "published",
+          "url": "https://denwix.tumblr.com/post/836889319093452800",
+          "id": "836889319093452800",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "tumblr": "https://denwix.tumblr.com/post/836889319093452800"
+      }
+    },
+    {
+      "id": "bbb6d3ace668",
+      "tool_url": "https://denwix.com/blog/",
+      "tool_name": "HTML, Content and SEO Guides",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-24T13:45:55+00:00",
+      "published_at": "2026-12-24T13:45:55+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "HTML SEO Guide: How to Use Denwix’s Guides to Fix Technical Issues",
+      "path": "articles/blog/2026-12-24-html-seo-guide-how-to-use-denwixs-guides-to-fix-technical",
+      "words": 987,
+      "screenshots": 3,
+      "tags": [
+        "HTML SEO",
+        "Technical SEO",
+        "Content Guides",
+        "Web Development"
+      ],
+      "minhash": [
+        30592969000132181,
+        46862894427861287,
+        9488863798406128,
+        9268586724730521,
+        4934991031422356,
+        4687399154936675,
+        10219439757773133,
+        1762257941217594,
+        60140834190410270,
+        25661812283053481,
+        32510504736341029,
+        33819714218352851,
+        18809109864174817,
+        7563506851732541,
+        6787230057988843,
+        20302836791280338,
+        13110991867921397,
+        76752244501045630,
+        12779415480769754,
+        5427356728591809,
+        37332375809879774,
+        25977316415802770,
+        17226551656316367,
+        10694650354582565,
+        23901217932952593,
+        3691095002925559,
+        2772819603096709,
+        4931639255716923,
+        28532182387422895,
+        5908900178316928,
+        7365596825472508,
+        1672741891682553,
+        19275655047603663,
+        15973057262503855,
+        114028256474974,
+        1242558607324657,
+        29948210629368563,
+        19816792963789433,
+        19708851197211680,
+        11137294990690651,
+        10402305840369601,
+        17747977025059262,
+        14101984680213016,
+        5759639254261677,
+        21433799756661880,
+        3865452909020793,
+        757741425701499,
+        14340326351075206,
+        6440084664004290,
+        1355693386258333,
+        3856449956984558,
+        20821905088719178,
+        9522825870464001,
+        16278645666912999,
+        21958111699877015,
+        2535341824949637,
+        412051242624617,
+        47535264843230732,
+        35800581790141887,
+        55030206935978557,
+        12545216934512194,
+        10375702794689967,
+        1673771930953452,
+        40154789528164915
+      ],
+      "variant_of": "16bc7a0fa791",
+      "platform": "zyvop",
+      "destinations": {
+        "zyvop": {
+          "status": "published",
+          "url": "https://zyvop.com/html-seo-guide-how-to-use-denwix-s-guides-to-fix-technical-issues-uh1vg",
+          "id": "f30dcb9f-3829-4bb5-a17a-1b1972a90f5d",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "zyvop": "https://zyvop.com/html-seo-guide-how-to-use-denwix-s-guides-to-fix-technical-issues-uh1vg"
+      }
     }
   ],
   "daily_promos": [

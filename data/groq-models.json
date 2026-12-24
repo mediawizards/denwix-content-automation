@@ -7,19 +7,19 @@
   },
   "openai/gpt-oss-120b": {
    "fails": 0,
-   "last_ok": "2026-12-24T05:28:04.206011+00:00",
+   "last_ok": "2026-12-24T13:43:59.492348+00:00",
    "rest_until": null
   },
   "openai/gpt-oss-20b": {
    "fails": 0,
-   "last_ok": "2026-12-24T05:34:03.640509+00:00",
+   "last_ok": "2026-12-24T13:49:19.140016+00:00",
    "rest_until": null
   },
   "qwen/qwen3.8-27b": {
    "fails": 0,
-   "last_ok": "2026-12-24T05:35:03.235208+00:00",
+   "last_ok": "2026-12-24T13:36:26.194186+00:00",
    "rest_until": null
   }
  },
- "preferred": "qwen/qwen3.8-27b"
+ "preferred": "openai/gpt-oss-20b"
 }
