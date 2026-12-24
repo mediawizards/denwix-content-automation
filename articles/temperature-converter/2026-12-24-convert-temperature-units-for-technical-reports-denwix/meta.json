@@ -1,0 +1,92 @@
+{
+  "title": "Convert Temperature Units for Technical Reports – Denwix",
+  "subtitle": "Learn how to fit multi-scale temperature conversion cleanly into your documentation and reporting workflows.",
+  "description": "Learn how to convert temperature units across Celsius, Fahrenheit, Kelvin, and Rankine for technical notes, recipes, and lab records.",
+  "tags": [
+    "Temperature Conversion",
+    "Technical Writing",
+    "Unit Converter",
+    "Data Workflow"
+  ],
+  "tool": "Temperature Converter",
+  "tool_url": "https://denwix.com/temperature-converter/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "convert temperature units",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "convert temperature units",
+    "density": 0.51,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 39.31803484163228,
+    "band": "Hard",
+    "kind": "warn",
+    "fk": 10.54376674168105,
+    "fog": 12.865095006081262,
+    "smog": 11.872294109891605,
+    "ari": 11.027528822274178,
+    "wps": 11.144144144144144,
+    "spw": 1.8464025869037994,
+    "words": 1237,
+    "sentences": 111,
+    "poly_pct": 21.018593371059012,
+    "long": []
+  },
+  "generated_at": "2026-12-24T05:08:56+00:00",
+  "words": 1484,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Temperature Converter",
+        "url": "https://denwix.com/temperature-converter/"
+      },
+      {
+        "anchor": "Case Converter",
+        "url": "https://denwix.com/case-converter/"
+      },
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Temperature Converter",
+        "url": "https://denwix.com/temperature-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "readability: Flesch Reading Ease 39 (Hard), needs 60+; 21% of words have 3+ syllables"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Temperature Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Temperature Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Temperature Converter guide section on Denwix with the \"Watch the Temperature Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Temperature Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
