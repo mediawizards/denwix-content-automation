@@ -1,0 +1,82 @@
+{
+  "title": "Using Technical SEO Guides in Your Site Audit Workflow",
+  "subtitle": "Learn how to pair automated site checks with step-by-step guides to fix crawler blocks, redirects, and DNS errors.",
+  "description": "Learn how to use technical SEO guides during site audits to find crawler issues, fix redirect loops, and repair DNS records step by step.",
+  "tags": [
+    "Technical SEO",
+    "Site Audits",
+    "Webmaster Guides",
+    "SEO Workflow"
+  ],
+  "tool": "HTML, Content and SEO Guides",
+  "tool_url": "https://denwix.com/blog/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "technical SEO guides",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "technical SEO guides",
+    "density": 0.58,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 60.38522691109952,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.087570408928695,
+    "fog": 10.04309321937581,
+    "smog": 10.294375027485838,
+    "ari": 9.290390289364218,
+    "wps": 13.085365853658537,
+    "spw": 1.5740913327120223,
+    "words": 1073,
+    "sentences": 82,
+    "poly_pct": 12.022367194780989,
+    "long": []
+  },
+  "generated_at": "2026-12-24T10:16:10+00:00",
+  "words": 1321,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      },
+      {
+        "anchor": "SEO Checker",
+        "url": "https://denwix.com/seo-checker/"
+      },
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "HTML, Content and SEO Guides guide section on Denwix with the \"Security, DNS and Email Guides\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
