@@ -1,0 +1,92 @@
+{
+  "title": "Technical SEO Guides for Web Developers",
+  "subtitle": "Solve crawl errors, fix redirect loops, and configure critical DNS records with step-by-step developer guides.",
+  "description": "Learn how technical SEO guides help web developers fix redirect chains, crawl errors, DNS records, and structured data with clear steps.",
+  "tags": [
+    "Technical SEO",
+    "Web Development",
+    "Crawling",
+    "DNS",
+    "Structured Data"
+  ],
+  "tool": "HTML, Content and SEO Guides",
+  "tool_url": "https://denwix.com/blog/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "technical SEO guides",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "technical SEO guides",
+    "density": 0.65,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 55.24025046728974,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.744235514018694,
+    "fog": 10.805781931464175,
+    "smog": 10.836016075837339,
+    "ari": 9.900911214953275,
+    "wps": 12.84,
+    "spw": 1.6378504672897196,
+    "words": 1284,
+    "sentences": 100,
+    "poly_pct": 14.174454828660435,
+    "long": []
+  },
+  "generated_at": "2026-12-24T13:10:46+00:00",
+  "words": 1532,
+  "platform": "tumblr",
+  "variant_of": "articles/blog/2026-12-24-using-technical-seo-guides-in-your-site-audit-workflow",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "HTML, Content and SEO Guides",
+        "url": "https://denwix.com/blog/"
+      },
+      {
+        "anchor": "technical SEO guides",
+        "url": "https://denwix.com/blog/"
+      },
+      {
+        "anchor": "Denwix SEO Crawler",
+        "url": "https://denwix.com/denwix-seo-crawler/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "HTML Minifier",
+        "url": "https://denwix.com/html-minifier/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "HTML, Content and SEO Guides guide section on Denwix with the \"Security, DNS and Email Guides\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "HTML, Content and SEO Guides on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
