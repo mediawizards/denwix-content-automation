@@ -1,0 +1,103 @@
+{
+  "title": "How to Use a Short Link Generator",
+  "subtitle": "Turn messy web addresses into tidy links that redirect right away.",
+  "description": "Learn how to use a short link generator to make clean links. Sign in for three free monthly links that redirect directly for thirty days.",
+  "tags": [
+    "Short Links",
+    "URL Shortener",
+    "Web Tools",
+    "Link Management"
+  ],
+  "tool": "Short Link Generator",
+  "tool_url": "https://denwix.com/shortlink-generator/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "short link generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "short link generator",
+    "density": 0.51,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 71.01629378501298,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.40438821456539,
+    "fog": 8.13785012951027,
+    "smog": 8.81431480718593,
+    "ari": 7.027520179507256,
+    "wps": 12.278846153846153,
+    "spw": 1.4581049334377447,
+    "words": 1277,
+    "sentences": 104,
+    "poly_pct": 8.065779169929522,
+    "long": [
+      {
+        "words": 34,
+        "text": "If you need to gather many addresses from an existing webpage before shortening them, you can first run the page through a Link Extractor to grab the exact paths you plan to clean up."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T09:32:27+00:00",
+  "words": 1440,
+  "platform": "wordpress",
+  "variant_of": "articles/shortlink-generator/2026-12-25-how-a-short-link-generator-fits-into-your-content-sharing",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      },
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Short Link Generator tool interface on Denwix with main tool area and the Create short link button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Short Link Generator working area on Denwix with the Create short link button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Short Link Generator guide section on Denwix with the \"What Does a Short Link Generator Do for You?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
