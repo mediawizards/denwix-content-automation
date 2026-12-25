@@ -1,0 +1,106 @@
+{
+  "title": "Broken Link Checker Checklist: Quick Page Audits",
+  "subtitle": "A step-by-step checklist to test live URLs, catch missing images, and filter real 404 errors.",
+  "description": "Use this broken link checker checklist to test pages, review redirect paths, verify images, and export clean reports without false alarms.",
+  "tags": [
+    "broken links",
+    "link audit",
+    "website maintenance",
+    "seo checklist"
+  ],
+  "tool": "Broken Link Checker",
+  "tool_url": "https://denwix.com/broken-link-checker/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "broken link checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "broken link checker",
+    "density": 0.64,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 62.76190437982757,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.044632518133383,
+    "fog": 10.031521064681087,
+    "smog": 10.22581611589682,
+    "ari": 8.912858869846158,
+    "wps": 14.246913580246913,
+    "spw": 1.5320623916811091,
+    "words": 1154,
+    "sentences": 81,
+    "poly_pct": 10.831889081455806,
+    "long": [
+      {
+        "words": 28,
+        "text": "If you ever need to inspect an anchor list before checking status codes, you can also use the Link Extractor to gather raw URL inventories and anchor text."
+      },
+      {
+        "words": 26,
+        "text": "Review repeated references: If you use the same destination multiple times across the page, the system displays it once while keeping count of its total mentions."
+      },
+      {
+        "words": 26,
+        "text": "With false alarms separated from true errors and redirect chains tracked to the very end, you can fix broken resources quickly and maintain a clean site."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T10:08:20+00:00",
+  "words": 1354,
+  "platform": "telegraph",
+  "variant_of": "articles/broken-link-checker/2026-12-25-how-to-troubleshoot-broken-links-on-any-web-page",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Broken Link Checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      },
+      {
+        "anchor": "Broken Link Checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Broken Link Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Broken Link Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Broken Link Checker guide section on Denwix with the \"How the Broken Link Checker Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Broken Link Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
