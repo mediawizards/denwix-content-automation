@@ -1,0 +1,101 @@
+{
+  "title": "How a Short Link Generator Can Boost Your Blog Traffic",
+  "subtitle": "A step‑by‑step guide for bloggers on turning long URLs into clean, shareable links",
+  "description": "Discover how a short link generator helps bloggers share links easily, track clicks, and keep URLs tidy. Learn practical steps and real‑world examples.",
+  "tags": [
+    "blogging",
+    "URL shortener",
+    "click tracking",
+    "content marketing",
+    "Denwix"
+  ],
+  "tool": "Short Link Generator",
+  "tool_url": "https://denwix.com/shortlink-generator/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "short link generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "short link generator",
+    "density": 1.18,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.58722222222221,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.444779541446213,
+    "fog": 10.031746031746032,
+    "smog": 10.290406445055957,
+    "ari": 7.844978835978836,
+    "wps": 12.857142857142858,
+    "spw": 1.5271604938271606,
+    "words": 810,
+    "sentences": 63,
+    "poly_pct": 12.222222222222221,
+    "long": [
+      {
+        "words": 31,
+        "text": "If you need more links, the tool offers paid packs (50, 100, or 300 links) that can be added via WhatsApp, but the free tier is usually sufficient for most bloggers."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T05:21:59+00:00",
+  "words": 993,
+  "platform": "whiz",
+  "variant_of": "articles/shortlink-generator/2026-12-25-how-a-short-link-generator-fits-into-your-content-sharing",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://myblog.com/tutorials/custom-wordpress-plugin?utm_source=twitter&utm_medium=social`.",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Short Link Generator tool interface on Denwix with main tool area and the Create short link button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Short Link Generator working area on Denwix with the Create short link button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Short Link Generator guide section on Denwix with the \"What Does a Short Link Generator Do for You?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
