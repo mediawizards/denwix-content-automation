@@ -1,0 +1,82 @@
+{
+  "title": "Common Issues with a Short Link Generator and How to Fix Them",
+  "subtitle": "Step‑by‑step solutions for the most frequent problems when using Denwix’s free short link generator",
+  "description": "Learn how to troubleshoot typical problems with a short link generator. Get clear steps to resolve errors, link expirations, and click tracking issues.",
+  "tags": [
+    "URL shortening",
+    "Denwix tools",
+    "troubleshooting",
+    "link management"
+  ],
+  "tool": "Short Link Generator",
+  "tool_url": "https://denwix.com/shortlink-generator/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "short link generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "short link generator",
+    "density": 0.54,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 61 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 65.57224856691238,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.853222876078387,
+    "fog": 9.299899064922204,
+    "smog": 9.761364909221204,
+    "ari": 6.6565952503380394,
+    "wps": 11.028985507246377,
+    "spw": 1.5374507227332457,
+    "words": 761,
+    "sentences": 69,
+    "poly_pct": 12.220762155059132,
+    "long": []
+  },
+  "generated_at": "2026-12-25T13:21:32+00:00",
+  "words": 967,
+  "platform": "netlify",
+  "variant_of": "articles/shortlink-generator/2026-12-25-how-a-short-link-generator-fits-into-your-content-sharing",
+  "model": "groq:qwen/qwen3.8-27b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Short Link Generator tool interface on Denwix with main tool area and the Create short link button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Short Link Generator working area on Denwix with the Create short link button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Short Link Generator guide section on Denwix with the \"What Does a Short Link Generator Do for You?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
