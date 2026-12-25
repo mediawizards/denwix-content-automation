@@ -87,5 +87,45 @@
       "file": "full-page.png",
       "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "title is 64 characters (Yoast prefers 60 or fewer)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 70",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'short link generator': density 1.22%, 12 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.011,
+      "closest": "2026-12-25-understanding-common-misconceptions-about-the-short-link",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "short link generator",
+      "density": 1.22,
+      "uses": 12,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": [
+        "title is 64 characters (Yoast prefers 60 or fewer)"
+      ]
+    }
+  }
 }
