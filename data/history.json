@@ -5603,9 +5603,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 2,
-          "at": "2026-12-21T19:42:38+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 3,
+          "at": "2026-12-25T17:07:59+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -9518,10 +9518,13 @@
           "style": 4
         },
         "telegraph": {
-          "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally ",
-          "tries": 0,
-          "at": "2026-12-22T14:38:16+00:00"
+          "status": "published",
+          "url": "https://telegra.ph/Fix-Import-CSV-into-SQL-Problems-A-Practical-Guide-12-25",
+          "id": "Fix-Import-CSV-into-SQL-Problems-A-Practical-Guide-12-25",
+          "reason": null,
+          "path": "articles/csv-to-sql-converter/2026-12-25-fix-import-csv-into-sql-problems-a-practical-guide",
+          "tries": 1,
+          "at": "2026-12-25T16:49:13+00:00"
         },
         "wordpress": {
           "status": "published",
@@ -11062,9 +11065,9 @@
         },
         "wordpress": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3",
-          "tries": 1,
-          "at": "2026-12-24T13:41:03+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 2,
+          "at": "2026-12-25T17:08:20+00:00"
         },
         "tumblr": {
           "status": "published",
@@ -11631,15 +11634,21 @@
         },
         "tumblr": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; make the meta description 120-156 characters; readability: 5 sentences run past 25 words (max 3)",
-          "tries": 1,
-          "at": "2026-12-25T13:19:44+00:00"
+          "reason": "RuntimeError: could not produce a non-duplicate article",
+          "tries": 2,
+          "at": "2026-12-25T17:06:35+00:00"
         },
         "wordpress": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: missing focus keyphrase; too short: 0 words (minimum 1200); only 0 '##' sections (need at least 4); readability: no full sentences found; no markdown table section; no F",
-          "tries": 2,
-          "at": "2026-12-25T14:33:37+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 5 uses); readability: Flesch Reading Ease 54 (Fairly hard",
+          "tries": 3,
+          "at": "2026-12-25T17:04:03+00:00"
+        },
+        "netlify": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-25T17:07:39+00:00"
         }
       }
     },
@@ -12437,6 +12446,106 @@
       },
       "urls": {
         "netlify": "https://denwix-tools-blog.netlify.app/common-issues-with-a-short-link-generator-and-how-to-fix-them/"
+      }
+    },
+    {
+      "id": "68aa68cc6faa",
+      "tool_url": "https://denwix.com/csv-to-sql-converter/",
+      "tool_name": "CSV To SQL Converter",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-25T16:49:06+00:00",
+      "published_at": "2026-12-25T16:49:06+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Fix Import CSV into SQL Problems: A Practical Guide",
+      "path": "articles/csv-to-sql-converter/2026-12-25-fix-import-csv-into-sql-problems-a-practical-guide",
+      "words": 1598,
+      "screenshots": 4,
+      "tags": [
+        "csv to sql",
+        "database import",
+        "sql troubleshooting",
+        "data migration"
+      ],
+      "minhash": [
+        223042395863917,
+        4007111460092503,
+        22544226712052180,
+        25192780422921612,
+        3747485665409126,
+        2126903150743213,
+        2570791872652412,
+        4517312535890604,
+        9719171513473711,
+        33282954162869634,
+        38555092623775581,
+        7606400344139515,
+        8582191826188213,
+        3598552887328418,
+        15796762475212352,
+        5170087435377203,
+        1037813519837047,
+        3729944375225086,
+        25451069708777764,
+        4591784096658129,
+        2293711628255157,
+        30187655205024742,
+        12334229146684736,
+        764345825808681,
+        20090501886345201,
+        3427568144129334,
+        3482468136141005,
+        76478695056185008,
+        1101763250264391,
+        32579200034597148,
+        7861625315991419,
+        26189118009610950,
+        15098205586349060,
+        6091372667242220,
+        17829162063376891,
+        1839915911416244,
+        8093248997549783,
+        19705634699753285,
+        20513508346009400,
+        23978213306376376,
+        19710244528715669,
+        6996562415652305,
+        563676626849890,
+        3429409525778485,
+        29084702353125573,
+        5905333790774190,
+        14512928364168650,
+        10664113233576451,
+        33199149460240086,
+        14743348441879005,
+        48243556641647247,
+        275611934838011,
+        5612068633392020,
+        10761468192205424,
+        25632329439561631,
+        1946945386906773,
+        3243673405652771,
+        38439189213702045,
+        5487671288379780,
+        13389586438430371,
+        10308496404441114,
+        16630842781547959,
+        8128764409302661,
+        50786907892551174
+      ],
+      "variant_of": "7ab239472138",
+      "platform": "telegraph",
+      "destinations": {
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/Fix-Import-CSV-into-SQL-Problems-A-Practical-Guide-12-25",
+          "id": "Fix-Import-CSV-into-SQL-Problems-A-Practical-Guide-12-25",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "telegraph": "https://telegra.ph/Fix-Import-CSV-into-SQL-Problems-A-Practical-Guide-12-25"
       }
     }
   ],
