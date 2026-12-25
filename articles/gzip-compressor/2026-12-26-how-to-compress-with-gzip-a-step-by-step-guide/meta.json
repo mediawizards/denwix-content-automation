@@ -1,0 +1,84 @@
+{
+  "title": "How to Compress with Gzip: A Step-by-Step Guide",
+  "subtitle": "Learn how to pack and unpack text or files directly in your web browser with zero server uploads.",
+  "description": "Learn how to compress with gzip directly in your browser. Pack text or files into smaller blobs without sending data to an external server.",
+  "tags": [
+    "gzip",
+    "web performance",
+    "data compression",
+    "developer tools"
+  ],
+  "tool": "Gzip Compressor",
+  "tool_url": "https://denwix.com/gzip-compressor/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "compress with gzip",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "compress with gzip",
+    "density": 0.52,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 56.0998935834281,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.667266009852217,
+    "fog": 10.249463180497663,
+    "smog": 10.447272113097851,
+    "ari": 9.118292029809272,
+    "wps": 13.012820512820513,
+    "spw": 1.625615763546798,
+    "words": 1015,
+    "sentences": 78,
+    "poly_pct": 12.610837438423646,
+    "long": []
+  },
+  "generated_at": "2026-12-25T19:49:00+00:00",
+  "words": 1237,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Gzip Compressor",
+        "url": "https://denwix.com/gzip-compressor/"
+      },
+      {
+        "anchor": "SVG Compressor",
+        "url": "https://denwix.com/svg-compressor/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Gzip Compressor tool interface on Denwix with main tool area and the Run button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Gzip Compressor working area on Denwix with the Run button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Gzip Compressor guide section on Denwix with the \"Using the Gzip Compressor: A Short Video Guide\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Gzip Compressor on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
