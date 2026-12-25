@@ -10701,9 +10701,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3",
-          "tries": 1,
-          "at": "2026-12-24T05:33:18+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 2,
+          "at": "2026-12-25T13:22:19+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -11619,6 +11619,27 @@
           "tries": 1,
           "at": "2026-12-24T20:11:29.071614+00:00",
           "style": 4
+        },
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/How-to-Use-Denwixs-Free-Broken-Link-Checker-in-5-Easy-Steps-12-25",
+          "id": "How-to-Use-Denwixs-Free-Broken-Link-Checker-in-5-Easy-Steps-12-25",
+          "reason": null,
+          "path": "articles/broken-link-checker/2026-12-25-how-to-use-denwixs-free-broken-link-checker-in-5-easy-steps",
+          "tries": 1,
+          "at": "2026-12-25T13:16:28+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; make the meta description 120-156 characters; readability: 5 sentences run past 25 words (max 3)",
+          "tries": 1,
+          "at": "2026-12-25T13:19:44+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-25T13:23:08+00:00"
         }
       }
     },
@@ -11775,9 +11796,9 @@
         },
         "wordpress": {
           "status": "failed",
-          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; too short: 827 words (minimum 1200)",
-          "tries": 2,
-          "at": "2026-12-25T05:14:45+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: make the meta description 120-156 characters; too short: 896 words (minimum 1200); no markdown table section",
+          "tries": 3,
+          "at": "2026-12-25T13:17:23+00:00"
         },
         "tumblr": {
           "status": "published",
@@ -11807,10 +11828,13 @@
           "at": "2026-12-25T05:22:15+00:00"
         },
         "netlify": {
-          "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 1,
-          "at": "2026-12-25T05:24:25+00:00"
+          "status": "published",
+          "url": "https://denwix-tools-blog.netlify.app/common-issues-with-a-short-link-generator-and-how-to-fix-them/",
+          "id": "common-issues-with-a-short-link-generator-and-how-to-fix-them",
+          "reason": null,
+          "path": "articles/shortlink-generator/2026-12-25-common-issues-with-a-short-link-generator-and-how-to-fix",
+          "tries": 2,
+          "at": "2026-12-25T13:21:48+00:00"
         }
       }
     },
@@ -12213,6 +12237,206 @@
       },
       "urls": {
         "whiz": "https://denwix.whiz.pub/how-a-short-link-generator-can-boost-your-blog-traffic"
+      }
+    },
+    {
+      "id": "d38edb83be9d",
+      "tool_url": "https://denwix.com/broken-link-checker/",
+      "tool_name": "Broken Link Checker",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-25T13:16:21+00:00",
+      "published_at": "2026-12-25T13:16:21+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How to Use Denwix’s Free Broken Link Checker in 5 Easy Steps",
+      "path": "articles/broken-link-checker/2026-12-25-how-to-use-denwixs-free-broken-link-checker-in-5-easy-steps",
+      "words": 1008,
+      "screenshots": 4,
+      "tags": [
+        "broken link checker",
+        "dead link detection",
+        "SEO tools",
+        "web maintenance"
+      ],
+      "minhash": [
+        2776315498309812,
+        5244890566585195,
+        12868447615992405,
+        3212638692724148,
+        20121193120081760,
+        1644529869485168,
+        6105894795713402,
+        14307379245824936,
+        1361658577062920,
+        19137692588341903,
+        20252719670917842,
+        2775209223440863,
+        9428880460559787,
+        25873573204314156,
+        7867893563489610,
+        4711454737212515,
+        8589948340069563,
+        1139752156658527,
+        5793306645682054,
+        9402279626316801,
+        10194149711948884,
+        1827845928855230,
+        16448139982583072,
+        42213730571540247,
+        68270174171053974,
+        7072320840257589,
+        6921907015902038,
+        109332018593163114,
+        2323170146820559,
+        3881705644052874,
+        7409425599558533,
+        1322945400958192,
+        22904460149783417,
+        10539982663903655,
+        19540615894468392,
+        12002642868923063,
+        25459558401876944,
+        10413522955319775,
+        7026639632934926,
+        35717084131191866,
+        36799485863184152,
+        8810260031268557,
+        36843287667259413,
+        35219826231789802,
+        39479999249363382,
+        37208862985431125,
+        11122633192161103,
+        18809551895621068,
+        20835479184842039,
+        70327362496460373,
+        7043521578909613,
+        36298028687551925,
+        54084030642806947,
+        9552617655499839,
+        5555258425052249,
+        7677744395238970,
+        18721477504792816,
+        710597948906721,
+        8168680148217012,
+        6868155202354303,
+        1722429198271742,
+        10636839500538153,
+        31045017172236027,
+        19592240868351365
+      ],
+      "variant_of": "533f29d0ba4e",
+      "platform": "telegraph",
+      "destinations": {
+        "telegraph": {
+          "status": "published",
+          "url": "https://telegra.ph/How-to-Use-Denwixs-Free-Broken-Link-Checker-in-5-Easy-Steps-12-25",
+          "id": "How-to-Use-Denwixs-Free-Broken-Link-Checker-in-5-Easy-Steps-12-25",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "telegraph": "https://telegra.ph/How-to-Use-Denwixs-Free-Broken-Link-Checker-in-5-Easy-Steps-12-25"
+      }
+    },
+    {
+      "id": "f298e5dc1091",
+      "tool_url": "https://denwix.com/shortlink-generator/",
+      "tool_name": "Short Link Generator",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-25T13:21:39+00:00",
+      "published_at": "2026-12-25T13:21:39+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Common Issues with a Short Link Generator and How to Fix Them",
+      "path": "articles/shortlink-generator/2026-12-25-common-issues-with-a-short-link-generator-and-how-to-fix",
+      "words": 967,
+      "screenshots": 4,
+      "tags": [
+        "URL shortening",
+        "Denwix tools",
+        "troubleshooting",
+        "link management"
+      ],
+      "minhash": [
+        16535007556582410,
+        3729136663332380,
+        371198876529155,
+        64924926457805854,
+        12798937130629259,
+        65444293464868200,
+        48704552775920564,
+        46072226006264,
+        2159515021827732,
+        24612172299233391,
+        9322704780610030,
+        20148482936454704,
+        27615016466177887,
+        32933780517569732,
+        29840473955878195,
+        36934124110726900,
+        14279527363058542,
+        6788006921474800,
+        13827547214285187,
+        6388976957410260,
+        5300145294856821,
+        4701634169947403,
+        12377598784297865,
+        8105522374630723,
+        16440112975240828,
+        26550650474312130,
+        19354176277979401,
+        6456260228139678,
+        3956069822517234,
+        21747623836223050,
+        199286556037370,
+        2529200918337,
+        14594672580741634,
+        36813328087365765,
+        71577746496543682,
+        1578540416690369,
+        4232501390802035,
+        5156296706312398,
+        68715931458184080,
+        19998425967310037,
+        16785040027428618,
+        18802678702258979,
+        1201137474341633,
+        7494479116911916,
+        60923828354384483,
+        4547833564928589,
+        8274214991214692,
+        20291348083136824,
+        7624531261427427,
+        16483320157445351,
+        53704082216564609,
+        3860696679497926,
+        7912952000247427,
+        781683578971220,
+        9084481281767709,
+        60586651586207591,
+        4633449433570269,
+        11780889324792099,
+        50652659710026886,
+        1172286043332869,
+        28874973275185183,
+        10623374762020142,
+        66364759703523508,
+        15397225260981977
+      ],
+      "variant_of": "84a9c93f13c2",
+      "platform": "netlify",
+      "destinations": {
+        "netlify": {
+          "status": "published",
+          "url": "https://denwix-tools-blog.netlify.app/common-issues-with-a-short-link-generator-and-how-to-fix-them/",
+          "id": "common-issues-with-a-short-link-generator-and-how-to-fix-them",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "netlify": "https://denwix-tools-blog.netlify.app/common-issues-with-a-short-link-generator-and-how-to-fix-them/"
       }
     }
   ],
