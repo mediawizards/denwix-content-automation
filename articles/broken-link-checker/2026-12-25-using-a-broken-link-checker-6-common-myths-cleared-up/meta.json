@@ -1,0 +1,102 @@
+{
+  "title": "Using a Broken Link Checker: 6 Common Myths Cleared Up",
+  "subtitle": "Learn how link scanners actually work, why bot blocks differ from dead pages, and how to spot real errors.",
+  "description": "Test pages accurately with a broken link checker. Learn why redirect chains and bot blocks cause confusion, and how to verify real 404 errors.",
+  "tags": [
+    "SEO",
+    "Broken Links",
+    "Web Maintenance",
+    "Link Building"
+  ],
+  "tool": "Broken Link Checker",
+  "tool_url": "https://denwix.com/broken-link-checker/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "broken link checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "broken link checker",
+    "density": 0.89,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 75.46787096774196,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.8135806451612915,
+    "fog": 7.572903225806453,
+    "smog": 8.270571647300994,
+    "ari": 6.413209677419353,
+    "wps": 12.4,
+    "spw": 1.4040322580645161,
+    "words": 1240,
+    "sentences": 100,
+    "poly_pct": 6.532258064516129,
+    "long": [
+      {
+        "words": 26,
+        "text": "This includes classic 404 Not Found alerts, 410 Gone notices, domain names that fail to resolve, redirect loops, or servers that fail to connect at all."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T09:19:25+00:00",
+  "words": 1485,
+  "platform": "telegraph",
+  "variant_of": "articles/broken-link-checker/2026-12-25-how-to-troubleshoot-broken-links-on-any-web-page",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "broken link checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      },
+      {
+        "anchor": "broken link checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      },
+      {
+        "anchor": "Diff Checker",
+        "url": "https://denwix.com/diff-checker/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://`,",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Broken Link Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Broken Link Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Broken Link Checker guide section on Denwix with the \"How the Broken Link Checker Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Broken Link Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
