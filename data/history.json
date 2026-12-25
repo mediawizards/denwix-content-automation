@@ -9885,9 +9885,9 @@
         },
         "telegraph": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 3,
-          "at": "2026-12-23T16:50:31+00:00"
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 1,
+          "at": "2026-12-25T20:12:20+00:00"
         },
         "wordpress": {
           "status": "failed",
@@ -9898,7 +9898,7 @@
         "tumblr": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-23T16:52:06+00:00"
         },
         "zyvop": {
@@ -10104,7 +10104,7 @@
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: too short: 817 words (minimum 1200)",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-23T16:51:43+00:00"
         },
         "tumblr": {
@@ -10128,7 +10128,7 @@
         "whiz": {
           "status": "failed",
           "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-23T16:52:26+00:00"
         },
         "netlify": {
@@ -12547,6 +12547,211 @@
       "urls": {
         "telegraph": "https://telegra.ph/Fix-Import-CSV-into-SQL-Problems-A-Practical-Guide-12-25"
       }
+    },
+    {
+      "id": "8446e17dce56",
+      "tool_url": "https://denwix.com/gzip-compressor/",
+      "tool_name": "Gzip Compressor",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-25T19:49:00+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "How to Compress with Gzip: A Step-by-Step Guide",
+      "path": "articles/gzip-compressor/2026-12-26-how-to-compress-with-gzip-a-step-by-step-guide",
+      "words": 1237,
+      "screenshots": 4,
+      "minhash": [
+        14862962466125226,
+        3795734250779826,
+        4352834776793025,
+        8532477339607795,
+        13215298576004568,
+        12848351312127551,
+        2900889311562368,
+        1986714566164854,
+        12191588420582469,
+        43967857756570833,
+        9618388255112639,
+        7517813293266558,
+        12938814449472721,
+        3570678794398666,
+        18323550127952249,
+        21414225956708645,
+        14638568372779713,
+        1917198865967967,
+        533981780834513,
+        3939924779279830,
+        37148114982296284,
+        5033617367349588,
+        11889413005939896,
+        3861663853315501,
+        35759105983777640,
+        5974154025062657,
+        39644145051833641,
+        5548846221892317,
+        26672056255305799,
+        12601762497208849,
+        18774246343228126,
+        5121269625233035,
+        11019577604183431,
+        63353636738773445,
+        20962288378603770,
+        11766837080735070,
+        876944623083947,
+        9106403740352726,
+        6754999806272412,
+        1004628878979237,
+        120048413207870,
+        11273961725263465,
+        2518274705641258,
+        13759092372751614,
+        14459381313268520,
+        3213827870687139,
+        8118860504523693,
+        9335677350807611,
+        5888304801575505,
+        32192273607840081,
+        22609715737119867,
+        12748737155713578,
+        3215931015399404,
+        16322354604724645,
+        16088015656666894,
+        12724549417697072,
+        894954670954485,
+        17917431556053874,
+        30983282566465660,
+        8651659409642761,
+        20167151536374091,
+        2988160675956021,
+        3118915919868848,
+        23627470843294480
+      ],
+      "tags": [
+        "gzip",
+        "web performance",
+        "data compression",
+        "developer tools"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "published",
+          "url": "https://dev.to/denwix/how-to-compress-with-gzip-a-step-by-step-guide-104c",
+          "id": "5371112",
+          "reason": null,
+          "publish_status": "public",
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {
+        "devto": "https://dev.to/denwix/how-to-compress-with-gzip-a-step-by-step-guide-104c"
+      },
+      "publish_reason": null,
+      "published_at": "2026-12-25T20:04:09+00:00",
+      "syndication": {
+        "mastodon": {
+          "status": "published",
+          "url": "https://mastodon.social/@denwix/117848760489879628",
+          "id": "117848760489879628",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-25T20:09:37.848596+00:00",
+          "style": 4
+        },
+        "bluesky": {
+          "status": "published",
+          "url": "https://bsky.app/profile/denwix.bsky.social/post/3n5jfnpo47d2r",
+          "id": "at://did:plc:uyzj5dkigpvqgqhnoqeusd4r/app.bsky.feed.post/3n5jfnpo47d2r",
+          "reason": null,
+          "tries": 1,
+          "at": "2026-12-25T20:09:39.226457+00:00",
+          "style": 4
+        },
+        "telegraph": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"i",
+          "tries": 1,
+          "at": "2026-12-25T20:10:16+00:00"
+        },
+        "wordpress": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 1,
+          "at": "2026-12-25T20:11:14+00:00"
+        },
+        "tumblr": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 1,
+          "at": "2026-12-25T20:11:35+00:00"
+        },
+        "netlify": {
+          "status": "failed",
+          "reason": "GeminiError: Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 413 {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `",
+          "tries": 1,
+          "at": "2026-12-25T20:11:55+00:00"
+        }
+      }
+    },
+    {
+      "id": "cc470f996aa8",
+      "tool_url": "https://denwix.com/blog/meta-description-length/",
+      "tool_name": "Meta Description Length",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-25T20:04:29+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.47%, 4 uses); too short: 897 words (minimum 1200)"
+    },
+    {
+      "id": "382c6b0c02d2",
+      "tool_url": "https://denwix.com/redirect-chain-checker/",
+      "tool_name": "Redirect Checker",
+      "angle": "step-by-step beginner tutorial",
+      "created_at": "2026-12-25T20:05:16+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; make the meta description 120-156 characters; too short: 841 words (minimum 1200)"
+    },
+    {
+      "id": "1bd67fd73679",
+      "tool_url": "https://denwix.com/base64-encode-decode/",
+      "tool_name": "Base64 Decode and Encode",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-25T20:06:44+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 3 uses); readability: score 80 with 9-word sentences reads chopped; join some short sentences"
+    },
+    {
+      "id": "ed4b960d4f2a",
+      "tool_url": "https://denwix.com/social-share-buttons-generator/",
+      "tool_name": "Social Share Buttons Generator",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-25T20:08:33+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "61035c73c9e2",
+      "tool_url": "https://denwix.com/image-alt-text-checker/",
+      "tool_name": "Image Alt Text Checker",
+      "angle": "workflow guide: where this tool fits in a bigger task",
+      "created_at": "2026-12-25T20:08:54+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
+    },
+    {
+      "id": "701d8f3db6a0",
+      "tool_url": "https://denwix.com/voice-recorder/",
+      "tool_name": "Voice Recorder",
+      "angle": "troubleshooting guide for typical problems",
+      "created_at": "2026-12-25T20:09:17+00:00",
+      "status": "failed",
+      "dry_run": false,
+      "error": "Gemini and Groq both failed: all Groq models failed; last: allam-2-7b: 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed"
     }
   ],
   "daily_promos": [
@@ -12709,6 +12914,17 @@
       "copy": "gemini",
       "reason": null,
       "at": "2026-12-24T19:58:23+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "https://denwix.com/binary-translator/",
+      "name": "Binary Translator",
+      "status": "published",
+      "id": "117848679369754059",
+      "post_url": "https://mastodon.social/@denwix/117848679369754059",
+      "copy": "gemini",
+      "reason": null,
+      "at": "2026-12-25T19:49:00+00:00"
     }
   ]
 }

@@ -80,5 +80,46 @@
       "file": "full-page.png",
       "alt": "Gzip Compressor on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables",
+      "Yoast SEO: density 0.49% after screenshots were added"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 56",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'compress with gzip': density 0.49%, 6 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.005,
+      "closest": "2026-12-22-csv-to-sql-converter-checklist-steps-for-clean-imports",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.002
+    },
+    "yoast": {
+      "ok": false,
+      "focus_keyphrase": "compress with gzip",
+      "density": 0.49,
+      "uses": 6,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": false,
+        "meta_length_ok": true
+      },
+      "gaps": [
+        "density_ok"
+      ],
+      "warnings": []
+    }
+  }
 }
