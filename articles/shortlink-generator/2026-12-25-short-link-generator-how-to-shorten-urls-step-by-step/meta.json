@@ -1,0 +1,111 @@
+{
+  "title": "Short Link Generator: How to Shorten URLs Step by Step",
+  "subtitle": "Learn how to turn long URLs into clean 30-day links and track total hits without collecting personal data.",
+  "description": "Use this free short link generator to make clean URLs in seconds. Learn how to shorten web addresses, track clicks, and avoid broken links.",
+  "tags": [
+    "Short Links",
+    "URL Shortener",
+    "Web Tools",
+    "Link Management"
+  ],
+  "tool": "Short Link Generator",
+  "tool_url": "https://denwix.com/shortlink-generator/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "short link generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "short link generator",
+    "density": 0.63,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 71.90593457943926,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.211028037383176,
+    "fog": 8.444859813084113,
+    "smog": 9.102835341077109,
+    "ari": 6.579345794392523,
+    "wps": 12,
+    "spw": 1.4509345794392523,
+    "words": 1284,
+    "sentences": 107,
+    "poly_pct": 9.11214953271028,
+    "long": [
+      {
+        "words": 33,
+        "text": "Whether you need to share a link in a chat app, print an address on a flyer, or pair a short link with a QR code, the process takes only a few seconds."
+      },
+      {
+        "words": 29,
+        "text": "If you want to pull existing links from a document before shortening them, you can use the Link Extractor to gather all your target web addresses in one place."
+      },
+      {
+        "words": 26,
+        "text": "You can wait for your free allowance to reset next month, or you can purchase a credit pack of 50, 100, or 300 links using USDT."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T12:50:47+00:00",
+  "words": 1529,
+  "platform": "wordpress",
+  "variant_of": "articles/shortlink-generator/2026-12-25-how-a-short-link-generator-fits-into-your-content-sharing",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "short link generator",
+        "url": "https://denwix.com/shortlink-generator/"
+      },
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`.",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Short Link Generator tool interface on Denwix with main tool area and the Create short link button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Short Link Generator working area on Denwix with the Create short link button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Short Link Generator guide section on Denwix with the \"What Does a Short Link Generator Do for You?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
