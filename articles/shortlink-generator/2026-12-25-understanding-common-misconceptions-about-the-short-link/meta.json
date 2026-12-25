@@ -1,0 +1,106 @@
+{
+  "title": "Understanding Common Misconceptions About the Short Link Generator",
+  "subtitle": "Clear explanations of how Denwix's free short link tool really works",
+  "description": "Learn the truth behind Denwix's short link generator, how click counts are recorded, privacy handling, and link lifespan in plain language.",
+  "tags": [
+    "short links",
+    "URL shortening",
+    "privacy",
+    "click tracking"
+  ],
+  "tool": "Short Link Generator",
+  "tool_url": "https://denwix.com/shortlink-generator/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "short link generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "short link generator",
+    "density": 1.08,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 66 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.69265519125685,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.6083557377049225,
+    "fog": 9.959431693989073,
+    "smog": 10.233759991864495,
+    "ari": 7.67598019125683,
+    "wps": 13.013333333333334,
+    "spw": 1.535860655737705,
+    "words": 976,
+    "sentences": 75,
+    "poly_pct": 11.885245901639344,
+    "long": [
+      {
+        "words": 34,
+        "text": "By understanding that the click counter measures total hits, that no personal data is stored, and that each link lives for exactly 30 days, you can avoid common pitfalls and use the service effectively."
+      },
+      {
+        "words": 34,
+        "text": "If you need a quick link for a tweet, a QR code for a poster, or a tidy URL for a client presentation, the short link generator delivers a reliable solution without hidden surprises."
+      },
+      {
+        "words": 26,
+        "text": "When you need to share a long web address in a chat, on a flyer, or inside a tweet, you think of the short link generator."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T05:18:00+00:00",
+  "words": 1203,
+  "platform": "tumblr",
+  "variant_of": "articles/shortlink-generator/2026-12-25-how-a-short-link-generator-fits-into-your-content-sharing",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/",
+        "inserted": true
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Short Link Generator tool interface on Denwix with main tool area and the Create short link button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Short Link Generator working area on Denwix with the Create short link button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Short Link Generator guide section on Denwix with the \"What Does a Short Link Generator Do for You?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
