@@ -1,0 +1,110 @@
+{
+  "title": "Broken Link Checker: How to Inspect Links on Any Page",
+  "subtitle": "Learn how web links break and how to scan any live page for dead links, missing images, and redirect chains.",
+  "description": "Run a free broken link checker on any live web page to find dead links and broken images, trace redirects, and export clean results.",
+  "tags": [
+    "broken link checker",
+    "dead links",
+    "link audit",
+    "web maintenance"
+  ],
+  "tool": "Broken Link Checker",
+  "tool_url": "https://denwix.com/broken-link-checker/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "broken link checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "broken link checker",
+    "density": 0.69,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.82805074617224,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.991203889140127,
+    "fog": 10.25039085212223,
+    "smog": 10.374825546531014,
+    "ari": 8.68287712384521,
+    "wps": 14.630434782608695,
+    "spw": 1.5148588410104011,
+    "words": 1346,
+    "sentences": 92,
+    "poly_pct": 10.99554234769688,
+    "long": [
+      {
+        "words": 26,
+        "text": "Instead of guessing where a path leads, an advanced broken link checker follows every step in that chain to confirm that the final page actually loads."
+      },
+      {
+        "words": 26,
+        "text": "Export the data: Copy the filtered list directly to your clipboard, or save it as a CSV file to share with your team or content editors."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T12:18:06+00:00",
+  "words": 1559,
+  "platform": "telegraph",
+  "variant_of": "articles/broken-link-checker/2026-12-25-how-to-troubleshoot-broken-links-on-any-web-page",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "broken link checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      },
+      {
+        "anchor": "broken link checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      },
+      {
+        "anchor": "Diff Checker",
+        "url": "https://denwix.com/diff-checker/"
+      },
+      {
+        "anchor": "Plagiarism Checker",
+        "url": "https://denwix.com/plagiarism-checker/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://`,",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Broken Link Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Broken Link Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Broken Link Checker guide section on Denwix with the \"How the Broken Link Checker Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Broken Link Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
