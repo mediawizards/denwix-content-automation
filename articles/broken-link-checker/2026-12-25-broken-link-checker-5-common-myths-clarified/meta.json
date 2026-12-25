@@ -1,0 +1,98 @@
+{
+  "title": "Broken Link Checker: 5 Common Myths Clarified",
+  "subtitle": "Clear up common misunderstandings about dead links, redirect chains, bot blocks, and missing images.",
+  "description": "Use a free broken link checker without chasing false alarms. Learn how redirect chains, bot blocks, and images work on a live page.",
+  "tags": [
+    "SEO",
+    "Broken Links",
+    "Web Maintenance",
+    "Link Building"
+  ],
+  "tool": "Broken Link Checker",
+  "tool_url": "https://denwix.com/broken-link-checker/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "broken link checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "broken link checker",
+    "density": 0.85,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.5032799445635,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.098182488352435,
+    "fog": 9.931742318504394,
+    "smog": 10.179785741018716,
+    "ari": 8.739115767952978,
+    "wps": 13.755813953488373,
+    "spw": 1.5528317836010144,
+    "words": 1183,
+    "sentences": 86,
+    "poly_pct": 11.073541842772611,
+    "long": [
+      {
+        "words": 28,
+        "text": "If you want to study outbound targets in depth, you can also use a Link Extractor to gather every destination URL with its anchor text and rel attributes."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T10:36:53+00:00",
+  "words": 1368,
+  "platform": "tumblr",
+  "variant_of": "articles/broken-link-checker/2026-12-25-how-to-troubleshoot-broken-links-on-any-web-page",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "broken link checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      },
+      {
+        "anchor": "Broken Link Checker",
+        "url": "https://denwix.com/broken-link-checker/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Broken Link Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Broken Link Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Broken Link Checker guide section on Denwix with the \"How the Broken Link Checker Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Broken Link Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
