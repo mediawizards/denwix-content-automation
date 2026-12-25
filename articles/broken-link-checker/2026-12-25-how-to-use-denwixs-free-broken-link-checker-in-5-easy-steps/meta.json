@@ -1,0 +1,96 @@
+{
+  "title": "How to Use Denwix’s Free Broken Link Checker in 5 Easy Steps",
+  "subtitle": "A beginner’s guide to finding and fixing dead links and images on any web page",
+  "description": "Learn how to use Denwix’s free broken link checker to spot dead links and images quickly. Step‑by‑step tutorial for beginners.",
+  "tags": [
+    "broken link checker",
+    "dead link detection",
+    "SEO tools",
+    "web maintenance"
+  ],
+  "tool": "Broken Link Checker",
+  "tool_url": "https://denwix.com/broken-link-checker/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "broken link checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "broken link checker",
+    "density": 0.57,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 72.30959821428573,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.108144841269844,
+    "fog": 8.428703703703704,
+    "smog": 9.103633062298677,
+    "ari": 5.870615079365081,
+    "wps": 11.8125,
+    "spw": 1.4484126984126984,
+    "words": 756,
+    "sentences": 64,
+    "poly_pct": 9.25925925925926,
+    "long": [
+      {
+        "words": 29,
+        "text": "The tool follows all redirects to the final destination, so if a link redirects twice and ends up on a 404 page, it will still be flagged as broken."
+      }
+    ]
+  },
+  "generated_at": "2026-12-25T13:16:13+00:00",
+  "words": 1008,
+  "platform": "telegraph",
+  "variant_of": "articles/broken-link-checker/2026-12-25-how-to-troubleshoot-broken-links-on-any-web-page",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Broken Link Checker",
+        "url": "https://denwix.com/broken-link-checker/",
+        "inserted": true
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "https://\",",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://example.com/blog/first-post",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Broken Link Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Broken Link Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Broken Link Checker guide section on Denwix with the \"How the Broken Link Checker Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Broken Link Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
