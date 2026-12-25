@@ -1,0 +1,92 @@
+{
+  "title": "Online Temperature Converter Guide for Science Students",
+  "subtitle": "Convert Celsius, Fahrenheit, Kelvin, and Rankine for lab reports without rounding errors or lost work.",
+  "description": "Use this free online temperature converter for lab work. Convert Celsius, Fahrenheit, Kelvin, and Rankine with full formulas and zero rounding drift.",
+  "tags": [
+    "temperature converter",
+    "science tools",
+    "physics study",
+    "lab notebook",
+    "unit conversion"
+  ],
+  "tool": "Temperature Converter",
+  "tool_url": "https://denwix.com/temperature-converter/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "online temperature converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "online temperature converter",
+    "density": 0.82,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 62.854833836858006,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.32784456714241,
+    "fog": 8.956252387401467,
+    "smog": 9.52348172040166,
+    "ari": 7.779464527554953,
+    "wps": 11.413793103448276,
+    "spw": 1.5649546827794563,
+    "words": 993,
+    "sentences": 87,
+    "poly_pct": 10.976837865055387,
+    "long": []
+  },
+  "generated_at": "2026-12-25T10:23:49+00:00",
+  "words": 1160,
+  "platform": "telegraph",
+  "variant_of": "articles/temperature-converter/2026-12-24-convert-temperature-units-for-technical-reports-denwix",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "online temperature converter",
+        "url": "https://denwix.com/temperature-converter/"
+      },
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Area Converter",
+        "url": "https://denwix.com/area-converter/"
+      },
+      {
+        "anchor": "online temperature converter",
+        "url": "https://denwix.com/temperature-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Temperature Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Temperature Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Temperature Converter guide section on Denwix with the \"Watch the Temperature Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Temperature Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
