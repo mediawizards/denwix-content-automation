@@ -88,5 +88,41 @@
       "file": "full-page.png",
       "alt": "Temperature Converter on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 63",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'online temperature converter': density 0.79%, 9 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.004,
+      "closest": "2026-12-24-convert-temperature-units-for-technical-reports-denwix",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.001
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "online temperature converter",
+      "density": 0.79,
+      "uses": 9,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
