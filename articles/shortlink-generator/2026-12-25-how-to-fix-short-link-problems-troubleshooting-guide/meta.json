@@ -1,0 +1,124 @@
+{
+  "title": "How to Fix Short Link Problems: Troubleshooting Guide",
+  "subtitle": "Solve redirect failures, expired links, and click count confusion with this practical troubleshooting guide.",
+  "description": "Tackle common short link problems with ease. Learn why links stop working, how click counts work, and how to create clean 30-day redirects.",
+  "tags": [
+    "short link",
+    "troubleshooting",
+    "url shortener",
+    "web tools"
+  ],
+  "tool": "Short Link Generator",
+  "tool_url": "https://denwix.com/shortlink-generator/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "short link problems",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "short link problems",
+    "density": 0.6,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.95430531732421,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.447817800647989,
+    "fog": 9.761213210269815,
+    "smog": 10.081613316426969,
+    "ari": 8.15139385771461,
+    "wps": 13.075471698113208,
+    "spw": 1.52020202020202,
+    "words": 1386,
+    "sentences": 106,
+    "poly_pct": 11.327561327561327,
+    "long": []
+  },
+  "generated_at": "2026-12-25T10:05:30+00:00",
+  "words": 1623,
+  "platform": "netlify",
+  "variant_of": "articles/shortlink-generator/2026-12-25-how-a-short-link-generator-fits-into-your-content-sharing",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Short Link Generator",
+        "url": "https://denwix.com/shortlink-generator/"
+      },
+      {
+        "anchor": "Link Extractor",
+        "url": "https://denwix.com/link-extractor/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`.",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "http://`",
+        "reason": "bare non-Denwix URL"
+      },
+      {
+        "anchor": "",
+        "url": "https://`",
+        "reason": "bare non-Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Short Link Generator tool interface on Denwix with main tool area and the Create short link button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Short Link Generator working area on Denwix with the Create short link button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Short Link Generator guide section on Denwix with the \"What Does a Short Link Generator Do for You?\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Short Link Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
