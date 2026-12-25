@@ -1,0 +1,97 @@
+{
+  "title": "Fix Import CSV into SQL Problems: A Practical Guide",
+  "subtitle": "Solve delimiter mismatches, broken data types, and syntax errors when moving tabular data into a database.",
+  "description": "Fix common errors when you import CSV into SQL. Learn how to handle wrong types, delimiters, dialects, and large batches with ease.",
+  "tags": [
+    "csv to sql",
+    "database import",
+    "sql troubleshooting",
+    "data migration"
+  ],
+  "tool": "CSV To SQL Converter",
+  "tool_url": "https://denwix.com/csv-to-sql-converter/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "import CSV into SQL",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "import CSV into SQL",
+    "density": 0.53,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 76.59010278660621,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.3355094097061055,
+    "fog": 6.98986061017272,
+    "smog": 7.933642134475585,
+    "ari": 5.562655191705652,
+    "wps": 11.105691056910569,
+    "spw": 1.4062957540263543,
+    "words": 1366,
+    "sentences": 123,
+    "poly_pct": 6.36896046852123,
+    "long": []
+  },
+  "generated_at": "2026-12-25T16:48:56+00:00",
+  "words": 1598,
+  "platform": "telegraph",
+  "variant_of": "articles/csv-to-sql-converter/2026-12-22-convert-csv-to-sql-dialects-and-schema-design-guide",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "CSV To SQL Converter",
+        "url": "https://denwix.com/csv-to-sql-converter/"
+      },
+      {
+        "anchor": "CSV To SQL Converter",
+        "url": "https://denwix.com/csv-to-sql-converter/"
+      },
+      {
+        "anchor": "XML To CSV Converter",
+        "url": "https://denwix.com/xml-to-csv-converter/"
+      },
+      {
+        "anchor": "JSON to CSV Converter",
+        "url": "https://denwix.com/json-to-csv-converter/"
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "CSV to JSON Converter",
+        "url": "https://csv-to-json-converter/",
+        "reason": "not a Denwix URL"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "CSV To SQL Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "CSV To SQL Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "CSV To SQL Converter guide section on Denwix with the \"The CSV to SQL Converter in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "CSV To SQL Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
