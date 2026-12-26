@@ -77,6 +77,11 @@ Add every secret here: https://github.com/mediawizards/denwix-content-automation
 Ghost Admin → Settings → Integrations → **Add custom integration** `Denwix`. Copy **Admin API key** and
 **API URL**. Secrets: `GHOST_ADMIN_KEY`, `GHOST_ADMIN_URL`. Ghost copies use the dev.to post as canonical URL.
 
+## Misskey (5 minutes)
+1. Sign up at https://misskey.io, then Settings -> API -> Generate access token.
+2. Permissions: view account info, edit account info, compose or delete notes. Secret: `MISSKEY_TOKEN`.
+`misskey.yml` then shares 3 published articles a day (`publishing.misskey`).
+
 ## Archive.org (3 minutes)
 1. Log in and open https://archive.org/account/s3.php, then copy the two keys.
 2. Secrets: `IA_ACCESS_KEY` = access key, `IA_SECRET_KEY` = secret key.

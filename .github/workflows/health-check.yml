@@ -47,7 +47,7 @@ jobs:
             echo "No publisher run for 10 hours: starting one"; gh workflow run daily-publisher.yml || true
           fi
           # keep every workflow switched on (GitHub can disable schedules)
-          for w in daily-publisher.yml blog-pages.yml archive-org.yml; do gh workflow enable "$w" >/dev/null 2>&1 || true; done
+          for w in daily-publisher.yml blog-pages.yml archive-org.yml misskey.yml; do gh workflow enable "$w" >/dev/null 2>&1 || true; done
       - name: Self-repair run and alert
         if: steps.h.outputs.stale == 'true'
         env:

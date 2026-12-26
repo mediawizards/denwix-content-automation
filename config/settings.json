@@ -117,6 +117,21 @@
     "same_day_tool_similarity_threshold": 0.6
   },
   "publishing": {
+    "misskey": {
+      "enabled": true,
+      "instance": "https://misskey.io",
+      "per_day": 3,
+      "min_gap_hours": 4,
+      "skip_sites": ["devto"],
+      "sitemaps": {
+        "github": {"url": "https://mediawizards.github.io/denwix-content-automation/sitemap.xml", "match": "/posts/."},
+        "neocities": {"url": "https://denwix.neocities.org/sitemap.xml", "match": "/guides/."},
+        "surge": {"url": "https://denwix.surge.sh/sitemap.xml", "match": "/guides/."},
+        "firebase": {"url": "https://denwix.web.app/sitemap.xml", "match": "/guides/."},
+        "handbook": {"url": "https://denwix-handbook.denwix.workers.dev/sitemap.xml", "match": "/guides/."},
+        "gitbook": {"url": "https://media-wizards-agency.gitbook.io/denwix-explainers/sitemap-pages.xml", "match": "/denwix-explainers/[^/]+/."}
+      }
+    },
     "archive_org": {
       "enabled": true,
       "every_days": 3,
