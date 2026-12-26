@@ -68,5 +68,39 @@ def look():
             print(f"   {name}: {c} {n}")
 
 
+def drop(site_id, base):
+    sys.path.insert(0, ".")
+    from src.wix_site import build, pack
+    r = requests.post(f"{API}/headless-business-setup/v1/headless-business/{site_id}/drop", timeout=240,
+                      headers={"Authorization": KEY, "wix-account-id": ACC},
+                      files={"files": ("site.zip", pack(build(base)), "application/zip")})
+    print("upload:", r.status_code, "" if r.ok else re.sub(r"\s+", " ", r.text)[:400])
+    return (r.json() if r.ok else {}).get("siteUrl", "")
+
+
+def create():
+    """Once: make the site, upload the empty blog, print the id and address for data/wix/site.json."""
+    code, found = sites()
+    if code != 200 or found:
+        print("stopped: sites query", code, "existing sites:", [(s["id"], s.get("displayName"), s.get("viewUrl")) for s in found])
+        return
+    code, d = call("POST", "/headless-business-setup/v1/headless-business/provision",
+                   {"origin": "agent", "agent": "claude-code/cli/opus-5.6", "newMetasite": {"namingStrategy": {"metaSiteName": "Denwix Guides"}},
+                    "synchronousSteps": ["SET_METASITE_NAME", "CONFIGURE_HEADLESS_APP"]})
+    sid = d.get("metaSiteId")
+    print("provision:", code, "SITE_ID", sid)
+    if sid:
+        url = drop(sid, "https://example.wix-site-host.com/")
+        print("SITE_URL", url)
+        if url:
+            drop(sid, url)
+
+
+def deploy():
+    """Upload the site again, e.g. after a design change."""
+    site = json.load(open("data/wix/site.json", encoding="utf-8"))
+    print("SITE_URL", drop(site["id"], site["url"]))
+
+
 if __name__ == "__main__":
-    {"look": look}[sys.argv[1] if len(sys.argv) > 1 else "look"]()
+    {"look": look, "create": create, "deploy": deploy}[sys.argv[1] if len(sys.argv) > 1 else "look"]()

@@ -23,7 +23,7 @@ from .common import DATA_DIR, ROOT
 NAME = "Denwix Guides"
 TAGLINE = "Clear, step-by-step guides to free online tools"
 INTRO = ("Learn how to use each tool on Denwix.com, fix common problems and get a clean result the first time. "
-         "Every guide is short, tested and free to read.")
+         "Every guide is short and free to read.")
 HOME_TITLE = "Denwix Guides: How to Use Free Online Tools"
 HOME_DESC = "Short, step-by-step guides to free online tools for SEO, code, images, text and networks. Learn how each tool works and fix common problems fast."
 MAIN = "https://denwix.com/"
@@ -82,15 +82,16 @@ h1,h2,h3{color:var(--ink);line-height:1.22;letter-spacing:-.018em;text-wrap:bala
 .btn,.top nav .btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:9px}
 .btn:hover,.top nav .btn:hover{background:#0f47b0;color:#fff}
 .hero{background:var(--deep);color:#d5e0f4}.hero .w{padding-top:72px;padding-bottom:72px}
-.hero h1{color:#fff;font-size:clamp(34px,5vw,54px);margin:0 0 16px;max-width:17ch}
-.hero p{font-size:19px;margin:0;max-width:58ch}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}.nb{white-space:nowrap}
+.hero h1{color:#fff;font-size:clamp(34px,4.4vw,50px);margin:0 0 16px}
+.hero p{font-size:19px;margin:0;max-width:52ch}
+.new{color:#d5e0f4}.new .pic{border:0;margin-bottom:16px}.new h2{color:#fff;font-size:22px;margin:4px 0 6px}.new h2 a{color:inherit;text-decoration:none}.new h2 a:hover{text-decoration:underline}
+.new .tag{color:#a9c6ff}.new .meta{color:#b4c4e2}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
 .chips a{display:block;color:#fff;text-decoration:none;border:1px solid #4c6799;border-radius:99px;padding:7px 16px;font-size:15px}
 .chips a:hover{background:#fff;color:var(--ink);border-color:#fff}
-.sec{padding:56px 0 0}.sec>h2,.more h2{font-size:28px;margin:0 0 24px}
-.lead{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center}
-.lead h2{font-size:clamp(26px,3vw,36px);margin:10px 0 12px}.lead h2 a,.card h3 a{color:inherit;text-decoration:none}
-.lead h2 a:hover,.card h3 a:hover{color:var(--brand)}.lead p{margin:0 0 14px;font-size:18px}
+.sec{padding-top:56px}.sec>h2,.more h2{font-size:28px;margin:0 0 24px}
+.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{color:var(--brand)}
 .pic{border-radius:14px;overflow:hidden;border:1px solid var(--line);display:block;background:var(--soft)}
 .pic img{width:100%;aspect-ratio:1200/630;object-fit:cover}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 28px}
@@ -98,9 +99,9 @@ h1,h2,h3{color:var(--ink);line-height:1.22;letter-spacing:-.018em;text-wrap:bala
 .tag{font-size:14px;font-weight:600;color:var(--brand);text-decoration:none}.tag:hover{text-decoration:underline}
 .meta{color:var(--muted);font-size:15px}
 .crumb{font-size:15px;color:var(--muted);padding:28px 0 0}.crumb a{color:var(--muted)}
-.head{max-width:820px;padding:16px 0 28px}.head h1{font-size:clamp(31px,4.4vw,46px);margin:0 0 14px}
+.head{max-width:820px;padding:16px 0 24px}.head h1{font-size:clamp(31px,4.4vw,46px);margin:0 0 14px}
 .head .sub{font-size:20px;line-height:1.55;margin:0 0 16px}
-.body{display:grid;grid-template-columns:minmax(0,720px) 280px;gap:64px;justify-content:space-between;padding-top:36px}
+.body{display:grid;grid-template-columns:minmax(0,720px) 280px;gap:64px;justify-content:space-between;padding-top:4px}
 .toc{position:sticky;top:96px;font-size:15px;line-height:1.45}.toc b{color:var(--ink);display:block;margin-bottom:10px}
 .toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
 .toc a{display:block;color:var(--muted);text-decoration:none;padding:6px 0 6px 16px}.toc a:hover{color:var(--brand)}
@@ -126,7 +127,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-betwee
 footer p{margin:8px 0 0;max-width:46ch}footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px}
 footer li a{color:var(--text);display:inline-block;padding:6px 0}
 @media(max-width:960px){.body{grid-template-columns:minmax(0,1fr);gap:32px}.toc{position:static;order:-1;background:var(--soft);border-radius:12px;padding:20px 24px}
-.toc ol{border:0}.toc a{padding-left:0}.grid{grid-template-columns:repeat(2,1fr)}.lead{grid-template-columns:1fr;gap:24px}}
+.toc ol{border:0}.toc a{padding-left:0}.grid{grid-template-columns:repeat(2,1fr)}.hero .w{grid-template-columns:1fr;gap:40px}}
 @media(max-width:640px){.w{padding:0 18px}.grid{grid-template-columns:1fr}.hero .w{padding-top:48px;padding-bottom:48px}.top .w{gap:8px;min-height:60px}
 .top nav a:not(.btn){display:none}.sec{padding-top:44px}.art h2{font-size:25px}.key,.cta{padding:22px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -369,12 +370,13 @@ def build(base: str, posts: list[dict] | None = None) -> dict[str, bytes]:
 
     # home
     chips = "".join(f'<li><a href="/topic-{c[0]}.html">{esc(c[1])}</a></li>' for c in used)
-    body = f'<section class="hero"><div class="w"><h1>{esc(TAGLINE)}</h1><p>{esc(INTRO)}</p>{f"<ul class=chips>{chips}</ul>" if chips else ""}</div></section>'
+    new = ""
     if posts:
         p = posts[0]
-        body += (f'<section class="w sec"><div class="lead"><a class="pic" href="/{p["path"]}" tabindex="-1" aria-hidden="true"><img src="{esc(p["img"])}" width="1200" height="630" alt="" fetchpriority="high"></a>'
-                 f'<div><a class="tag" href="/topic-{p["cat"][0]}.html">{esc(p["cat"][1])}</a><h2><a href="/{p["path"]}">{esc(p["title"])}</a></h2>'
-                 f'<p>{esc(p["description"])}</p>{meta(p)}</div></div></section>')
+        new = (f'<article class="new"><a class="pic" href="/{p["path"]}" tabindex="-1" aria-hidden="true"><img src="{esc(p["img"])}" width="1200" height="630" alt="" fetchpriority="high"></a>'
+               f'<a class="tag" href="/topic-{p["cat"][0]}.html">{esc(p["cat"][1])}</a><h2><a href="/{p["path"]}">{esc(p["title"])}</a></h2>{meta(p)}</article>')
+    h1 = esc(TAGLINE).replace("step-by-step", '<span class="nb">step-by-step</span>')
+    body = (f'<section class="hero"><div class="w"><div><h1>{h1}</h1><p>{esc(INTRO)}</p>{f"<ul class=chips>{chips}</ul>" if chips else ""}</div>{new}</div></section>')
     if posts[1:]:
         body += f'<section class="w sec"><h2>Latest guides</h2><div class="grid">{"".join(card(p) for p in posts[1:])}</div></section>'
     ld = [org, site, {"@type": "Blog", "@id": base + "#blog", "url": base, "name": NAME, "description": HOME_DESC, "publisher": {"@id": org["@id"]},
@@ -401,8 +403,9 @@ def build(base: str, posts: list[dict] | None = None) -> dict[str, bytes]:
             ld.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]})
         body = (f'<article class="w"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Guides</a> / <a href="/topic-{cat[0]}.html">{esc(cat[1])}</a></nav>'
                 f'<header class="head"><h1>{esc(p["title"])}</h1>{sub}{meta(p)}</header>'
-                f'<div class="pic"><img src="{esc(p["img"])}" width="1200" height="630" alt="{esc((p["title"] + ": cover with the " + p["tool"] + " screen")[:125])}" fetchpriority="high"></div>'
-                f'<div class="body"><div class="art">{p["html"]}<section class="cta"><h2>Try it now</h2><p>The {esc(p["tool"])} is free and works in your browser.</p>'
+                f'<div class="body"><div class="art">'
+                f'<div class="pic" style="margin-bottom:32px"><img src="{esc(p["img"])}" width="1200" height="630" alt="{esc((p["title"] + ": cover with the " + p["tool"] + " screen")[:125])}" fetchpriority="high"></div>'
+                f'{p["html"]}<section class="cta"><h2>Try it now</h2><p>The {esc(p["tool"])} is free and works in your browser.</p>'
                 f'<a class="btn" href="{esc(p["tool_url"])}">Open the {esc(p["tool"])}</a></section></div>'
                 f'<nav class="toc" aria-label="On this page"><b>On this page</b><ol>{toc}</ol></nav></div>'
                 + (f'<section class="more"><h2>Keep reading</h2><div class="grid">{"".join(card(x) for x in rel)}</div></section>' if rel else "") + "</article>")
