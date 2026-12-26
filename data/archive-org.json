@@ -1,4 +1,13 @@
 {
-  "items": {},
+  "items": {
+    "text-to-speech": {
+      "identifier": "denwix-text-to-speech-tutorial",
+      "page": "https://archive.org/details/denwix-text-to-speech-tutorial",
+      "links_to": "https://denwix.com/text-to-speech/",
+      "title": "The Text to Speech Tool in Action",
+      "uploaded_at": "2026-12-26T16:44:54+00:00",
+      "status": "live"
+    }
+  },
   "no_video": {}
 }
