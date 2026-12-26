@@ -1,0 +1,6 @@
+2026-12-26T12:33:50Z INFO    [main] Run started (dry_run=False) log=run-20261226-123350.log
+2026-12-26T12:33:50Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T12:33:50Z ERROR   [main] Could not update https://dev.to/denwix/how-to-convert-avif-to-jpg-for-upload-forms-denwix-2jom: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T12:33:50Z ERROR   [main] Could not update https://dev.to/denwix/how-to-fit-the-ip-address-converter-into-your-network-troubleshooting-workflow-362b: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T12:33:50Z INFO    [main] Platform articles waiting: 106, this run writes up to 6
+2026-12-26T12:33:51Z INFO    [main] === Own telegraph article for IP Address Converter | angle: common mistakes and how to avoid them

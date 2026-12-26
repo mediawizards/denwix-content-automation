@@ -1,0 +1,21 @@
+2026-12-26T11:36:37Z INFO    [main] Run started (dry_run=False) log=run-20261226-113637.log
+2026-12-26T11:36:54Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-26T11:36:54Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-26T11:36:54Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T11:36:54Z ERROR   [main] Could not update https://dev.to/denwix/how-to-convert-avif-to-jpg-for-upload-forms-denwix-2jom: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T11:36:54Z ERROR   [main] Could not update https://dev.to/denwix/how-to-fit-the-ip-address-converter-into-your-network-troubleshooting-workflow-362b: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T11:36:54Z INFO    [main] Platform articles waiting: 106, this run writes up to 6
+2026-12-26T11:36:54Z INFO    [main] === Own telegraph article for IP Address Converter | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-26T11:39:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T11:39:17Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.32%, 5 uses); readability: Flesch Reading Ease 45 (Hard), needs 60+; 19% of words have 3+ syllables; readability: 7 sentences run past 25 words (max 3)
+2026-12-26T11:45:04Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-26T11:48:31Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-26T11:48:31Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.45%, 6 uses); readability: Flesch Reading Ease 42 (Hard), needs 60+; 21% of words have 3+ syllables
+2026-12-26T11:49:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T11:49:44Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 5 uses); readability: Flesch Reading Ease 48 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-26T11:49:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-26T11:52:40Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-26T11:52:40Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-26T11:52:40Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 48 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-26T11:58:20Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T11:58:20Z WARNING [main] Draft 'IP Address Converter Guide for Web Developers' too similar to '2026-12-26-how-to-convert-ip-address-formats-without-common-errors (a long passage repeated word for word)' (attempt 1)
