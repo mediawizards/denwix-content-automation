@@ -1,0 +1,84 @@
+{
+  "title": "IP Address Converter Troubleshooting Guide",
+  "subtitle": "Fix common errors when converting IPv4 and IPv6 addresses to decimal, hex, or binary formats.",
+  "description": "Troubleshoot IP Address Converter issues. Fix conversion errors for IPv4, IPv6, decimal, and hex formats quickly with this practical guide.",
+  "tags": [
+    "IP Address Converter",
+    "Network Troubleshooting",
+    "IPv4 Conversion",
+    "IPv6 Formats",
+    "Decimal IP"
+  ],
+  "tool": "IP Address Converter",
+  "tool_url": "https://denwix.com/ip-address-converter/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "IP Address Converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "IP Address Converter",
+    "density": 0.54,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 72.02986181661646,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.830821925670829,
+    "fog": 7.912021810876741,
+    "smog": 8.766839787631518,
+    "ari": 5.92449095996556,
+    "wps": 10.539130434782608,
+    "spw": 1.466996699669967,
+    "words": 1212,
+    "sentences": 115,
+    "poly_pct": 9.24092409240924,
+    "long": []
+  },
+  "generated_at": "2026-12-26T13:53:05+00:00",
+  "words": 1423,
+  "platform": "wix",
+  "variant_of": "articles/ip-address-converter/2026-12-26-how-to-fit-the-ip-address-converter-into-your-network",
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "IP Address Converter",
+        "url": "https://denwix.com/ip-address-converter/"
+      },
+      {
+        "anchor": "What Is My IP Address",
+        "url": "https://denwix.com/what-is-my-ip/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "IP Address Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "IP Address Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "IP Address Converter guide section on Denwix with the \"How the IP Address Converter Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "IP Address Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
