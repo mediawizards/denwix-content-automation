@@ -99,5 +99,45 @@
       "file": "full-page.png",
       "alt": "AVIF to JPG Converter on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "Yoast SEO: density 0.19% after screenshots were added"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 61",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'convert AVIF to JPG': density 0.19%, 3 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.002,
+      "closest": "2026-12-14-convert-webp-to-jpg-for-business-use-a-plain-english-guide",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.002
+    },
+    "yoast": {
+      "ok": false,
+      "focus_keyphrase": "convert AVIF to JPG",
+      "density": 0.19,
+      "uses": 3,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": false,
+        "meta_length_ok": true
+      },
+      "gaps": [
+        "density_ok"
+      ],
+      "warnings": []
+    }
+  }
 }

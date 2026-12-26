@@ -80,5 +80,45 @@
       "file": "full-page.png",
       "alt": "IP Address Converter on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "title is 78 characters (Yoast prefers 60 or fewer)"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 60",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'IP address converter': density 0.95%, 10 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.001,
+      "closest": "2026-12-22-understanding-area-conversion-and-how-denwixs-area",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "IP address converter",
+      "density": 0.95,
+      "uses": 10,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": [
+        "title is 78 characters (Yoast prefers 60 or fewer)"
+      ]
+    }
+  }
 }
