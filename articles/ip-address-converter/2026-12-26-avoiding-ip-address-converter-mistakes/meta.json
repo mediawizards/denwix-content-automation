@@ -76,5 +76,41 @@
       "file": "full-page.png",
       "alt": "IP Address Converter on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 73",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'IP address converter': density 0.89%, 12 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.008,
+      "closest": "2026-12-26-ip-address-converter-understand-the-math-and-formats",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.001
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "IP address converter",
+      "density": 0.89,
+      "uses": 12,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
