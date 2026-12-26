@@ -1,0 +1,66 @@
+2026-12-26T13:13:37Z INFO    [main] Run started (dry_run=False) log=run-20261226-131337.log
+2026-12-26T13:13:53Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-26T13:13:53Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-26T13:13:53Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T13:13:53Z ERROR   [main] Could not update https://dev.to/denwix/how-to-convert-avif-to-jpg-for-upload-forms-denwix-2jom: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T13:13:53Z ERROR   [main] Could not update https://dev.to/denwix/how-to-fit-the-ip-address-converter-into-your-network-troubleshooting-workflow-362b: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T13:13:53Z INFO    [main] Platform articles waiting: 21, this run writes up to 1
+2026-12-26T13:13:54Z INFO    [main] === Own wix article for IP Address Converter | angle: troubleshooting guide for typical problems
+2026-12-26T13:13:54Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-26T13:14:07Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-26T13:14:30Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-26T13:17:02Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T13:17:02Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 42 (Hard), needs 60+; 22% of words have 3+ syllables
+2026-12-26T13:17:04Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-26T13:17:18Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-26T13:17:39Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-26T13:19:05Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-26T13:20:11Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-26T13:20:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 40s
+2026-12-26T13:21:16Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-26T13:25:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T13:25:44Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses); readability: Flesch Reading Ease 45 (Hard), needs 60+; 19% of words have 3+ syllables
+2026-12-26T13:30:06Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T13:30:06Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-26T13:35:00Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-26T13:38:52Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-26T13:38:52Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-26T13:38:52Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2026-12-26T13:38:54Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-26T13:39:07Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-26T13:40:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-26T13:40:55Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-26T13:41:01Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-26T13:41:15Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-26T13:45:04Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-26T13:45:05Z WARNING [main] Draft 'Fix IP Format Errors: How to Convert IP Address Forms' too similar to '2026-12-26-how-to-convert-ip-address-formats-without-common-errors (a long passage repeated word for word)' (attempt 1)
+2026-12-26T13:45:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-26T13:45:16Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-26T13:48:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T13:48:23Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.22%, 3 uses); readability: Flesch Reading Ease 42 (Hard), needs 60+; 20% of words have 3+ syllables
+2026-12-26T13:48:25Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-26T13:51:11Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-26T13:51:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-26T13:52:16Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-26T13:52:16Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY_5); switching to Groq
+2026-12-26T13:52:16Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-26T13:52:16Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-26T13:52:20Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-26T13:52:20Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.32%, 4 uses); no markdown table section
+2026-12-26T13:52:34Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-26T13:52:34Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.3%, 4 uses)
+2026-12-26T13:52:59Z INFO    [groq] Groq qwen/qwen3.8-27b answered
+2026-12-26T13:52:59Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.47%, 6 uses)
+2026-12-26T13:52:59Z WARNING [groq] Groq qwen/qwen3.8-27b failed (qwen/qwen3.8-27b: 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01ma7y2xbrefjvrq35jww0btmt` service tier `on_dema); next model
+2026-12-26T13:53:02Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-26T13:53:02Z INFO    [gemini] Yoast fix pass 2 worked
+2026-12-26T13:53:05Z INFO    [cover] Cover image saved (49 KB)
+2026-12-26T13:53:12Z WARNING [common] Corrupt JSON in /home/runner/work/denwix-content-automation/denwix-content-automation/data/tools.json; restored the copy from 1 commits back
+2026-12-26T13:53:13Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-26T13:53:16Z WARNING [main] git commit failed: error: Committing is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+2026-12-26T13:53:16Z INFO    [main] Own article on wix: https://headless-slfunsakgoo-subhanidaniyal02-1410.wix-site-host.com/ip-address-converter-troubleshooting-guide.html
+2026-12-26T13:53:36Z INFO    [scheduler] Articles to create this run: 0
+2026-12-26T13:53:36Z INFO    [main] Nothing to do this run
