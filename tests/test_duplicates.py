@@ -63,6 +63,7 @@ def test_pick_avoids_used_angle(settings):
 
 
 def test_daily_target_in_range_and_stable(settings):
+    settings["articles"].update(per_day_min=2, per_day_max=3)
     from datetime import date
 
     for day in range(1, 29):

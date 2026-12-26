@@ -167,3 +167,42 @@ def test_other_platforms_go_on_without_devto(settings, tmp_path, monkeypatch):
     m.cross_post_recent(settings, {"articles": entries}, tools_db, Links(), Detector(), lambda w=Writer(): w)
     assert len(full.posts) == 1 and len(link.posts) == 1
     assert link.posts[0]["link"] == "https://denwix.com/good/" and "dev.to" not in link.posts[0]["markdown"]
+
+
+def test_sites_rest_between_articles(settings):
+    from datetime import date
+
+    from src.scheduler import rested
+
+    settings["publishing"]["syndication"]["pace_days"] = {"articles": 3, "social": 2}
+    history = {"articles": [{"syndication": {"telegraph": {"status": "published", "at": "2026-12-20T08:00:00+00:00"},
+                                             "mastodon": {"status": "published", "at": "2026-12-20T08:00:00+00:00"}}},
+                            {"syndication": {"telegraph": {"status": "check_failed", "at": "2026-12-22T08:00:00+00:00"}}}]}
+    full, link, new = Platform(), Platform(), Platform()
+    link.name, link.full_article, new.name = "mastodon", False, "wix"
+    assert not rested(settings, history, full, date(2026, 12, 22)) and rested(settings, history, full, date(2026, 12, 23))
+    assert not rested(settings, history, link, date(2026, 12, 21)) and rested(settings, history, link, date(2026, 12, 22))
+    assert rested(settings, history, new, date(2026, 12, 20))
+
+
+def test_only_one_article_per_site_and_run(settings, tmp_path, monkeypatch):
+    arts, url = tmp_path / "articles", "https://denwix.com/t/"
+    entries = []
+    for i in range(3):
+        src = arts / f"t{i}" / "2026-12-13-x"
+        src.mkdir(parents=True)
+        (src / "article.md").write_text("---\nt: x\n---\n# T\n\n*S*\n\nOriginal text here.\n", encoding="utf-8")
+        (src / "meta.json").write_text(json.dumps({"title": "T", "tool": "T", "tool_url": url, "screenshots": []}), encoding="utf-8")
+        entries.append({"id": str(i), "status": "published", "path": f"articles/t{i}/2026-12-13-x", "angle": "a", "tool_url": url,
+                        "created_at": m.utc_now_iso(), "published_at": m.utc_now_iso()})
+    monkeypatch.setattr(m, "ARTICLES_DIR", arts)
+    monkeypatch.setattr(m, "TOOLS_PATH", tmp_path / "tools.json")
+    monkeypatch.setattr(m.time, "sleep", lambda s: None)
+    monkeypatch.setattr(m, "variant_budget", lambda *a: 9)
+    full, link = Platform(), Platform()
+    link.name, link.full_article = "mastodon", False
+    monkeypatch.setattr("src.syndication.enabled_platforms", lambda settings: [full, link])
+    history, db = {"articles": entries}, {"tools": {url: {"name": "T", "url": url, "summary": "s"}}}
+    for _ in range(2):
+        m.cross_post_recent(settings, history, db, Links(), Detector(), lambda w=Writer(): w)
+    assert len(full.posts) == 1 and len(link.posts) == 1

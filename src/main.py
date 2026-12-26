@@ -19,6 +19,7 @@ import subprocess
 import sys
 import time
 import uuid
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -36,7 +37,7 @@ from .readability_check import score as readability_score
 from .medium_publisher import PublishResult
 from .medium_publisher import MediumPublisher
 from .scanner import DenwixScanner, Fetcher
-from .scheduler import plan
+from .scheduler import last_post_day, plan, rested
 
 log = logging.getLogger("main")
 
@@ -424,7 +425,8 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
             image_url = image_dir_url(settings, article_dir) if dev.get("images") else ""
             cover = f"{image_url}/screenshots/{COVER_NAME}" if image_url and (article_dir / "screenshots" / COVER_NAME).exists() else ""
             body = prepare_body(article_body_from_file(article_dir), image_url)
-            syndicate(entry, build_post(meta, body, dev_url, image_url, None, cover), link_only)
+            due = [p for p in link_only if rested(settings, history, p, now.date())]
+            syndicate(entry, build_post(meta, body, dev_url, image_url, None, cover), due)
         if not full or not variants or tools_db is None or get_writer is None:
             continue
         for platform in full:
@@ -437,12 +439,17 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
         for name in list(pending):
             if pending[name]:
                 jobs.append(pending[name].pop(0))
+    # Few posts per site (accounts that post daily get closed as spam): a site rests pace_days after each article,
+    # and the one that has waited longest goes first.
+    tz = now.tzinfo
+    jobs = [j for j in jobs if rested(settings, history, j[2], now.date())]
+    jobs.sort(key=lambda j: last_post_day(history, j[2].name, tz) or date.min)
     if jobs:
         log.info("Platform articles waiting: %d, this run writes up to %d", len(jobs), budget)
     for entry, meta, platform in jobs:
         if budget <= 0:
             return
-        if not getattr(platform, "can_post_today", lambda: True)():
+        if not getattr(platform, "can_post_today", lambda: True)() or not rested(settings, history, platform, now.date()):
             continue  # daily limit of that platform reached: waits for tomorrow, costs no Gemini quota
         budget -= 1
         done = entry.setdefault("syndication", {})

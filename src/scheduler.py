@@ -17,6 +17,24 @@ def daily_target(settings: dict, today: date) -> int:
     return random.Random(f"denwix-{today.isoformat()}").randint(min(lo, hi), max(lo, hi))
 
 
+def last_post_day(history: dict, platform: str, tz) -> date | None:
+    """The day the last article went live on a platform."""
+    days = [parse_iso(rec.get("at") or e.get("published_at") or e.get("created_at"))
+            for e in history.get("articles", [])
+            if (rec := (e.get("syndication") or {}).get(platform) or {}).get("status") == "published"]
+    return max((d.astimezone(tz).date() for d in days if d), default=None)
+
+
+def rested(settings: dict, history: dict, platform, today: date) -> bool:
+    """True when the platform's pause since its last article is over (publishing.syndication.pace_days)."""
+    from zoneinfo import ZoneInfo
+
+    pace = settings["publishing"].get("syndication", {}).get("pace_days", {})
+    gap = int(pace.get("articles" if platform.full_article else "social", 0))
+    last = last_post_day(history, platform.name, ZoneInfo(settings["schedule"].get("timezone", "UTC")))
+    return last is None or (today - last).days >= gap
+
+
 def done_today(settings: dict, history: dict, today: date) -> int:
     from zoneinfo import ZoneInfo
 

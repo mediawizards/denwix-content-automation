@@ -11,6 +11,7 @@ import logging
 import re
 
 from .common import local_now, utc_now_iso
+from .scheduler import last_post_day
 from .syndication import Mastodon, clip, first_sentence
 
 log = logging.getLogger("promo")
@@ -107,6 +108,9 @@ def post_daily_promo(settings: dict, tools_db: dict, history: dict, get_writer=N
                 posted["copy"] = "gemini"
                 log.info("Daily tool post improved: %s", posted.get("post_url"))
         return
+    last = last_post_day(history, "mastodon", local_now(settings).tzinfo)
+    if last and last.isoformat() == today:
+        return  # one Mastodon post a day: today's was the article
     tries = sum(1 for p in mine if p.get("status") == "waiting")
     tool = pick_tool(tools_db, history, settings)
     if tool is None:

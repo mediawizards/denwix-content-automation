@@ -30,13 +30,12 @@ jobs:
           now = dt.datetime.now(dt.timezone.utc)
           last = None
           for e in h.get("articles", []):
-              d = (e.get("destinations") or {}).get("devto") or {}
-              if e.get("status") == "published" and d.get("url") and e.get("published_at"):
+              if e.get("status") == "published" and e.get("published_at"):  # on any platform
                   t = dt.datetime.fromisoformat(e["published_at"].replace("Z", "+00:00"))
                   last = max(last, t) if last else t
           hours = int((now - last).total_seconds() // 3600) if last else 9999
           print(f"hours={hours}")
-          print(f"stale={'true' if hours >= 30 else 'false'}")
+          print(f"stale={'true' if hours >= 54 else 'false'}")
           PY
       - name: Restart a missed schedule
         # GitHub sometimes skips a cron; if no publisher run started in 10 hours, start one now.
@@ -57,7 +56,7 @@ jobs:
         run: |
           gh workflow run daily-publisher.yml -f dry_run=false || true
           n=$(gh issue list --state open --label autopilot --json number --jq '.[0].number' 2>/dev/null || true)
-          body="No dev.to article was published in the last ${HOURS} hours. A self-repair run was started. Open the latest 'Daily Denwix publisher' run in the Actions tab to see the reason (for example an expired API key or Gemini quota)."
+          body="No article was published on any platform in the last ${HOURS} hours. A self-repair run was started. Open the latest 'Daily Denwix publisher' run in the Actions tab to see the reason (for example an expired API key or Gemini quota)."
           if [ -n "$n" ]; then gh issue comment "$n" --body "$body"; else
             gh label create autopilot --color B60205 --force >/dev/null 2>&1 || true
             gh issue create --title "Autopilot: nothing published for ${HOURS} hours" --label autopilot --body "$body"; fi

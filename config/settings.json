@@ -39,8 +39,8 @@
     ]
   },
   "articles": {
-    "per_day_min": 2,
-    "per_day_max": 3,
+    "per_day_min": 1,
+    "per_day_max": 1,
     "min_words": 1200,
     "max_words": 1800,
     "language": "English",
@@ -142,7 +142,9 @@
     "syndication": {
       "disabled": ["paragraph", "hashnode"],
       "disabled_note": "paragraph: free plan returns 403 on publish (needs paid Launch plan). hashnode: API answers 'Publication does not have an active Pro plan' and gql.hashnode.com returns non-JSON.",
-      "max_new_articles_per_run": "auto",
+      "pace_days": {"articles": 3, "social": 2},
+      "pace_note": "Owner 2026-12-26 (after dev.to closed the account): each site gets one article every 3 days, Mastodon/Bluesky one article link every 2 days. Higher = slower.",
+      "max_new_articles_per_run": 1,
       "budget_note": "auto = (keys x gemini.requests_per_key_per_day / requests_per_article - dev.to articles) / schedule.runs_per_day, capped at what the platforms need. A number fixes it.",
       "zyvop_status": "PUBLISHED",
       "zyvop_note": "Owner 2026-12-19: publish live. Max 1 public post a day (owner 2026-12-19, ZyVOP.per_day; ZyVOP allows 10 but 3/day got posts hidden from discovery). DRAFT = saved on zyvop.com for the owner to publish. PUBLISHED = goes live at once with ai_disclosure ai_generated + ai_review_confirmed true (ZyVOP docs: confirms human review).",
