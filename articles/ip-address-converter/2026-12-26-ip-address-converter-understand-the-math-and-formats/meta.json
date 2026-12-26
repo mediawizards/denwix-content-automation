@@ -1,0 +1,81 @@
+{
+  "title": "IP Address Converter: Understand the Math and Formats",
+  "subtitle": "Learn how IP addresses work under the hood and use a free tool to switch between formats instantly.",
+  "description": "Use a free IP address converter to switch IPv4 and IPv6 between decimal, hex, and binary. Learn the concept and see practical examples.",
+  "tags": [
+    "IP address",
+    "networking",
+    "IP converter",
+    "IPv4 math",
+    "subnetting"
+  ],
+  "tool": "IP Address Converter",
+  "tool_url": "https://denwix.com/ip-address-converter/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "IP address converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "IP address converter",
+    "density": 0.68,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 71.23073137214986,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.707425692182415,
+    "fog": 8.495480456026058,
+    "smog": 9.167306616258259,
+    "ari": 4.956932003257332,
+    "wps": 9.59375,
+    "spw": 1.487785016286645,
+    "words": 1228,
+    "sentences": 128,
+    "poly_pct": 11.644951140065146,
+    "long": []
+  },
+  "generated_at": "2026-12-26T05:38:08+00:00",
+  "words": 1401,
+  "platform": "wordpress",
+  "variant_of": "articles/ip-address-converter/2026-12-26-how-to-fit-the-ip-address-converter-into-your-network",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "IP Address Converter",
+        "url": "https://denwix.com/ip-address-converter/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "IP Address Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "IP Address Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "IP Address Converter guide section on Denwix with the \"How the IP Address Converter Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "IP Address Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
