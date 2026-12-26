@@ -1,0 +1,21 @@
+2026-12-26T09:05:33Z INFO    [main] Run started (dry_run=False) log=run-20261226-090533.log
+2026-12-26T09:05:50Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-26T09:08:07Z INFO    [scanner] Scan done: 69 pages fetched, 178 tools, 54 site articles
+2026-12-26T09:08:08Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T09:08:08Z ERROR   [main] Could not update https://dev.to/denwix/how-to-convert-avif-to-jpg-for-upload-forms-denwix-2jom: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T09:08:08Z ERROR   [main] Could not update https://dev.to/denwix/how-to-fit-the-ip-address-converter-into-your-network-troubleshooting-workflow-362b: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-26T09:08:08Z INFO    [main] Platform articles waiting: 21, this run writes up to 1
+2026-12-26T09:08:08Z INFO    [main] === Own mataroa article for IP Address Converter | angle: quick checklist for getting good results
+2026-12-26T09:08:10Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-26T09:08:29Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-26T09:11:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-26T09:11:17Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.38%, 5 uses); readability: Flesch Reading Ease 48 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-26T09:11:22Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-26T09:13:29Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-26T09:13:29Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-26T09:15:38Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-26T09:15:41Z INFO    [cover] Cover image saved (52 KB)
+2026-12-26T09:15:49Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-26T09:15:56Z INFO    [main] Own article on mataroa: https://denwix.mataroa.blog/blog/ip-address-converter-checklist-clean-results-every-time/
+2026-12-26T09:16:16Z INFO    [scheduler] Articles to create this run: 0
+2026-12-26T09:16:16Z INFO    [main] Nothing to do this run
