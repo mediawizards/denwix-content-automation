@@ -9,6 +9,7 @@ from .duplicate_detector import tokens
 
 log = logging.getLogger("backlinks")
 
+CODE_RE = re.compile(r"(```.*?```|`[^`\n]+`)", re.S)
 LINK_RE = re.compile(r"(?<!!)\[([^\]\n]+)\]\(\s*<?([^)\s>]+)>?(?:\s+\"[^\"]*\")?\s*\)")
 
 
@@ -93,17 +94,26 @@ class BacklinkManager:
             report["kept"].append({"anchor": anchor, "url": url})
             return f"[{anchor}]({url})"
 
-        result = LINK_RE.sub(repl, markdown)
+        def outside_code(fn, text: str) -> str:
+            """Example addresses inside `code` are part of the explanation: they are never links and stay as written."""
+            return "".join(part if i % 2 else fn(part) for i, part in enumerate(CODE_RE.split(text)))
+
+        markdown = outside_code(lambda t: re.sub(r"\[\[([^\[\]\n]+)\]\]\(", r"[\1](", t), markdown)  # [[name]](url) -> [name](url)
+        result = outside_code(lambda t: LINK_RE.sub(repl, t), markdown)
         if counts.get(primary_url, 0) == 0:
             if not self.verifier.verify(primary_url):
                 raise ValueError(f"Primary tool URL is not reachable: {primary_url}")
             sentence = f"You can try the [{primary['name']}]({primary_url}) for free on Denwix."
             result = self._append_to_conclusion(result, sentence)
             report["kept"].append({"anchor": primary["name"], "url": primary_url, "inserted": True})
-        stray = [u for u in re.findall(r"(?<![(<\[])https?://[^\s)>\]]+", result) if urlparse(u).netloc.lower() != self.host]
-        for url in stray:
-            result = result.replace(url, "")
-            report["removed"].append({"anchor": "", "url": url, "reason": "bare non-Denwix URL"})
+
+        def drop_stray(m: re.Match) -> str:
+            if urlparse(m.group(0)).netloc.lower() == self.host:
+                return m.group(0)
+            report["removed"].append({"anchor": "", "url": m.group(0), "reason": "bare non-Denwix URL"})
+            return ""
+
+        result = outside_code(lambda t: re.sub(r"(?<![(<\[])https?://[^\s)>\]]+", drop_stray, t), result)
         for item in report["removed"]:
             log.info("Removed link %s (%s)", item["url"], item["reason"])
         return result, report

@@ -77,3 +77,21 @@ def test_link_verifier_uses_http_status(fake_fetcher_cls, fake_response_cls):
     assert not v.verify(B + "redir/")
     v.verify(B + "ok/")
     assert f.requested.count(B + "ok/") == 1  # cached
+
+
+def test_example_urls_in_code_stay_and_double_brackets_are_cleaned():
+    from src.backlink_manager import BacklinkManager
+
+    class Ok:
+        @staticmethod
+        def verify(url):
+            return True
+
+    url = "https://denwix.com/www-redirect-generator/"
+    m = BacklinkManager({"site": {"base_url": "https://denwix.com/"}, "articles": {}}, {"tools": {url: {}}}, Ok())
+    text = (f"Open the [[Generator]]({url}). A browser asks for `http://www.example.com` or `https://example.com`.\n\n"
+            "```\nreturn 301 https://example.com$request_uri;\n```\n\nSee https://other.test/x now.\n")
+    out, rep = m.process(text, {"name": "Generator", "url": url})
+    assert f"[Generator]({url})" in out and "[[" not in out
+    assert "`http://www.example.com`" in out and "https://example.com$request_uri;" in out
+    assert "other.test" not in out and len(rep["removed"]) == 1

@@ -322,7 +322,7 @@ def test_zyvop_three_public_posts_a_day(monkeypatch, tmp_path):
     monkeypatch.setattr(sy.ZyVOP, "log_path", staticmethod(lambda: tmp_path / "z.json"))
     ok = {"success": True, "data": {"id": "z1", "url": "https://zyvop.com/u/a"}}
     p = sy.ZyVOP(Session([FakeResponse(200, json_data=ok)] * 3))
-    p.status = "PUBLISHED"
+    p.per_day = 3; p.status = "PUBLISHED"
     for _ in range(3):
         assert p.can_post_today() and p.publish(post()).success
     assert not p.can_post_today()

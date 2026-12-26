@@ -598,6 +598,78 @@ class Mataroa(Platform):
         return PublishResult(True, "published", url=d.get("url"), post_id=str(d.get("slug") or post_id))
 
 
+# ---------------------------------------------------------------- Wix (own blog on Wix hosting)
+WIX_API = "https://www.wixapis.com"
+
+
+class Wix(Platform):
+    """Denwix Guides: our own pages (src/wix_site.py) on a Wix headless site. Posts live in data/wix/posts; every
+    publish rebuilds the whole site and uploads it as one ZIP (Wix replaces all files on each upload)."""
+    name, needs = "wix", ("WIX_API_KEY",)
+    min_ease = 60   # owner 2026-12-26: readability 60 or more, else the article is not posted
+    per_day = 1
+    start_posts = 4  # a new blog fills up to this many guides first, then per_day applies
+
+    @staticmethod
+    def store():
+        from .wix_site import STORE
+        (STORE / "posts").mkdir(parents=True, exist_ok=True)
+        return STORE
+
+    def available(self) -> bool:
+        return super().available() and (self.store() / "site.json").exists()
+
+    def can_post_today(self) -> bool:
+        dates = [json.loads(f.read_text(encoding="utf-8"))["date"] for f in (self.store() / "posts").glob("*.json")]
+        today = datetime.now(timezone.utc).date().isoformat()
+        return len(dates) < self.start_posts or sum(d.startswith(today) for d in dates) < self.per_day
+
+    @staticmethod
+    def account_id() -> str:
+        """The key is IST.<jwt>; the jwt payload names the account."""
+        for part in env("WIX_API_KEY").split("."):
+            try:
+                d = json.loads(base64.urlsafe_b64decode(part + "=" * (-len(part) % 4)))
+                d = json.loads(d["data"]) if isinstance(d.get("data"), str) else d
+            except (ValueError, AttributeError):
+                continue
+            if (d.get("tenant") or {}).get("type") == "account":
+                return d["tenant"]["id"]
+        return ""
+
+    def headers(self) -> dict:
+        return {"Authorization": env("WIX_API_KEY"), "wix-account-id": self.account_id(), **UA}
+
+    def deploy(self) -> requests.Response:
+        from .wix_site import build, pack
+        site = json.loads((self.store() / "site.json").read_text(encoding="utf-8"))
+        return self.s.post(f"{WIX_API}/headless-business-setup/v1/headless-business/{site['id']}/drop", timeout=240,
+                           headers=self.headers(), files={"files": ("site.zip", pack(build(site["url"])), "application/zip")})
+
+    def publish(self, post: dict) -> PublishResult:
+        from .wix_site import slugify
+        site = json.loads((self.store() / "site.json").read_text(encoding="utf-8"))
+        slug = slugify(post["title"])
+        path = self.store() / "posts" / f"{slug}.json"
+        if path.exists() or slug in ("index", "topics", "about", "404"):
+            slug = f"{slug}-{int(time.time()) % 100000}"
+            path = self.store() / "posts" / f"{slug}.json"
+        rec = {"slug": slug, "title": post["title"], "sub": post.get("subtitle", ""), "description": post["description"],
+               "tags": [t for t in post["tags"] if t], "tool": post.get("tool", "Denwix"), "tool_url": post["tool_url"],
+               "cover_url": post.get("cover_url", ""), "date": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+               "markdown": post["markdown"]}
+        path.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
+        try:
+            resp = self.deploy()
+        except Exception:
+            path.unlink(missing_ok=True)  # not live: the next run tries again
+            raise
+        if not resp.ok:
+            path.unlink(missing_ok=True)
+            return fail(resp, "wix")
+        return PublishResult(True, "published", url=f"{site['url'].rstrip('/')}/{slug}.html", post_id=slug)
+
+
 # ---------------------------------------------------------------- Netlify (own static blog)
 NETLIFY_API = "https://api.netlify.com/api/v1"
 
@@ -952,7 +1024,7 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, Netlify, Mastodon, Bluesky]
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, Wix, Netlify, Mastodon, Bluesky]
 SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID", "MASTODON_TOKEN", "MASTODON_API_KEY", "MASTODON_INSTANCE",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})
@@ -979,7 +1051,8 @@ def build_post(meta: dict, body_markdown: str, devto_url: str, image_url: str, d
     return {"title": meta.get("title", ""), "description": meta.get("description", ""),
             "tags": [re.sub(r"[^a-z0-9 ]", "", t.lower()).strip() for t in meta.get("tags", []) if t][:5],
             "markdown": full_md, "html": to_html(full_md), "canonical": devto_url,
-            "link": devto_url or tool_url, "cover_url": cover_url, "tool_url": tool_url,
+            "link": devto_url or tool_url, "cover_url": cover_url, "tool_url": tool_url, "tool": tool,
+            "subtitle": meta.get("subtitle", ""),
             "takeaways": takeaways(body_markdown)}
 
 
