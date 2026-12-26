@@ -1,10 +1,13 @@
 name: Archive.org videos
 
-# Runs daily but uploads one Denwix tutorial video only every few days
+# Runs three times a day but uploads one Denwix tutorial video only every few days
 # (config/settings.json -> publishing.archive_org.every_days). A missed day is made up by the next run.
 on:
   schedule:
     - cron: "37 7 * * *"
+    # Second chances for days when archive.org's queue is full; they stop at once when nothing is due.
+    - cron: "37 15 * * *"
+    - cron: "37 23 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -26,7 +29,7 @@ concurrency:
 jobs:
   upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v7
         with:

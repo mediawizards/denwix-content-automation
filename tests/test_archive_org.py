@@ -98,6 +98,18 @@ def test_busy_archive_is_retried_later(env):
     assert env(Fake(busy=True))["items"] == {}
 
 
+def test_waits_for_a_free_place_in_the_queue(env):
+    fake, asked = Fake(), []
+
+    def check(identifier):
+        asked.append(identifier)
+        if len(asked) < 4:
+            raise ap.Busy("full")
+    fake.check_limit = check
+    assert env(fake)["items"]["text-to-speech"]["status"] == "live"
+    assert len(asked) == 4 and len(fake.uploads) == 1
+
+
 def test_page_without_video_is_remembered(env):
     none = SimpleNamespace(get=lambda url: SimpleNamespace(status_code=200, text="<p>x</p>"))
     assert "text-to-speech" in env(Fake(), fetcher=none)["no_video"]

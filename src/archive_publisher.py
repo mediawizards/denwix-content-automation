@@ -266,13 +266,20 @@ def run(settings: dict, dry_run: bool = False, force: bool = False, fetcher: Fet
                 print(json.dumps({"page": page, "video": video["contentUrl"], "bytes": size, "metadata": meta},
                                  indent=2, ensure_ascii=False))
                 return 0
-            try:
-                archive.check_limit(identifier)
-                archive.upload(identifier, path, meta)
-            except Busy as exc:
-                log.warning("%s; next run tries again", exc)
-                write_json(LOG_PATH, state)
-                return 0
+            # The queue is shared by everyone and opens for moments at a time, so keep asking for a while.
+            tries = int(conf.get("busy_tries", 30))
+            for attempt in range(1, tries + 1):
+                try:
+                    archive.check_limit(identifier)
+                    archive.upload(identifier, path, meta)
+                    break
+                except Busy as exc:
+                    if attempt == tries:
+                        log.warning("%s; next run tries again", exc)
+                        write_json(LOG_PATH, state)
+                        return 0
+                    log.info("%s (try %d of %d)", exc, attempt, tries)
+                    time.sleep(30)
         state["items"][slug] = entry
         write_json(LOG_PATH, state)
         log.info("Uploaded %s", page)
