@@ -114,6 +114,7 @@ jobs:
           HASHNODE_PUBLICATION_ID: ${{ secrets.HASHNODE_PUBLICATION_ID }}
           ZYVOP_TOKEN: ${{ secrets.ZYVOP_TOKEN }}
           WHIZ_API_KEY: ${{ secrets.WHIZ_API_KEY }}
+          MATAROA_API_KEY: ${{ secrets.MATAROA_API_KEY }}
           NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
@@ -169,6 +170,7 @@ jobs:
           HASHNODE_PUBLICATION_ID: ${{ secrets.HASHNODE_PUBLICATION_ID }}
           ZYVOP_TOKEN: ${{ secrets.ZYVOP_TOKEN }}
           WHIZ_API_KEY: ${{ secrets.WHIZ_API_KEY }}
+          MATAROA_API_KEY: ${{ secrets.MATAROA_API_KEY }}
           NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}

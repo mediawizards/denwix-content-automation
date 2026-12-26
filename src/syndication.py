@@ -541,6 +541,62 @@ class Whiz(Platform):
         return self.send(post, post_id)
 
 
+# ---------------------------------------------------------------- Mataroa
+MATAROA_API = "https://mataroa.blog/api/posts/"
+
+
+class Mataroa(Platform):
+    """mataroa.blog REST API (Markdown). It deletes "low quality content not designed to be read by humans"
+    (mataroa.blog/about/methodology/), so this posts seldom: one article every `every_days` days."""
+    name, needs = "mataroa", ("MATAROA_API_KEY",)
+    every_days = 3
+
+    @staticmethod
+    def log_path():
+        from .common import DATA_DIR
+        return DATA_DIR / "mataroa-published.json"
+
+    def posted_days(self) -> list[str]:
+        f = self.log_path()
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+    def can_post_today(self) -> bool:
+        days = self.posted_days()
+        if not days:
+            return True
+        last = datetime.fromisoformat(max(days)).date()
+        return (datetime.now(timezone.utc).date() - last).days >= self.every_days
+
+    @staticmethod
+    def body(post: dict) -> str:
+        text, cover = fix_lists(post["markdown"]), post.get("cover_url", "")
+        if cover.startswith("https://") and cover not in text:
+            alt = re.sub(r"[\[\]]", "", post["title"])
+            text = f"![{alt}]({cover})\n\n{text}"
+        return text
+
+    def headers(self) -> dict:
+        return {"Authorization": f"Bearer {env('MATAROA_API_KEY')}", **UA}
+
+    def publish(self, post: dict) -> PublishResult:
+        now = datetime.now(timezone.utc)
+        resp = self.s.post(MATAROA_API, timeout=TIMEOUT, headers=self.headers(),
+                           json={"title": post["title"][:300], "body": self.body(post), "published_at": now.date().isoformat()})
+        d = (resp.json() or {}) if resp.ok else {}
+        if not d.get("ok"):
+            return fail(resp, "mataroa")
+        self.log_path().write_text(json.dumps((self.posted_days() + [now.isoformat()])[-50:], indent=1), encoding="utf-8")
+        return PublishResult(True, "published", url=d.get("url"), post_id=str(d.get("slug") or ""))
+
+    def update(self, post_id: str, post: dict) -> PublishResult:
+        resp = self.s.patch(f"{MATAROA_API}{post_id}/", timeout=TIMEOUT, headers=self.headers(),
+                            json={"title": post["title"][:300], "body": self.body(post)})
+        d = (resp.json() or {}) if resp.ok else {}
+        if not d.get("ok"):
+            return fail(resp, "mataroa edit")
+        return PublishResult(True, "published", url=d.get("url"), post_id=str(d.get("slug") or post_id))
+
+
 # ---------------------------------------------------------------- Netlify (own static blog)
 NETLIFY_API = "https://api.netlify.com/api/v1"
 
@@ -895,7 +951,7 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Netlify, Mastodon, Bluesky]
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, Netlify, Mastodon, Bluesky]
 SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID", "MASTODON_TOKEN", "MASTODON_API_KEY", "MASTODON_INSTANCE",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})

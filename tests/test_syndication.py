@@ -335,3 +335,41 @@ def test_platform_never_given_up_for_good():
     assert sy.gave_up(rec)                       # resting after 3 failures
     rec = {"tries": 3, "at": (now - timedelta(hours=49)).isoformat()}
     assert not sy.gave_up(rec) and rec["tries"] == 0   # tried again after 2 days
+
+
+def test_mataroa_publish_update_and_spacing(monkeypatch, tmp_path):
+    from datetime import datetime, timedelta, timezone
+    from src import syndication as sy
+
+    class Resp:
+        ok, status_code, text = True, 200, ""
+
+        def json(self):
+            return {"ok": True, "slug": "a-title", "url": "https://denwix.mataroa.blog/blog/a-title/"}
+
+    class Session:
+        calls = []
+
+        def post(self, url, **kw):
+            self.calls.append(("POST", url, kw))
+            return Resp()
+
+        def patch(self, url, **kw):
+            self.calls.append(("PATCH", url, kw))
+            return Resp()
+
+    log = tmp_path / "mataroa-published.json"
+    monkeypatch.setenv("MATAROA_API_KEY", "k")
+    monkeypatch.setattr(sy.Mataroa, "log_path", staticmethod(lambda: log))
+    m = sy.Mataroa(Session())
+    post = {"title": "A title", "description": "d", "tags": [], "markdown": "Text", "cover_url": "https://x.test/c.png"}
+    assert m.available() and m.can_post_today()
+    res = m.publish(post)
+    assert res.success and res.post_id == "a-title" and res.url.endswith("/a-title/")
+    _, url, kw = Session.calls[0]
+    assert url == "https://mataroa.blog/api/posts/" and kw["headers"]["Authorization"] == "Bearer k"
+    assert kw["json"]["body"].startswith("![A title](https://x.test/c.png)") and len(kw["json"]["published_at"]) == 10
+    assert not m.can_post_today()
+    log.write_text(json.dumps([(datetime.now(timezone.utc) - timedelta(days=3)).isoformat()]), encoding="utf-8")
+    assert m.can_post_today()
+    assert m.update("a-title", post).success and Session.calls[1][:2] == ("PATCH", "https://mataroa.blog/api/posts/a-title/")

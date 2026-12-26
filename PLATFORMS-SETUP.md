@@ -16,6 +16,7 @@ Add every secret here: https://github.com/mediawizards/denwix-content-automation
 | Blogger | needs 4 secrets | `BLOGGER_CLIENT_ID`, `BLOGGER_CLIENT_SECRET`, `BLOGGER_REFRESH_TOKEN`, `BLOGGER_BLOG_ID` |
 | WordPress.com | needs 2 secrets | `WPCOM_TOKEN`, `WPCOM_SITE` |
 | Write.as | needs 1-2 secrets | `WRITEAS_TOKEN`, optional `WRITEAS_COLLECTION` |
+| Mataroa | needs 1 secret, one article every 3 days | `MATAROA_API_KEY` |
 | Ghost | needs your own Ghost site | `GHOST_ADMIN_URL`, `GHOST_ADMIN_KEY` |
 
 ## Mastodon (5 minutes)
