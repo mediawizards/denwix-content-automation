@@ -1,0 +1,83 @@
+{
+  "title": "How Web Developers Can Streamline Image Uploads with AVIF to JPG Conversion",
+  "subtitle": "Turn AVIF files into universally accepted JPGs directly in the browser, no sign‑up required.",
+  "description": "Web developers can quickly convert AVIF to JPG in the browser using Denwix's free tool, ensuring uploads work without extra steps.",
+  "tags": [
+    "web development",
+    "image conversion",
+    "AVIF",
+    "JPG",
+    "frontend"
+  ],
+  "tool": "AVIF to JPG Converter",
+  "tool_url": "https://denwix.com/avif-to-jpg-converter/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "AVIF to JPG",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "AVIF to JPG",
+    "density": 0.99,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 75 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.481218851570986,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.73091213950369,
+    "fog": 8.345993912191096,
+    "smog": 9.057496981413337,
+    "ari": 5.7730792446989625,
+    "wps": 9.362637362637363,
+    "spw": 1.5821596244131455,
+    "words": 852,
+    "sentences": 91,
+    "poly_pct": 11.502347417840376,
+    "long": []
+  },
+  "generated_at": "2026-12-26T14:44:55+00:00",
+  "words": 1068,
+  "platform": "wix",
+  "variant_of": "articles/avif-to-jpg-converter/2026-12-26-how-to-convert-avif-to-jpg-for-upload-forms-denwix",
+  "model": "groq:qwen/qwen3.8-27b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "AVIF to JPG Converter",
+        "url": "https://denwix.com/avif-to-jpg-converter/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "AVIF to JPG Converter tool interface on Denwix with main tool area and the Convert to JPG button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "AVIF to JPG Converter working area on Denwix with the Convert to JPG button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "AVIF to JPG Converter guide section on Denwix with the \"And an AVIF to JPG Converter Saves the Day...\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "AVIF to JPG Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
