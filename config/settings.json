@@ -117,6 +117,12 @@
     "same_day_tool_similarity_threshold": 0.6
   },
   "publishing": {
+    "archive_org": {
+      "enabled": true,
+      "every_days": 3,
+      "max_pages_per_run": 10,
+      "priority": ["text-to-speech", "ascii-art-generator", "ai-image-generator", "plagiarism-checker", "json-formatter", "seo-checker"]
+    },
     "destinations": [
       "devto"
     ],

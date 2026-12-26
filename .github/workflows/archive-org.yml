@@ -1,0 +1,67 @@
+name: Archive.org videos
+
+# Runs daily but uploads one Denwix tutorial video only every few days
+# (config/settings.json -> publishing.archive_org.every_days). A missed day is made up by the next run.
+on:
+  schedule:
+    - cron: "37 7 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only show what would be uploaded"
+        type: boolean
+        default: true
+      force:
+        description: "Upload now, without waiting for the pause to end"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-org
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          for i in 1 2 3 4; do pip install -q requests beautifulsoup4 tzdata pytest && break; sleep 20; done
+      - name: Run tests
+        run: python -m pytest -q tests/test_archive_org.py
+      - name: Upload the next video
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+          FORCE: ${{ inputs.force && 'true' || 'false' }}
+        run: |
+          args=""
+          if [ "$DRY_RUN" = "true" ]; then args="$args --dry-run"; fi
+          if [ "$FORCE" = "true" ]; then args="$args --force"; fi
+          python -m src.archive_publisher $args
+      - name: Save the log
+        if: always()
+        run: |
+          [ -f data/archive-org.json ] || exit 0
+          git config user.name "denwix-content-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/archive-org.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive.org run ${{ github.run_id }}"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1

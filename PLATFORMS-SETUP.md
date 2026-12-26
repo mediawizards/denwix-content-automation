@@ -77,5 +77,10 @@ Add every secret here: https://github.com/mediawizards/denwix-content-automation
 Ghost Admin → Settings → Integrations → **Add custom integration** `Denwix`. Copy **Admin API key** and
 **API URL**. Secrets: `GHOST_ADMIN_KEY`, `GHOST_ADMIN_URL`. Ghost copies use the dev.to post as canonical URL.
 
+## Archive.org (3 minutes)
+1. Log in and open https://archive.org/account/s3.php, then copy the two keys.
+2. Secrets: `IA_ACCESS_KEY` = access key, `IA_SECRET_KEY` = secret key.
+`archive-org.yml` then uploads one tutorial video every 3 days (`publishing.archive_org.every_days`).
+
 ## Turning one off
 Add its name to `publishing.syndication.disabled` in `config/settings.json`, e.g. `["tumblr"]`, or delete its secrets.
