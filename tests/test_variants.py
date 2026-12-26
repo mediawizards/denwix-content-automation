@@ -99,3 +99,45 @@ def test_variant_budget_from_quota(settings, monkeypatch):
     assert m.variant_budget(settings, 5) == 5      # 15 platform articles a day over 3 runs
     settings["publishing"]["syndication"]["max_new_articles_per_run"] = 2
     assert m.variant_budget(settings, 5) == 2
+
+
+def _run_with_ease(settings, tmp_path, monkeypatch, scores, min_ease):
+    arts = tmp_path / "articles"
+    src = arts / "tool" / "2026-12-13-original"
+    (src / "screenshots").mkdir(parents=True)
+    (src / "article.md").write_text("---\nt: x\n---\n# T\n\n*S*\n\nOriginal text here.\n", encoding="utf-8")
+    (src / "meta.json").write_text(json.dumps({"title": "Original", "tool": "Tool", "tool_url": "https://denwix.com/tool/",
+                                               "screenshots": []}), encoding="utf-8")
+    monkeypatch.setattr(m, "ARTICLES_DIR", arts)
+    monkeypatch.setattr(m, "TOOLS_PATH", tmp_path / "tools.json")
+    monkeypatch.setattr(m.time, "sleep", lambda s: None)
+    left = list(scores)
+    monkeypatch.setattr(m, "ease_of", lambda md, s: left.pop(0) if len(left) > 1 else left[0])
+    plat = Platform()
+    plat.min_ease = min_ease
+    monkeypatch.setattr("src.syndication.enabled_platforms", lambda settings: [plat])
+    entry = {"id": "orig", "status": "published", "path": "articles/tool/2026-12-13-original", "angle": "a",
+             "tool_url": "https://denwix.com/tool/", "created_at": m.utc_now_iso(), "published_at": m.utc_now_iso(),
+             "destinations": {"devto": {"url": "https://dev.to/x", "images": False}}}
+    tools_db = {"tools": {"https://denwix.com/tool/": {"name": "Tool", "url": "https://denwix.com/tool/", "summary": "s"}}}
+    writer = Writer()
+    writer.passes = 0
+
+    def improve(article):
+        writer.passes += 1
+        return article
+
+    writer.improve_readability = improve
+    m.cross_post_recent(settings, {"articles": [entry]}, tools_db, Links(), Detector(), lambda: writer)
+    return plat, writer, entry["syndication"]["telegraph"]
+
+
+def test_low_readability_blocks_a_strict_platform(settings, tmp_path, monkeypatch):
+    plat, writer, rec = _run_with_ease(settings, tmp_path, monkeypatch, [59.9], 60)
+    assert not plat.posts and writer.passes == 2
+    assert rec["status"] == "check_failed" and "readability 59.9 is below 60" in rec["reason"]
+
+
+def test_rewritten_article_with_60_is_posted(settings, tmp_path, monkeypatch):
+    plat, writer, rec = _run_with_ease(settings, tmp_path, monkeypatch, [55, 60.0], 60)
+    assert len(plat.posts) == 1 and writer.passes == 1 and rec["status"] == "published"

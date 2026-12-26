@@ -32,6 +32,7 @@ from .cover_image import COVER_NAME, make_cover
 from .daily_promo import post_daily_promo
 from .devto_publisher import DevtoPublisher, devto_tags, prepare_body
 from .prepublish_checker import check_article, url_ok
+from .readability_check import score as readability_score
 from .medium_publisher import PublishResult
 from .medium_publisher import MediumPublisher
 from .scanner import DenwixScanner, Fetcher
@@ -502,6 +503,12 @@ def variant_budget(settings: dict, platforms: int) -> int:
     return max(1, -(-min(need, max(0, articles_per_day - devto)) // runs))
 
 
+def ease_of(markdown: str, settings: dict) -> float:
+    """Flesch Reading Ease as denwix.com/readability-score-checker shows it; 0 when it cannot be scored."""
+    rd = readability_score(markdown, settings)
+    return float(rd.get("ease", 0)) if rd and rd.get("ok") else 0.0
+
+
 def publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history, disclosure) -> dict:
     """Write, check and publish a new article about the same tool for one platform."""
     from .syndication import build_post
@@ -515,6 +522,10 @@ def publish_variant(settings, entry, meta, platform, tools_db, links, detector, 
     angle = random.choice(angles)
     log.info("=== Own %s article for %s | angle: %s", platform.name, tool["name"], angle)
     article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+    min_ease = getattr(platform, "min_ease", 0)  # platforms where a low readability score blocks the post
+    for _ in range(2):  # extra rewrite rounds, only for those platforms
+        if min_ease and ease_of(article["markdown"], settings) < min_ease and hasattr(writer, "improve_readability"):
+            article = writer.improve_readability(article)
     body, link_report = links.process(article["markdown"], tool)
 
     src_dir = ARTICLES_DIR.parent / entry["path"]
@@ -554,6 +565,10 @@ def publish_variant(settings, entry, meta, platform, tools_db, links, detector, 
                            image_ok=lambda u: url_ok(u, want_image=True), cover_url=cover, own_titles=[],
                            disclosure=disclosure, previous=earlier_articles(new_dir),
                            source_text=source_text_for(entry), focus_keyword=vmeta["focus_keyword"])
+    if min_ease:
+        ease = ease_of(post["markdown"], settings)  # the final text, exactly as it would be posted
+        if ease < min_ease:
+            report.errors.append(f"readability {ease:.1f} is below {min_ease}, required on {platform.name}")
     vmeta["prepublish_check"] = report.as_dict()
     write_json(new_dir / "meta.json", vmeta)
     if report.ok:

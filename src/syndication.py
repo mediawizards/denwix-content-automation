@@ -550,6 +550,7 @@ class Mataroa(Platform):
     (mataroa.blog/about/methodology/), so this posts seldom: one article every `every_days` days."""
     name, needs = "mataroa", ("MATAROA_API_KEY",)
     every_days = 3
+    min_ease = 60  # owner 2026-12-26: Flesch Reading Ease must be 60 or more here, else the article is not posted
 
     @staticmethod
     def log_path():
