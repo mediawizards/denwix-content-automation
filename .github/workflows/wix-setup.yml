@@ -1,0 +1,28 @@
+name: Wix blog setup
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        type: string
+        default: "look"
+
+permissions:
+  contents: read
+
+jobs:
+  wix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+          WIX_ACCOUNT_ID: ${{ secrets.WIX_ACCOUNT_ID }}
+          ACTION: ${{ inputs.action }}
+        run: python tools/wix_setup.py "$ACTION"
