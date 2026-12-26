@@ -1,0 +1,80 @@
+{
+  "title": "Avoiding IP Address Converter Mistakes",
+  "subtitle": "Stop confusing decimal and dotted forms. Learn how to use the free tool correctly for network tasks.",
+  "description": "Avoid common IP address converter mistakes. Learn to switch between formats safely using this free online tool for network work.",
+  "tags": [
+    "networking",
+    "ip address",
+    "troubleshooting",
+    "denwix"
+  ],
+  "tool": "IP Address Converter",
+  "tool_url": "https://denwix.com/ip-address-converter/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "IP address converter",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "IP address converter",
+    "density": 0.54,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 72.66163471137848,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.4214908485856945,
+    "fog": 7.858195315499808,
+    "smog": 8.730908602173464,
+    "ari": 5.116912197619353,
+    "wps": 9.246153846153845,
+    "spw": 1.4750415973377704,
+    "words": 1202,
+    "sentences": 130,
+    "poly_pct": 10.399334442595674,
+    "long": []
+  },
+  "generated_at": "2026-12-26T14:39:39+00:00",
+  "words": 1388,
+  "platform": "zyvop",
+  "variant_of": "articles/ip-address-converter/2026-12-26-how-to-fit-the-ip-address-converter-into-your-network",
+  "model": "groq:openai/gpt-oss-20b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "IP Address Converter",
+        "url": "https://denwix.com/ip-address-converter/",
+        "inserted": true
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "IP Address Converter tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "IP Address Converter working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "IP Address Converter guide section on Denwix with the \"How the IP Address Converter Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "IP Address Converter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
