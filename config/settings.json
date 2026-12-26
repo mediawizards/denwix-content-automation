@@ -131,6 +131,8 @@
     },
     "devto": {
       "enabled": true,
+      "account_closed": true,
+      "account_closed_note": "2026-12-26: dev.to answers 401 to the key and 404 for the profile and all posts. true = its links are not shared or used as canonical. Set to false when the account is back.",
       "published": true,
       "max_tags": 4,
       "canonical_url": "",

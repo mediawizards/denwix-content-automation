@@ -404,21 +404,27 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
     disclosure = a.get("ai_disclosure_text") if a.get("ai_disclosure", True) else None
     now = local_now(settings)
     pending: dict[str, list] = {p.name: [] for p in full}
+    dev_closed = settings["publishing"].get("devto", {}).get("account_closed", False)
     for entry in reversed(list(history.get("articles", []))):  # newest first
         dev = (entry.get("destinations") or {}).get("devto") or {}
         when = parse_iso(entry.get("published_at") or entry.get("created_at"))
-        if (entry.get("status") != "published" or entry.get("variant_of") or not dev.get("url")
+        if (entry.get("status") not in ("published", "publish_unavailable", "publish_failed") or entry.get("variant_of")
                 or not entry.get("path") or not when or (now - when).days > days):
             continue
         article_dir = ARTICLES_DIR.parent / entry["path"]
         if not (article_dir / "article.md").exists():
             continue
         meta = read_json(article_dir / "meta.json", {})
+        # The other platforms do not depend on dev.to: an article that passed the check but could not go live
+        # there (key rejected, account closed) still counts. A closed account's links are never shared.
+        if entry["status"] != "published" and not (meta.get("prepublish_check") or {}).get("ok"):
+            continue
+        dev_url = "" if dev_closed else (dev.get("url") or "")
         if link_only:
             image_url = image_dir_url(settings, article_dir) if dev.get("images") else ""
             cover = f"{image_url}/screenshots/{COVER_NAME}" if image_url and (article_dir / "screenshots" / COVER_NAME).exists() else ""
             body = prepare_body(article_body_from_file(article_dir), image_url)
-            syndicate(entry, build_post(meta, body, dev["url"], image_url, None, cover), link_only)
+            syndicate(entry, build_post(meta, body, dev_url, image_url, None, cover), link_only)
         if not full or not variants or tools_db is None or get_writer is None:
             continue
         for platform in full:

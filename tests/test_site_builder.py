@@ -23,6 +23,7 @@ def make_article(root, name, status, dry=False, check_ok=None):
 
 
 def test_blog_lists_only_verified_posts(settings, tmp_path, monkeypatch):
+    settings["publishing"]["devto"]["account_closed"] = False
     live = make_article(tmp_path, "live", "published")
     live["destinations"] = {"devto": {"url": "https://dev.to/denwix/live"}}
     entries = [live,

@@ -141,3 +141,29 @@ def test_low_readability_blocks_a_strict_platform(settings, tmp_path, monkeypatc
 def test_rewritten_article_with_60_is_posted(settings, tmp_path, monkeypatch):
     plat, writer, rec = _run_with_ease(settings, tmp_path, monkeypatch, [55, 60.0], 60)
     assert len(plat.posts) == 1 and writer.passes == 1 and rec["status"] == "published"
+
+
+def test_other_platforms_go_on_without_devto(settings, tmp_path, monkeypatch):
+    arts = tmp_path / "articles"
+    tools_db = {"tools": {}}
+    entries = []
+    for name, ok in (("good", True), ("bad", False)):
+        src = arts / name / "2026-12-13-x"
+        src.mkdir(parents=True)
+        (src / "article.md").write_text("---\nt: x\n---\n# T\n\n*S*\n\nOriginal text here.\n", encoding="utf-8")
+        url = f"https://denwix.com/{name}/"
+        (src / "meta.json").write_text(json.dumps({"title": name, "tool": name, "tool_url": url, "screenshots": [],
+                                                   "prepublish_check": {"ok": ok}}), encoding="utf-8")
+        tools_db["tools"][url] = {"name": name, "url": url, "summary": "s"}
+        entries.append({"id": name, "status": "publish_unavailable", "path": f"articles/{name}/2026-12-13-x", "angle": "a", "tool_url": url,
+                        "created_at": m.utc_now_iso(), "destinations": {"devto": {"status": "unavailable", "url": None}}})
+    monkeypatch.setattr(m, "ARTICLES_DIR", arts)
+    monkeypatch.setattr(m, "TOOLS_PATH", tmp_path / "tools.json")
+    monkeypatch.setattr(m.time, "sleep", lambda s: None)
+    monkeypatch.setattr(m, "variant_budget", lambda *a: 5)
+    full, link = Platform(), Platform()
+    link.name, link.full_article = "mastodon", False
+    monkeypatch.setattr("src.syndication.enabled_platforms", lambda settings: [full, link])
+    m.cross_post_recent(settings, {"articles": entries}, tools_db, Links(), Detector(), lambda w=Writer(): w)
+    assert len(full.posts) == 1 and len(link.posts) == 1
+    assert link.posts[0]["link"] == "https://denwix.com/good/" and "dev.to" not in link.posts[0]["markdown"]

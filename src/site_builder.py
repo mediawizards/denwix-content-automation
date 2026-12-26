@@ -145,6 +145,8 @@ def build(settings: dict | None = None, out_dir: Path = SITE_DIR) -> int:
         url = f"{base}posts/{slug}/"
         # The same text is on dev.to; point search engines at that copy so it never counts as duplicate content.
         dests = post["entry"].get("destinations") or {}
+        if settings["publishing"].get("devto", {}).get("account_closed"):
+            dests = {k: v for k, v in dests.items() if k != "devto"}  # those pages answer 404: never a canonical
         live_urls = [d.get("url") for d in ([dests.get("devto") or {}] + list(dests.values())) if d.get("url")]
         canonical = live_urls[0] if live_urls else url
         dest = out_dir / "posts" / slug
