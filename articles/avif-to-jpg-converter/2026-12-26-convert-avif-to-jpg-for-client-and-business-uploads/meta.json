@@ -1,0 +1,129 @@
+{
+  "title": "Convert AVIF to JPG for Client and Business Uploads",
+  "subtitle": "A practical guide for small businesses needing universal image compatibility without privacy risks.",
+  "description": "Need to convert AVIF to JPG for forms or print shops? Use this free in-browser tool to switch formats quickly with zero file uploads.",
+  "tags": [
+    "Image Conversion",
+    "Small Business",
+    "File Formats",
+    "Productivity"
+  ],
+  "tool": "AVIF to JPG Converter",
+  "tool_url": "https://denwix.com/avif-to-jpg-converter/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "convert AVIF to JPG",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "convert AVIF to JPG",
+    "density": 0.22,
+    "uses": 3,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 76.74884488448846,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.675741247883657,
+    "fog": 6.507224055738907,
+    "smog": 7.02612487434801,
+    "ari": 6.171516279287502,
+    "wps": 12.564356435643564,
+    "spw": 1.3869188337273444,
+    "words": 1269,
+    "sentences": 101,
+    "poly_pct": 3.7037037037037037,
+    "long": []
+  },
+  "generated_at": "2026-12-26T09:56:54+00:00",
+  "words": 1446,
+  "platform": "wordpress",
+  "variant_of": "articles/avif-to-jpg-converter/2026-12-26-how-to-convert-avif-to-jpg-for-upload-forms-denwix",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "AVIF to JPG Converter",
+        "url": "https://denwix.com/avif-to-jpg-converter/"
+      },
+      {
+        "anchor": "AVIF to PNG Converter",
+        "url": "https://denwix.com/avif-to-png-converter/"
+      },
+      {
+        "anchor": "JPG to PNG Converter",
+        "url": "https://denwix.com/jpg-to-png-converter/"
+      },
+      {
+        "anchor": "JPG to WebP Converter",
+        "url": "https://denwix.com/jpg-to-webp-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "AVIF to JPG Converter tool interface on Denwix with main tool area and the Convert to JPG button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "AVIF to JPG Converter working area on Denwix with the Convert to JPG button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "AVIF to JPG Converter guide section on Denwix with the \"And an AVIF to JPG Converter Saves the Day...\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "AVIF to JPG Converter on Denwix: full page view including the tool and its guide"
+    }
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "no screenshots in the article"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 77",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'convert AVIF to JPG': density 0.22%, 3 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.004,
+      "closest": "2026-12-26-how-to-convert-avif-to-jpg-for-upload-forms-denwix",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.001
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "convert AVIF to JPG",
+      "density": 0.22,
+      "uses": 3,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
+}

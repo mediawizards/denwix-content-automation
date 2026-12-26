@@ -1,0 +1,134 @@
+{
+  "title": "Convert AVIF to JPG: 5 Mistakes to Avoid",
+  "subtitle": "Learn how to convert AVIF to JPG smoothly, handle transparent pixels, and avoid upload form rejections.",
+  "description": "Need to convert AVIF to JPG for an upload form? Avoid common conversion mistakes, fix blank backgrounds, and convert your images right in your browser.",
+  "tags": [
+    "image conversion",
+    "AVIF",
+    "JPEG",
+    "web tools",
+    "file formats"
+  ],
+  "tool": "AVIF to JPG Converter",
+  "tool_url": "https://denwix.com/avif-to-jpg-converter/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "convert AVIF to JPG",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "convert AVIF to JPG",
+    "density": 0.24,
+    "uses": 4,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 60.28723287671235,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.47751598173516,
+    "fog": 9.779986953685585,
+    "smog": 9.979860103813298,
+    "ari": 8.611956947162426,
+    "wps": 14.6,
+    "spw": 1.5570776255707763,
+    "words": 1533,
+    "sentences": 105,
+    "poly_pct": 9.84996738421396,
+    "long": []
+  },
+  "generated_at": "2026-12-26T10:53:11+00:00",
+  "words": 1760,
+  "platform": "wordpress",
+  "variant_of": "articles/avif-to-jpg-converter/2026-12-26-how-to-convert-avif-to-jpg-for-upload-forms-denwix",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "convert AVIF to JPG",
+        "url": "https://denwix.com/avif-to-jpg-converter/"
+      },
+      {
+        "anchor": "AVIF to JPG Converter",
+        "url": "https://denwix.com/avif-to-jpg-converter/"
+      },
+      {
+        "anchor": "AVIF to PNG Converter",
+        "url": "https://denwix.com/avif-to-png-converter/"
+      },
+      {
+        "anchor": "JPG to PNG Converter",
+        "url": "https://denwix.com/jpg-to-png-converter/"
+      },
+      {
+        "anchor": "JPG to WebP Converter",
+        "url": "https://denwix.com/jpg-to-webp-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "AVIF to JPG Converter tool interface on Denwix with main tool area and the Convert to JPG button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "AVIF to JPG Converter working area on Denwix with the Convert to JPG button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "AVIF to JPG Converter guide section on Denwix with the \"And an AVIF to JPG Converter Saves the Day...\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "AVIF to JPG Converter on Denwix: full page view including the tool and its guide"
+    }
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "no screenshots in the article"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 61",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'convert AVIF to JPG': density 0.24%, 4 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.008,
+      "closest": "2026-12-26-how-to-convert-avif-to-jpg-for-upload-forms-denwix",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.003
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "convert AVIF to JPG",
+      "density": 0.24,
+      "uses": 4,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
+}
