@@ -47,6 +47,8 @@ jobs:
       TZ: Asia/Karachi
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}  # newest state: a queued run would otherwise start from old data
 
       - uses: actions/setup-python@v7
         with:
