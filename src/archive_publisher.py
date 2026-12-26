@@ -75,10 +75,32 @@ def find_video(page_html: str) -> dict | None:
     return None
 
 
+def own_text(text: str | None) -> str:
+    """The video text without sentences about the player on denwix.com or the same line used on every page."""
+    parts = re.split(r"(?<=[.!?])\s+", re.sub(r"\s+", " ", html.unescape(text or "")).strip())
+    return " ".join(p for p in parts if not re.search(
+        r"\b(below|above|captions?|subtitles?|your language|on this page|(short|brief|quick) video)\b", p, re.I))
+
+
+def summary_text(tool: dict) -> str:
+    """First paragraph of the page's own introduction, cut at a sentence end."""
+    for line in (tool.get("summary") or "").split("\n"):
+        line = own_text(line)
+        if len(line) < 60 or re.match(r"By [A-Z]", line) or not re.search(r"[.!?]$", line):
+            continue
+        out = ""
+        for part in re.split(r"(?<=[.!?])\s+", line):
+            if out and len(out) + len(part) > 500:
+                break
+            out = f"{out} {part}".strip()
+        return out
+    return ""
+
+
 def build_metadata(tool: dict, video: dict) -> dict[str, Any]:
     name, url = tool["name"], tool["url"]
     texts: list[str] = []
-    for text in (video.get("description"), tool.get("meta_description")):
+    for text in (own_text(video.get("description")), tool.get("meta_description"), summary_text(tool)):
         text = re.sub(r"\s+", " ", html.unescape(text or "")).strip()
         if text and text not in texts:
             texts.append(text)

@@ -67,6 +67,12 @@ def test_metadata_links_back_and_is_header_safe():
     assert "x-archive-meta04-subject" in headers
 
 
+def test_text_fits_archive_org():
+    assert ap.own_text("This brief video shows each step. Choose your language below. Pick a voice first.") == "Pick a voice first."
+    intro = "The tool reads your text aloud and lets you save the result as a file."
+    assert ap.summary_text({"summary": f"By Someone Else · Updated December 6, 2026 and a few more words here.\n{intro}"}) == intro
+
+
 def test_upload_then_pause_then_never_twice(env):
     fake = Fake()
     log = env(fake)
