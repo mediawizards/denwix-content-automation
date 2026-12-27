@@ -38,15 +38,15 @@ BODY = "Intro.\n\n**Key takeaways**\n- one\n- two\n\nSteps:\n\n1. **A:** first\n
 
 
 def post():
-    return sy.build_post(META, BODY, "https://dev.to/denwix/x", "https://raw.example", "AI note.",
+    return sy.build_post(META, BODY, "https://blog.example/denwix/x", "https://raw.example", "AI note.",
                          "https://raw.example/cover.png")
 
 
 def test_build_post_attribution_and_cta():
     p = post()
-    assert p["markdown"].startswith("*Originally published on [dev.to](https://dev.to/denwix/x).*")
+    assert "Originally published" not in p["markdown"]
     assert "Image Converter on Denwix" in p["markdown"] and "AI note." in p["markdown"]
-    assert "<table" in p["html"] and p["tags"] == ["webp", "images"] and p["canonical"] == "https://dev.to/denwix/x"
+    assert "<table" in p["html"] and p["tags"] == ["webp", "images"] and p["canonical"] == "https://blog.example/denwix/x"
     assert sy.build_post(META, BODY, "", "", None)["canonical"] == ""
 
 
@@ -114,7 +114,7 @@ def test_social_post_is_designed_and_fits():
     p = post()
     assert p["takeaways"] == ["one", "two"]
     text = sy.social_text(p, 490)
-    assert text.startswith("📘 How to Convert Images") and "✅ one" in text and "📖 Full guide: https://dev.to/denwix/x" in text
+    assert text.startswith("📘 How to Convert Images") and "✅ one" in text and "📖 Full guide: https://blog.example/denwix/x" in text
     assert "🛠️ Free tool: https://denwix.com/image-converter/" in text and "#Webp" in text
     p["description"] = "word " * 200
     p["takeaways"] = ["long point " * 30] * 3
@@ -224,9 +224,9 @@ def test_bluesky_record_compact_links(monkeypatch):
     assert "https://" not in text and len(text) <= 300 and "✅" in text
     raw = text.encode("utf-8")
     uris = [f["features"][0]["uri"] for f in rec["facets"]]
-    assert "https://dev.to/denwix/x" in uris and "https://denwix.com/image-converter/" in uris
+    assert "https://blog.example/denwix/x" in uris and "https://denwix.com/image-converter/" in uris
     for f in rec["facets"]:
-        assert raw[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode().startswith(("dev.to", "denwix.com"))
+        assert raw[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode().startswith(("blog.example", "denwix.com"))
 
 
 def test_html_images_fit_the_column():
@@ -245,7 +245,7 @@ def test_paragraph_publish_with_canonical_and_url(monkeypatch):
     res = sy.Paragraph(s).publish(post())
     body = s.calls[0][1]["json"]
     assert res.success and res.post_id == "p1" and s.calls[0][1]["headers"]["Authorization"] == "Bearer k"
-    assert body["canonicalUrl"] == "https://dev.to/denwix/x" and body["sendNewsletter"] is False
+    assert body["canonicalUrl"] == "https://blog.example/denwix/x" and body["sendNewsletter"] is False
     assert res.url == f"https://paragraph.com/@denwix/{body['slug']}"
     assert sy.Paragraph(Session([FakeResponse(404, text="no")])).publish(post()).success is False
     sy.Paragraph._pub_slug = ""
@@ -260,7 +260,7 @@ def test_hashnode_finds_publication_and_publishes(monkeypatch):
     res = sy.Hashnode(s).publish(post())
     inp = s.calls[1][1]["json"]["variables"]["input"]
     assert res.success and res.url == "https://x.hashnode.dev/a" and inp["publicationId"] == "pub1"
-    assert s.calls[1][1]["headers"]["Authorization"] == "k" and inp["originalArticleURL"] == "https://dev.to/denwix/x"
+    assert s.calls[1][1]["headers"]["Authorization"] == "k" and inp["originalArticleURL"] == "https://blog.example/denwix/x"
     bad = sy.Hashnode(Session([FakeResponse(200, json_data={"errors": [{"message": "bad tag"}]})])).publish(post())
     assert not bad.success and "bad tag" in bad.reason
     sy.Hashnode._pub_id = ""
@@ -309,7 +309,7 @@ def test_zyvop_publish_and_update(monkeypatch):
     assert res.success and res.post_id == "z1" and res.url == "https://zyvop.com/u/a"
     assert url == sy.ZYVOP_API and kw["headers"]["Authorization"] == "Bearer zv_k"
     assert content.startswith("---\ntitle: ") and "ai_disclosure: ai_generated" in content
-    assert "canonical_url: \"https://dev.to/denwix/x\"" in content and "ai_review_confirmed" not in content
+    assert "canonical_url: \"https://blog.example/denwix/x\"" in content and "ai_review_confirmed" not in content
     p.status = "PUBLISHED"
     p.update("z1", post())
     c2 = s.calls[1][1]["json"]["content"]

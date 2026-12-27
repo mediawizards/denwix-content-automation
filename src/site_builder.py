@@ -1,6 +1,6 @@
 """Build the static GitHub Pages blog from published articles.
 
-Only articles that went live on dev.to (or passed the pre-publish check) are listed, so the blog never
+Only articles that are published (or passed the pre-publish check) are listed, so the blog never
 shows a draft that failed verification. Output: site/ with index, one page per post, feed.xml,
 sitemap.xml and robots.txt.
 """
@@ -143,11 +143,10 @@ def build(settings: dict | None = None, out_dir: Path = SITE_DIR) -> int:
     for post in posts:
         meta, slug = post["meta"], post["slug"]
         url = f"{base}posts/{slug}/"
-        # The same text is on dev.to; point search engines at that copy so it never counts as duplicate content.
+        # A platform article is live on that platform: point search engines at that copy. Old dev.to entries
+        # are skipped, the account is suspended and those pages answer 404.
         dests = post["entry"].get("destinations") or {}
-        if settings["publishing"].get("devto", {}).get("account_closed"):
-            dests = {k: v for k, v in dests.items() if k != "devto"}  # those pages answer 404: never a canonical
-        live_urls = [d.get("url") for d in ([dests.get("devto") or {}] + list(dests.values())) if d.get("url")]
+        live_urls = [d.get("url") for k, d in dests.items() if k != "devto" and d.get("url")]
         canonical = live_urls[0] if live_urls else url
         dest = out_dir / "posts" / slug
         dest.mkdir(parents=True)

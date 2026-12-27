@@ -21,6 +21,7 @@ from .duplicate_detector import title_similarity
 log = logging.getLogger("checker")
 
 PLACEHOLDERS = re.compile(r"\[insert|lorem ipsum|\bTODO\b|\bTBD\b|as an ai\b|\[\[|@@IMG|\{\{|\}\}", re.I)
+CODE_PLACEHOLDERS = re.compile(r"\[insert|lorem ipsum|as an ai\b|@@IMG", re.I)
 IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
 LINK_RE = re.compile(r"(?<!!)\[([^\]\n]+)\]\(([^)\s]+)\)")
 
@@ -146,7 +147,9 @@ def check_article(*, settings: dict, title: str, description: str, tags: list[st
         r.errors.append("body contains an H1")
     if body.count("```") % 2:
         r.errors.append("unclosed code block")
-    m = PLACEHOLDERS.search(body)
+    # Braces are normal in code samples (Java "}}"), so for those only the text around the code is searched.
+    prose = re.sub(r"```.*?```|`[^`\n]*`", " ", body, flags=re.S)
+    m = PLACEHOLDERS.search(prose) or CODE_PLACEHOLDERS.search(body)
     if m:
         r.errors.append(f"placeholder or leftover marker: '{m.group(0)}'")
     if disclosure and disclosure not in body:

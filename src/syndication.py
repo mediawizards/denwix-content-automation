@@ -36,7 +36,7 @@ LIST_ITEM = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s+")
 
 
 def fix_lists(markdown_text: str) -> str:
-    """Python-Markdown needs a blank line before a list; dev.to (CommonMark) does not. Add it."""
+    """Python-Markdown needs a blank line before a list; CommonMark does not. Add it."""
     out, in_code, prev = [], False, ""
     for line in markdown_text.split("\n"):
         if line.lstrip().startswith("```"):
@@ -1039,19 +1039,18 @@ def enabled_platforms(settings: dict, session: requests.Session | None = None) -
             and (p := cls(session)).available()]
 
 
-def build_post(meta: dict, body_markdown: str, devto_url: str, image_url: str, disclosure: str | None,
+def build_post(meta: dict, body_markdown: str, canonical_url: str, image_url: str, disclosure: str | None,
                cover_url: str = "") -> dict:
     """Everything a platform needs. `body_markdown` already has absolute image URLs."""
     tool, tool_url = meta.get("tool", "Denwix"), meta.get("tool_url", "https://denwix.com/")
-    lead = f"*Originally published on [dev.to]({devto_url}).*\n\n" if devto_url else ""
     tail = f"\n\n**Try it yourself:** [{tool} on Denwix]({tool_url}). It is free and runs in your browser.\n"
     if disclosure:
         tail += f"\n---\n\n*{disclosure}*\n"
-    full_md = lead + body_markdown.strip() + tail
+    full_md = body_markdown.strip() + tail
     return {"title": meta.get("title", ""), "description": meta.get("description", ""),
             "tags": [re.sub(r"[^a-z0-9 ]", "", t.lower()).strip() for t in meta.get("tags", []) if t][:5],
-            "markdown": full_md, "html": to_html(full_md), "canonical": devto_url,
-            "link": devto_url or tool_url, "cover_url": cover_url, "tool_url": tool_url, "tool": tool,
+            "markdown": full_md, "html": to_html(full_md), "canonical": canonical_url,
+            "link": canonical_url or tool_url, "cover_url": cover_url, "tool_url": tool_url, "tool": tool,
             "subtitle": meta.get("subtitle", ""),
             "takeaways": takeaways(body_markdown)}
 

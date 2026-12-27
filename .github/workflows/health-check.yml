@@ -1,6 +1,6 @@
 name: Health check
 
-# Watchdog for the autopilot. Every day it looks at data/history.json: if nothing was published on dev.to for
+# Watchdog for the autopilot. Every day it looks at data/history.json: if nothing was published for
 # 2 days it opens (or updates) a GitHub issue, which emails the repo owner; it closes the issue once publishing
 # works again. It also starts a self-repair publisher run. Scheduled workflows in a repo with no commits for
 # 60 days are paused by GitHub; the publisher commits every run, so that never happens while it works.

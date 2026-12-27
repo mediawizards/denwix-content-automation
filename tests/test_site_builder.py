@@ -23,9 +23,8 @@ def make_article(root, name, status, dry=False, check_ok=None):
 
 
 def test_blog_lists_only_verified_posts(settings, tmp_path, monkeypatch):
-    settings["publishing"]["devto"]["account_closed"] = False
     live = make_article(tmp_path, "live", "published")
-    live["destinations"] = {"devto": {"url": "https://dev.to/denwix/live"}}
+    live["destinations"] = {"devto": {"url": "https://dev.to/denwix/live"}, "wordpress": {"url": "https://w.example/live"}}
     entries = [live,
                make_article(tmp_path, "dry", "generated", dry=True),
                make_article(tmp_path, "failed", "check_failed", check_ok=False)]
@@ -40,6 +39,6 @@ def test_blog_lists_only_verified_posts(settings, tmp_path, monkeypatch):
     assert "Title live" in index and "Title dry" not in index and "Title failed" not in index
     post = (out / "posts" / "live" / "index.html").read_text(encoding="utf-8")
     assert "<table>" in post and 'src="screenshots/tool-interface.png"' in post
-    assert "BlogPosting" in post and 'rel="canonical" href="https://dev.to/denwix/live"' in post
+    assert "BlogPosting" in post and 'rel="canonical" href="https://w.example/live"' in post
     assert (out / "posts" / "live" / "screenshots" / "cover-v2.png").exists()
     assert "posts/live/" in (out / "sitemap.xml").read_text() and "<item>" in (out / "feed.xml").read_text()

@@ -1,4 +1,4 @@
-"""Branded cover image (1000x420, dev.to cover size): title, tool name, denwix.com and a screenshot card."""
+"""Branded cover image (1000x420): title, tool name, denwix.com and a screenshot card."""
 from __future__ import annotations
 
 import logging

@@ -9,7 +9,6 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import hashlib
 import logging
 import os
 import random
@@ -31,7 +30,7 @@ from .duplicate_detector import DuplicateDetector, minhash
 from .gemini_writer import GeminiError, GeminiWriter
 from .cover_image import COVER_NAME, make_cover
 from .daily_promo import post_daily_promo
-from .devto_publisher import DevtoPublisher, devto_tags, prepare_body
+from .blog_publisher import BlogPublisher, prepare_body, short_tags
 from .prepublish_checker import check_article, url_ok
 from .readability_check import score as readability_score
 from .medium_publisher import PublishResult
@@ -49,8 +48,6 @@ def parse_args(argv=None):
     p.add_argument("--scan-only", action="store_true", help="only scan the website")
     p.add_argument("--skip-scan", action="store_true", help="use the existing tools database")
     p.add_argument("--no-screenshots", action="store_true", help="skip Playwright (debugging only)")
-    p.add_argument("--refresh-devto-images", action="store_true",
-                   help="add screenshots to dev.to posts that were published without them")
     return p.parse_args(argv)
 
 
@@ -67,8 +64,6 @@ def run(argv=None) -> int:
     dry_run = args.dry_run or os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
     log_path = setup_logging(settings.get("logging", {}).get("level", "INFO"))
     log.info("Run started (dry_run=%s) log=%s", dry_run, log_path.name)
-    if args.refresh_devto_images:
-        return refresh_devto_images(settings)
 
     fetcher = Fetcher(settings)
     scanner = DenwixScanner(settings, fetcher)
@@ -85,11 +80,6 @@ def run(argv=None) -> int:
         log.error("No tools in data/tools.json; cannot write articles (website unreachable or blocked?)")
         return 2
 
-    if not dry_run and "devto" in settings["publishing"].get("destinations", []):
-        try:
-            refresh_devto_images(settings)  # self-repair: older posts that went out without screenshots
-        except Exception:  # noqa: BLE001
-            log.exception("Image refresh failed")
     history = read_json(HISTORY_PATH, {"articles": []})
     history.setdefault("articles", [])
     site_titles = [a.get("title", "") for a in tools_db.get("site_articles", {}).values()]
@@ -97,16 +87,16 @@ def run(argv=None) -> int:
     host = urlparse(settings["site"]["base_url"]).netloc.lower()
     links = BacklinkManager(settings, tools_db, LinkVerifier(fetcher, host))
     destinations = settings["publishing"].get("destinations", [])
-    factories = {"medium": MediumPublisher, "devto": DevtoPublisher}
+    factories = {"medium": MediumPublisher, "blog": BlogPublisher}
     publishers = {} if dry_run else {d: factories[d](settings) for d in destinations if d in factories}
     if publishers:
         safely("retry of unpublished articles", retry_unpublished, settings, history, publishers, links)
-        # Gemini quota goes to today's dev.to articles first; platform variants wait until they are out.
+        # Gemini quota goes to today's main article first; platform variants follow later in the same run.
         from .scheduler import daily_target, done_today
         today = local_now(settings).date()
         variants_ok = args.count == 0 or done_today(settings, history, today) >= daily_target(settings, today)
         if not variants_ok:
-            log.info("Platform articles wait until today's dev.to articles are published (Gemini quota)")
+            log.info("Today's main article is written first, platform articles follow (Gemini quota)")
         safely("ZyVOP drafts", publish_zyvop_drafts, settings)
         safely("cross-posting", cross_post_recent, settings, history, tools_db, links, detector,
                lambda: lazy_writer(settings), 7, variants_ok)
@@ -267,10 +257,10 @@ def publish_entry(settings, entry, title, description, tags, body, article_dir: 
             has_images = shots_dir.exists() and any(shots_dir.iterdir())
             image_url = image_dir_url(settings, article_dir) if has_images and push_files(article_dir) else ""
             cover_url = f"{image_url}/screenshots/{COVER_NAME}" if image_url and (shots_dir / COVER_NAME).exists() else ""
-            report = check_article(settings=settings, title=title, description=description, tags=devto_tags(tags),
+            report = check_article(settings=settings, title=title, description=description, tags=short_tags(tags),
                                    body=prepare_body(body_out, image_url), article_dir=article_dir, host=host,
                                    link_ok=links.verifier.verify, image_ok=lambda u: url_ok(u, want_image=True),
-                                   cover_url=cover_url, own_titles=pub.my_titles(), disclosure=disclosure,
+                                   cover_url=cover_url, own_titles=[], disclosure=disclosure,
                                    previous=earlier_articles(article_dir), source_text=source_text_for(entry),
                                    focus_keyword=read_json(article_dir / "meta.json", {}).get("focus_keyword", ""))
             meta_path = article_dir / "meta.json"
@@ -278,7 +268,7 @@ def publish_entry(settings, entry, title, description, tags, body, article_dir: 
             meta["prepublish_check"] = report.as_dict()
             write_json(meta_path, meta)
             if report.ok:
-                res = pub.publish(title, body_out, tags, description, image_dir_url=image_url, main_image=cover_url)
+                res = pub.publish(article_dir)
             else:
                 res = PublishResult(False, "check_failed", "pre-publish check failed: " + "; ".join(report.errors[:5]))
             extra = {"images": bool(image_url), "check_ok": report.ok}
@@ -329,7 +319,7 @@ def originality_problem(settings: dict, markdown_text: str, tool_url: str) -> st
     return None
 
 
-HTML_STYLE = 3  # bump to re-send earlier posts once (3: AI line removed off dev.to, ZyVOP drafts go live)
+HTML_STYLE = 3  # bump to re-send earlier posts once (3: AI line removed, ZyVOP drafts go live)
 
 
 def restyle_full_posts(settings: dict, history: dict) -> None:
@@ -388,11 +378,11 @@ def lazy_writer(settings: dict):
 
 def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = None, links=None, detector=None,
                       get_writer=None, days: int = 7, variants: bool = True) -> None:
-    """Share every article published on dev.to in the last `days` days on the enabled platforms.
+    """Share every main article of the last `days` days on the enabled platforms.
 
     Full-article platforms each get their OWN article: Gemini writes a new piece about the same tool from a
     different angle, it passes the same originality and pre-publish checks, and only then goes out.
-    Mastodon and Bluesky get a short post linking to the dev.to article. Failures retry on later runs."""
+    Mastodon and Bluesky get a short post linking to the tool page. Failures retry on later runs."""
     from .syndication import build_post, enabled_platforms, gave_up, syndicate
 
     platforms = enabled_platforms(settings)
@@ -405,9 +395,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
     disclosure = a.get("ai_disclosure_text") if a.get("ai_disclosure", True) else None
     now = local_now(settings)
     pending: dict[str, list] = {p.name: [] for p in full}
-    dev_closed = settings["publishing"].get("devto", {}).get("account_closed", False)
     for entry in reversed(list(history.get("articles", []))):  # newest first
-        dev = (entry.get("destinations") or {}).get("devto") or {}
         when = parse_iso(entry.get("published_at") or entry.get("created_at"))
         if (entry.get("status") not in ("published", "publish_unavailable", "publish_failed") or entry.get("variant_of")
                 or not entry.get("path") or not when or (now - when).days > days):
@@ -416,17 +404,15 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
         if not (article_dir / "article.md").exists():
             continue
         meta = read_json(article_dir / "meta.json", {})
-        # The other platforms do not depend on dev.to: an article that passed the check but could not go live
-        # there (key rejected, account closed) still counts. A closed account's links are never shared.
+        # An article that passed the check counts even if it is not marked published yet.
         if entry["status"] != "published" and not (meta.get("prepublish_check") or {}).get("ok"):
             continue
-        dev_url = "" if dev_closed else (dev.get("url") or "")
         if link_only:
-            image_url = image_dir_url(settings, article_dir) if dev.get("images") else ""
+            image_url = image_dir_url(settings, article_dir) if (article_dir / "screenshots").exists() else ""
             cover = f"{image_url}/screenshots/{COVER_NAME}" if image_url and (article_dir / "screenshots" / COVER_NAME).exists() else ""
             body = prepare_body(article_body_from_file(article_dir), image_url)
             due = [p for p in link_only if rested(settings, history, p, now.date())]
-            syndicate(entry, build_post(meta, body, dev_url, image_url, None, cover), due)
+            syndicate(entry, build_post(meta, body, "", image_url, None, cover), due)
         if not full or not variants or tools_db is None or get_writer is None:
             continue
         for platform in full:
@@ -457,7 +443,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
         try:
             writer = get_writer()
             new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
-                                  None)  # AI line only on dev.to (its rules); ZyVOP gets ai_disclosure in frontmatter
+                                  None)  # no AI line on the platforms; ZyVOP gets ai_disclosure in frontmatter
         except Exception as exc:  # noqa: BLE001
             if "out of quota" in str(exc):
                 log.warning("Gemini quota is used up; the remaining platform articles wait for the next run")
@@ -500,7 +486,7 @@ def publish_zyvop_drafts(settings: dict) -> None:
 def variant_budget(settings: dict, platforms: int) -> int:
     """How many platform articles one run may write, worked out from the Gemini quota.
 
-    Daily requests = keys x requests_per_key_per_day. Today's dev.to articles come first; what is left is
+    Daily requests = keys x requests_per_key_per_day. Today's main articles come first; what is left is
     shared by the runs of the day. A number in max_new_articles_per_run overrides this."""
     syn = settings["publishing"].get("syndication", {})
     fixed = syn.get("max_new_articles_per_run", "auto")
@@ -510,10 +496,10 @@ def variant_budget(settings: dict, platforms: int) -> int:
     keys = sum(1 for n in ["GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{i}" for i in range(2, 10)] if os.environ.get(n))
     per_article = max(1, int(g.get("requests_per_article", 5)))
     articles_per_day = max(1, keys) * int(g.get("requests_per_key_per_day", 20)) // per_article
-    devto = int(settings["articles"].get("per_day_max", 3))
+    main = int(settings["articles"].get("per_day_max", 3))
     runs = max(1, int(settings["schedule"].get("runs_per_day", 3)))
-    need = devto * platforms  # every platform gets one article per dev.to article
-    return max(1, -(-min(need, max(0, articles_per_day - devto)) // runs))
+    need = main * platforms  # every platform gets one article per main article
+    return max(1, -(-min(need, max(0, articles_per_day - main)) // runs))
 
 
 def ease_of(markdown: str, settings: dict) -> float:
@@ -664,7 +650,7 @@ def retry_unpublished(settings, history, publishers, links, max_retries: int = 3
 
 
 def image_dir_url(settings: dict, article_dir: Path) -> str:
-    base = settings["publishing"].get("devto", {}).get("image_base_url", "").rstrip("/")
+    base = settings["publishing"].get("image_base_url", "").rstrip("/")
     if not base:
         return ""
     return f"{base}/{article_dir.relative_to(ARTICLES_DIR.parent).as_posix()}"
@@ -691,46 +677,6 @@ def push_files(article_dir: Path) -> bool:
             return True
         time.sleep(10 * (attempt + 1))
     return False
-
-
-def refresh_devto_images(settings: dict) -> int:
-    history = read_json(HISTORY_PATH, {"articles": []})
-    pub = DevtoPublisher(settings)
-    a = settings["articles"]
-    disclosure = a.get("ai_disclosure_text") if a.get("ai_disclosure", True) else None
-    fixed = 0
-    for entry in history.get("articles", []):
-        dev = (entry.get("destinations") or {}).get("devto") or {}
-        if dev.get("status") != "published" or not dev.get("id") or not entry.get("path"):
-            continue
-        article_dir = ARTICLES_DIR.parent / entry["path"]
-        md_file = article_dir / "article.md"
-        if not md_file.exists() or not (article_dir / "screenshots").exists():
-            continue
-        shots = article_dir / "screenshots"
-        if not (shots / COVER_NAME).exists() and (shots / "tool-interface.png").exists():
-            meta = read_json(article_dir / "meta.json", {})
-            make_cover(meta.get("title", entry.get("title", "")), meta.get("tool", entry.get("tool_name", "")),
-                       shots / "tool-interface.png", shots / COVER_NAME)
-            (shots / "cover.png").unlink(missing_ok=True)
-            push_files(article_dir)
-        cover = f"{image_dir_url(settings, article_dir)}/screenshots/{COVER_NAME}" if (shots / COVER_NAME).exists() else ""
-        body = article_body_from_file(article_dir).strip() + (f"\n\n---\n\n*{disclosure}*\n" if disclosure else "\n")
-        digest = hashlib.sha256((body + cover).encode("utf-8")).hexdigest()[:16]
-        if dev.get("images") and dev.get("body_hash") == digest:
-            continue  # live post already matches the article in the repo
-        res = pub.update_body(dev["id"], body, image_dir_url(settings, article_dir), main_image=cover)
-        if res.success:
-            dev["images"] = True
-            dev["body_hash"] = digest
-            dev["checked_hash"] = True
-            fixed += 1
-            log.info("Synced dev.to post with the repo article: %s", res.url)
-        else:
-            log.error("Could not update %s: %s", dev.get("url"), res.reason)
-    write_json(HISTORY_PATH, history)
-    step_summary(["### dev.to image refresh", "", f"Posts updated: {fixed}"])
-    return 0
 
 
 def main() -> None:

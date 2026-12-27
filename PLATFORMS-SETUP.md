@@ -1,8 +1,8 @@
 # Cross-posting setup
 
-Every article that goes live on dev.to is also posted to each platform below that has its secrets.
+For every main article on the GitHub Pages blog an own article goes to each platform below that has its secrets.
 Nothing else needs changing: add the secrets and the next run (or a catch-up run) posts the last 7 days of
-articles there. Each copy starts with "Originally published on dev.to" and ends with the Denwix tool link.
+articles there. Each one ends with the Denwix tool link.
 
 Add every secret here: https://github.com/mediawizards/denwix-content-automation/settings/secrets/actions/new
 (Name = the bold name below, Secret = the value.)
@@ -75,7 +75,7 @@ Add every secret here: https://github.com/mediawizards/denwix-content-automation
 
 ## Ghost (only if you run a Ghost site)
 Ghost Admin → Settings → Integrations → **Add custom integration** `Denwix`. Copy **Admin API key** and
-**API URL**. Secrets: `GHOST_ADMIN_KEY`, `GHOST_ADMIN_URL`. Ghost copies use the dev.to post as canonical URL.
+**API URL**. Secrets: `GHOST_ADMIN_KEY`, `GHOST_ADMIN_URL`. 
 
 ## Misskey (5 minutes)
 1. Sign up at https://misskey.io, then Settings -> API -> Generate access token.

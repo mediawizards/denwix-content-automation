@@ -52,14 +52,13 @@ Medium's rules ask for AI-assisted writing to be disclosed. Each `medium.md` end
 - **Pre-publish checker** (`src/prepublish_checker.py`) runs before every post and blocks it on any error: title
   length, word count, section count, H1 in body, unclosed code, leftover markers or placeholders, missing
   disclosure, image files and hosted image/cover URLs (HTTP 200 image), alt text, back-to-back images, every link is
-  Denwix and live, at least one Denwix link, and no near-identical title already on the dev.to account. The report
+  Denwix and live, at least one Denwix link, and no copying from earlier articles. The report
   is saved in `meta.json` (`prepublish_check`).
 
 ## Self-repair
 
 - A failed article is replaced by the next topic, so the daily count is still met (spare topics are planned).
 - Each run first retries, for up to 7 days and 3 tries, any article whose publish or check failed.
-- Each run updates older dev.to posts that went out without screenshots.
 - If the main step fails, the workflow waits 2 minutes and retries with the stored site data.
 - Two catch-up runs (14:00 and 19:00 PKT) only make up articles the morning run missed.
 - Retired Gemini models are replaced automatically by the newest available flash model.
