@@ -1,0 +1,129 @@
+import json
+from datetime import datetime, timezone
+from types import SimpleNamespace
+from zoneinfo import ZoneInfo
+
+import pytest
+
+from src import bookmark_poster as bp
+from src.common import read_json, write_json
+
+LOGIN = ('<form action="https://b.example/login" method="post"><input name="username"><input type="hidden" name="resubmit" value="">'
+         '<input type="password" name="password"><input type="submit" name="submit" value="Login"></form>')
+SUBMIT = ('<form action="/submit" method="post"><input type="hidden" name="tok" value="t1"><input name="title"><input name="url">'
+          '<select name="category"><option value="">Pick</option><option value="2">Search Engine Optimization</option>'
+          '<option value="4">Technology</option></select><input name="tag"><textarea name="description"></textarea>'
+          '<input type="submit" name="submit" value="Go"></form>')
+PAGES = {"tools": [{"url": f"https://denwix.com/{n}/", "name": n, "title": n, "meta_description": "about " * 10 + n} for n in ("seo-checker", "json-viewer", "qr", "gzip", "b64")]
+         + [{"url": "https://denwix.com/de/x/", "meta_description": "x" * 60}, {"url": "https://denwix.com/privacy-policy/", "meta_description": "x" * 60}]}
+CONF = {"publishing": {"bookmarks": {"per_day": 10, "max_per_run": 4, "pause_seconds": 0}}, "schedule": {"timezone": "Asia/Karachi"}}
+NOON = datetime.now(timezone.utc).replace(hour=9, minute=0)
+
+
+class Web:
+    """A small copy of the bookmarking site."""
+
+    def __init__(self, password="pw", submit=SUBMIT, show=True):
+        self.headers, self.password, self.submit, self.show, self.ok, self.sent = {}, password, submit, show, False, []
+
+    def request(self, method, url, data=None, **kw):
+        text, at = "<p>home</p>", url
+        if method == "POST" and url.endswith("/login"):
+            self.ok = data["password"] == self.password and data["resubmit"] == "" and data["submit"] == "Login"
+        elif url.endswith("/login"):
+            text = LOGIN
+        elif url.endswith("/submit"):
+            text = self.submit if self.ok else LOGIN
+            if method == "POST":
+                self.sent.append(data)
+                text = f'<a href="/story/s{len(self.sent)}">{data["title"]}</a>' if self.show else "<p>?</p>"
+        return SimpleNamespace(status_code=200, text=text, url=at)
+
+
+class AI:
+    n = 0
+
+    def complete(self, system, prompt):
+        AI.n += 1
+        words = " ".join(f"w{chr(97 + AI.n % 26)}{chr(97 + AI.n // 26)}{chr(97 + i)}" for i in range(25)).replace("0", "")
+        return json.dumps({"title": "A listing title that is long enough", "description": words + " " + words[:40], "tags": ["seo", "web, tools"]})
+
+
+@pytest.fixture
+def go(tmp_path, monkeypatch):
+    monkeypatch.setattr(bp, "LOG_PATH", tmp_path / "b.json")
+    monkeypatch.setattr(bp, "TOOLS_PATH", tmp_path / "t.json")
+    write_json(bp.TOOLS_PATH, PAGES)
+    monkeypatch.setenv("BOOKMARK_ACCOUNTS", "https://b.example/ | me | pw")
+
+    def call(web, **kw):
+        return bp.run(CONF, ai=AI(), make_site=lambda a: bp.Site(a, web), sleep=lambda s: None, now=NOON, **kw)
+    return call
+
+
+def test_accounts():
+    got = bp.accounts("www.b.example | me | p|w\n\nbroken line")
+    assert [(a["site"], a["base"], a["password"]) for a in got] == [("b.example", "https://www.b.example/", "p|w")]
+
+
+def test_shared_password_and_own_login(monkeypatch):
+    monkeypatch.setenv("BOOKMARK_ACCOUNTS", "b.example | other | x")
+    monkeypatch.setenv("BOOKMARK_PASSWORD", "pw")
+    got = bp.all_accounts({"username": "me", "sites": ["www.b.example", "c.example"]})
+    assert [(a["site"], a["user"], a["password"]) for a in got] == [("b.example", "other", "x"), ("c.example", "me", "pw")]
+
+
+def test_pages_skip_languages_and_legal():
+    assert len(bp.pages(PAGES)) == 5
+
+
+def test_posts_and_never_repeats(go):
+    web = Web()
+    assert go(web) == 0
+    assert len(web.sent) == 4
+    first = web.sent[0]
+    assert first["url"] == "https://denwix.com/seo-checker/" and first["category"] == "2" and first["tok"] == "t1" and first["tag"] == "seo, web tools"
+    assert web.sent[1]["category"] == "4"
+    assert go(web) == 0
+    assert len({s["url"] for s in web.sent}) == len(web.sent) == 5
+    assert read_json(bp.LOG_PATH, {})["posts"][0]["story"] == "https://b.example/story/s1"
+
+
+def test_dry_run_sends_nothing(go):
+    web = Web()
+    assert go(web, dry_run=True) == 0 and not web.sent and not bp.LOG_PATH.exists()
+
+
+def test_wrong_password_captcha_and_missing_story(go, capsys):
+    assert go(Web(password="other")) == 1
+    assert "login refused" in capsys.readouterr().out
+    web = Web(submit=SUBMIT.replace("</form>", '<div class="g-recaptcha"></div></form>'))
+    assert go(web) == 1 and not web.sent
+    web = Web(show=False)
+    assert go(web) == 1 and len(web.sent) == 1
+
+
+def test_password_only_goes_to_the_same_site():
+    with pytest.raises(bp.SiteProblem):
+        bp.Site(bp.accounts("b.example | me | pw")[0], Web()).open("POST", "https://evil.example/login", data={})
+
+
+def test_allowance_grows_over_the_day():
+    tz, conf = ZoneInfo("Asia/Karachi"), CONF["publishing"]["bookmarks"]
+    at = lambda h: datetime(2026, 12, 27, h, 23, tzinfo=tz)  # noqa: E731
+    posts = []
+    total = []
+    for h in (8, 11, 14, 17, 20, 22):
+        n = bp.allowance(posts, "b", conf, tz, at(h))
+        posts += [{"site": "b", "at": at(h).astimezone(timezone.utc).isoformat()}] * n
+        total.append(n)
+    assert total == [2, 2, 2, 2, 2, 0]
+
+
+def test_text_rules():
+    page = {"url": "u", "name": "n", "about": "one two three four five six seven eight nine ten " * 4}
+    ok = {"title": "A title that is long enough", "tags": [], "description": "fresh words here " * 11}
+    assert bp.text_problem(ok, page, []) == ""
+    assert "number" in bp.text_problem({**ok, "title": "Trusted by 5000 companies"}, page, [])
+    assert "repeats" in bp.text_problem({**ok, "description": page["about"]}, page, [])
+    assert "repeats" in bp.text_problem(ok, page, [ok["description"]])

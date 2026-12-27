@@ -117,6 +117,7 @@
     "same_day_tool_similarity_threshold": 0.6
   },
   "publishing": {
+    "bookmarks": {"enabled": true, "per_day": 10, "max_per_run": 4, "pause_seconds": 60, "username": "denwix", "sites": ["www.bookmarkingfree.com", "www.mbookmarking.com", "fastbookmarkings.com", "www.sbookmarking.com", "www.newsocialbookmarkingsite.com", "www.pbookmarking.com", "www.starbookmarking.com", "www.realbookmarking.com", "www.abookmarking.com", "www.letsdobookmark.com", "www.ubookmarking.com", "www.ybookmarking.com"]},
     "misskey": {
       "enabled": true,
       "instance": "https://misskey.io",
