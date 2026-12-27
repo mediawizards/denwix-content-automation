@@ -9187,8 +9187,8 @@
       },
       "urls": {},
       "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'",
-      "retries": 3,
-      "retry_at": "2026-12-24T19:57:44+00:00"
+      "retries": 1,
+      "retry_at": "2026-12-27T05:08:27+00:00"
     },
     {
       "id": "95a23a348ee2",
@@ -13585,6 +13585,105 @@
       "urls": {
         "wix": "https://headless-slfunsakgoo-subhanidaniyal02-1410.wix-site-host.com/how-web-developers-can-streamline-image-uploads-with-avif-to-jpg.html"
       }
+    },
+    {
+      "id": "d736f07e4478",
+      "tool_url": "https://denwix.com/blog/what-is-schema-markup/",
+      "tool_name": "What Is Schema Markup? Structured Data Guide",
+      "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+      "created_at": "2026-12-27T05:12:33+00:00",
+      "status": "publish_unavailable",
+      "dry_run": false,
+      "title": "Schema Markup Use Cases for Web Developers",
+      "path": "articles/blog-what-is-schema-markup/2026-12-27-schema-markup-use-cases-for-web-developers",
+      "words": 1505,
+      "screenshots": 3,
+      "minhash": [
+        255390345294871,
+        21029924867179804,
+        12115367230803172,
+        165465716774372,
+        1831152868643211,
+        7387009121398694,
+        2090369690964509,
+        9627306315661830,
+        2874547345675362,
+        2304766792885779,
+        14508875053923893,
+        34906232790410799,
+        8852557949085142,
+        8065908443410008,
+        24726857587334943,
+        24648467257649351,
+        11256994183630269,
+        7123229201684130,
+        6927966038897631,
+        10967348802130581,
+        46075244937757231,
+        184586723805313,
+        3664417464236421,
+        2742498395796506,
+        2463783270267479,
+        1635186273584016,
+        7213914451005141,
+        4596152030677614,
+        1044984598877624,
+        18945338158032954,
+        13575382291540411,
+        19570192046069312,
+        4143454614332536,
+        7230875832187964,
+        33836713193261661,
+        2733196731573319,
+        12712840775323481,
+        12244816074834222,
+        10704478679075197,
+        22918432856487108,
+        1281069509758001,
+        7085643226311021,
+        4891117343545742,
+        7753878289924359,
+        35447367351856515,
+        7094547926762415,
+        8349064832929089,
+        18323843296332943,
+        1160644540106278,
+        60173108872967001,
+        8915754681959885,
+        23841009388249034,
+        8237438074892928,
+        11928931379190492,
+        29473911154559173,
+        9878070123989803,
+        9091340385813362,
+        314195509205617,
+        38711264715118598,
+        15511034110398114,
+        17407020673161159,
+        12771429259196918,
+        12581309633572623,
+        19007169025916520
+      ],
+      "tags": [
+        "web development",
+        "structured data",
+        "schema markup",
+        "seo"
+      ],
+      "destinations": {
+        "devto": {
+          "status": "unavailable",
+          "url": null,
+          "id": null,
+          "reason": "dev.to rejected DEVTO_API_KEY (HTTP 401)",
+          "publish_status": null,
+          "images": true,
+          "check_ok": true
+        }
+      },
+      "urls": {},
+      "publish_reason": "devto: dev.to rejected DEVTO_API_KEY (HTTP 401)",
+      "syndication": {}
     }
   ],
   "daily_promos": [
@@ -13758,6 +13857,28 @@
       "copy": "gemini",
       "reason": null,
       "at": "2026-12-25T19:49:00+00:00"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://denwix.com/bitwise-calculator/",
+      "name": "Bitwise Calculator",
+      "status": "failed",
+      "id": null,
+      "post_url": null,
+      "copy": "gemini",
+      "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
+      "at": "2026-12-27T05:12:33+00:00"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://denwix.com/bitwise-calculator/",
+      "name": "Bitwise Calculator",
+      "status": "failed",
+      "id": null,
+      "post_url": null,
+      "copy": "gemini",
+      "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
+      "at": "2026-12-27T05:27:57+00:00"
     }
   ]
 }

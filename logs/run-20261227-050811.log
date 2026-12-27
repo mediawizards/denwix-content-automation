@@ -1,0 +1,45 @@
+2026-12-27T05:08:11Z INFO    [main] Run started (dry_run=False) log=run-20261227-050811.log
+2026-12-27T05:08:27Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-27T05:08:27Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-27T05:08:27Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T05:08:27Z ERROR   [main] Could not update https://dev.to/denwix/how-to-convert-avif-to-jpg-for-upload-forms-denwix-2jom: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T05:08:27Z ERROR   [main] Could not update https://dev.to/denwix/how-to-fit-the-ip-address-converter-into-your-network-troubleshooting-workflow-362b: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T05:08:27Z INFO    [main] Self-repair: retrying publish of 'Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code' (attempt 1)
+2026-12-27T05:08:27Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-27T05:08:29Z ERROR   [checker] Check failed: placeholder or leftover marker: '}}'
+2026-12-27T05:08:29Z INFO    [checker] Check note: no screenshots in the article
+2026-12-27T05:08:29Z INFO    [checker] Check note: title is 65 characters (Yoast prefers 60 or fewer)
+2026-12-27T05:08:29Z INFO    [checker] Pre-publish check FAILED (1 errors, 2 warnings)
+2026-12-27T05:08:29Z WARNING [main] Not published to devto: pre-publish check failed: placeholder or leftover marker: '}}'
+2026-12-27T05:08:29Z INFO    [main] Platform articles wait until today's dev.to articles are published (Gemini quota)
+2026-12-27T05:12:32Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T05:12:33Z WARNING [promo] Daily tool post failed: mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token
+2026-12-27T05:12:33Z INFO    [scheduler] Articles to create this run: 1
+2026-12-27T05:12:33Z INFO    [main] === What Is Schema Markup? Structured Data Guide | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-27T05:12:33Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-27T05:16:29Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-27T05:16:29Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 37 (Hard), needs 60+; 19% of words have 3+ syllables
+2026-12-27T05:16:29Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-27T05:16:42Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-27T05:18:03Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T05:18:14Z INFO    [screenshots] Saved tool-interface.png (152 KB)
+2026-12-27T05:18:14Z INFO    [screenshots] Saved page-guide.png (185 KB)
+2026-12-27T05:18:15Z INFO    [screenshots] Saved full-page.png (881 KB)
+2026-12-27T05:18:15Z INFO    [cover] Cover image saved (75 KB)
+2026-12-27T05:18:23Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-27T05:18:23Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T05:18:23Z WARNING [main] Not published to devto: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T05:18:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-27T05:18:38Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-27T05:27:56Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-27T05:27:57Z WARNING [promo] Daily tool post failed: mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token
+2026-12-27T05:27:57Z INFO    [main] Run finished: 1/1 articles created
