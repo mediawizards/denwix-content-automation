@@ -282,9 +282,10 @@ def enter(accs: list[dict], make_site) -> list[tuple]:
         return list(pool.map(one, accs))
 
 
-def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=time.sleep, now: datetime | None = None) -> int:
+def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=time.sleep, now: datetime | None = None,
+        only: str = "") -> int:
     conf = settings["publishing"]["bookmarks"]
-    accs = all_accounts(conf)
+    accs = [a for a in all_accounts(conf) if only in ("", a["site"])]
     for a in accs:
         print(f"::add-mask::{a['password']}")
     state = read_json(LOG_PATH, {})
@@ -316,7 +317,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
     tz = ZoneInfo(settings["schedule"].get("timezone", "UTC"))
     code, live, plan = 0, [], {}
     for n, a in enumerate(accs):
-        left = allowance(posts, a["site"], conf, tz, now)
+        left = 1 if only else allowance(posts, a["site"], conf, tz, now)
         done = {p["url"] for p in posts if p["site"] == a["site"]}
         start = n * 19 % max(1, len(all_pages))  # each site starts at another page, so they never show the same ones together
         todo = [p for p in all_pages[start:] + all_pages[:start] if p["url"] not in done]
@@ -358,9 +359,10 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--only", default="", help="one site, one post right now")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
-    return run(load_settings(), args.dry_run)
+    return run(load_settings(), args.dry_run, only=args.only.strip().lower().removeprefix("www."))
 
 
 if __name__ == "__main__":

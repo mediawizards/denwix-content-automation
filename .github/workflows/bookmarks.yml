@@ -10,6 +10,10 @@ on:
         description: "Only test the logins and show sample texts, submit nothing"
         type: boolean
         default: true
+      only:
+        description: "One site, for example ybookmarking.com: sends one post there right now"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -39,11 +43,12 @@ jobs:
           BOOKMARK_PASSWORD: ${{ secrets.BOOKMARK_PASSWORD }}
           BOOKMARK_ACCOUNTS: ${{ secrets.BOOKMARK_ACCOUNTS }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ONLY: ${{ inputs.only }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
         run: |
           args=""
           if [ "$DRY_RUN" = "true" ]; then args="--dry-run"; fi
-          python -m src.bookmark_poster $args
+          python -m src.bookmark_poster $args --only "$ONLY"
       - name: Save the log
         if: always()
         run: |

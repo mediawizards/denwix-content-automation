@@ -89,6 +89,12 @@ def test_posts_and_never_repeats(go):
     assert read_json(bp.LOG_PATH, {})["posts"][0]["story"] == "https://b.example/story/s1"
 
 
+def test_only_sends_one(go):
+    web = Web()
+    assert go(web, only="b.example") == 0 and len(web.sent) == 1
+    assert go(web, only="other.example") == 0 and len(web.sent) == 1
+
+
 def test_dry_run_sends_nothing(go):
     web = Web()
     assert go(web, dry_run=True) == 0 and not web.sent and not bp.LOG_PATH.exists()
