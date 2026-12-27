@@ -23,7 +23,8 @@ NOON = datetime.now(timezone.utc).replace(hour=9, minute=0)
 
 class Web:
     answer = None
-    crash = False
+    crash = wall = False
+    logout_after = down = calls = 0
     """A small copy of the bookmarking site."""
 
     def __init__(self, password="pw", submit=SUBMIT, show=True):
@@ -31,6 +32,12 @@ class Web:
 
     def request(self, method, url, data=None, files=None, **kw):
         text, at = "<p>home</p>", url
+        self.calls += 1
+        if self.wall:
+            return SimpleNamespace(status_code=403, text="Checking your browser", url=at, headers={})
+        if self.down:
+            self.down -= 1
+            return SimpleNamespace(status_code=401, text="", url=at, headers={})
         if method == "POST" and url.endswith("/login"):
             self.ok = data["password"] == self.password and data["resubmit"] == "" and data["submit"] == "Login"
         elif url.endswith("/login"):
@@ -44,6 +51,8 @@ class Web:
                 data = {k: v[1] for k, v in files.items()}
                 assert "submit" not in data and kw["headers"]["X-Requested-With"] == "XMLHttpRequest"
                 self.sent.append(data)
+                if len(self.sent) == self.logout_after:
+                    self.ok = False
                 if self.crash:
                     return SimpleNamespace(status_code=500, text="", url=at, headers={})
                 if self.answer:
@@ -93,26 +102,77 @@ def test_pages_skip_languages_and_legal():
     assert len(bp.pages(PAGES, {})) == 5
 
 
-def test_posts_and_never_repeats(go):
+def test_posts_each_page_once_and_then_starts_again(go, monkeypatch):
+    monkeypatch.setattr(bp, "allowance", lambda *a: 4)
     web = Web()
-    assert go(web) == 0
-    assert len(web.sent) == 4
-    first = web.sent[0]
-    assert first["url"] == "https://denwix.com/seo-checker/" and first["category"] == "2" and first["tok"] == "t1" and first["tag"] == "seo-checker, seo, web tools"
-    assert web.sent[1]["category"] == "4"
-    assert go(web) == 0
-    assert len({s["url"] for s in web.sent}) == len(web.sent) == 5
-    assert read_json(bp.LOG_PATH, {})["posts"][0]["story"] == "https://b.example/story/s1"
+    for _ in range(3):
+        assert go(web) == 0
+    urls = [x["url"] for x in web.sent]
+    assert len(urls) == 12 and len(set(urls[:5])) == 5 and urls[5:10] == urls[:5]  # a new round in the same order, never stops
+    assert len({x["description"] for x in web.sent}) == len({x["title"] for x in web.sent}) == 12
+    seo = next(x for x in web.sent if "seo-checker" in x["url"])
+    assert seo["category"] == "2" and seo["tok"] == "t1" and seo["tag"].startswith("seo-checker, ")
+    assert next(x for x in web.sent if "gzip" in x["url"])["category"] == "4"
+
+
+def test_old_months_move_to_the_archive_and_still_count(go):
+    old = [{"site": "b.example", "url": f"https://denwix.com/{n}/", "title": n, "description": "d " + n, "tags": [], "story": "x",
+            "at": "2020-01-05T00:00:00+00:00"} for n in ("seo-checker", "json-viewer", "qr", "gzip")]
+    write_json(bp.LOG_PATH, {"posts": old})
+    web = Web()
+    assert go(web, only="all") == 0
+    assert web.sent[0]["url"] == "https://denwix.com/b64/"
+    assert len(read_json(bp.LOG_PATH, {})["posts"]) == 1
+    assert len(read_json(bp.LOG_PATH.with_name("bookmarks-archive") / "2020-01.json", {})["posts"]) == 4
+
+
+def test_lost_session_and_short_outage_are_repaired(go):
+    web = Web()
+    web.logout_after, web.down = 1, 2
+    assert go(web) == 0 and len(web.sent) == 4
+
+
+def test_browser_check_is_not_retried(go):
+    web = Web()
+    web.wall = True
+    assert go(web) == 0 and web.calls == 1 and not web.sent
+
+
+def test_alert_after_36_hours_once(capsys):
+    state, t = {"sites": {}}, datetime(2026, 12, 27, tzinfo=timezone.utc)
+    at = [bp.report(state, [], {"b": "HTTP 500"}, set(), t + bp.timedelta(hours=h)) for h in (0, 35, 37, 43, 37 + 73)]
+    assert at == [0, 0, 1, 0, 1]
+    bp.report(state, [], {}, {"b"}, t)
+    assert state["sites"] == {}
+
+
+def test_gemini_writes_when_groq_is_down(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    w = bp.Writer({"gemini": {"model": "g"}})
+    monkeypatch.setattr(w.groq, "complete", lambda *a: (_ for _ in ()).throw(bp.GroqError("quota")))
+    answer = {"candidates": [{"content": {"parts": [{"text": "{}"}]}}]}
+    monkeypatch.setattr(bp.requests, "post", lambda *a, **k: SimpleNamespace(ok=True, json=lambda: answer))
+    assert w.complete("s", "p") == "{}"
+    monkeypatch.setattr(bp.requests, "post", lambda *a, **k: SimpleNamespace(ok=False))
+    with pytest.raises(bp.GroqError):
+        w.complete("s", "p")
+
+
+def test_titles_look_right():
+    item = {"title": "html minifier \u2014 free html tool", "description": "html minifier for css files. it works."}
+    bp.polish(item, "html minifier")
+    assert item == {"title": "HTML Minifier: free HTML tool", "description": "HTML minifier for CSS files. It works."}
 
 
 def test_refused_story_is_not_sent_again(go, capsys):
     web = Web()
     web.answer = {"success": False, "error_message": "Url already exists"}
-    assert go(web, only="b.example") == 1 and "already exists" in capsys.readouterr().out
+    assert go(web, only="b.example") == 0 and "already exists" in capsys.readouterr().out
+    assert len({x["url"] for x in web.sent}) == 3  # three pages tried, none of them twice
     web.answer = {"success": True, "url": "https://b.example/story/x"}
     assert go(web, only="b.example") == 0
-    assert web.sent[0]["url"] != web.sent[1]["url"]
-    assert read_json(bp.LOG_PATH, {})["posts"][1]["story"] == "https://b.example/story/x"
+    assert len({x["url"] for x in web.sent}) == 4
+    assert read_json(bp.LOG_PATH, {})["posts"][3]["story"] == "https://b.example/story/x"
 
 
 def test_error_500_after_saving(go):
@@ -121,7 +181,8 @@ def test_error_500_after_saving(go):
     assert go(web, only="all") == 0
     assert read_json(bp.LOG_PATH, {})["posts"][0]["story"].startswith("https://b.example/story/")
     web.show = False
-    assert go(web, only="all") == 1
+    go(web, only="all")
+    assert not read_json(bp.LOG_PATH, {})["posts"][-1]["story"]
 
 
 def test_text_is_plain_ascii():
@@ -140,12 +201,12 @@ def test_dry_run_sends_nothing(go):
 
 
 def test_wrong_password_captcha_and_missing_story(go, capsys):
-    assert go(Web(password="other")) == 1
+    assert go(Web(password="other")) == 0
     assert "login refused" in capsys.readouterr().out
     web = Web(submit=SUBMIT.replace("</form>", '<div class="g-recaptcha"></div></form>'))
-    assert go(web) == 1 and not web.sent
+    assert go(web) == 0 and not web.sent and "captcha" in capsys.readouterr().out
     web = Web(show=False)
-    assert go(web) == 1 and len(web.sent) == 1
+    assert go(web) == 0 and len(web.sent) == 3 and "not found" in capsys.readouterr().out
 
 
 def test_password_only_goes_to_the_same_site():

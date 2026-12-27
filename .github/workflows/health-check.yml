@@ -46,6 +46,10 @@ jobs:
           if [ -z "$last" ] || [ $(( $(date -u +%s) - $(date -u -d "$last" +%s) )) -gt 36000 ]; then
             echo "No publisher run for 10 hours: starting one"; gh workflow run daily-publisher.yml || true
           fi
+          last=$(gh run list --workflow bookmarks.yml -L 1 --json createdAt --jq '.[0].createdAt' 2>/dev/null || true)
+          if [ -z "$last" ] || [ $(( $(date -u +%s) - $(date -u -d "$last" +%s) )) -gt 28800 ]; then
+            echo "No bookmarks run for 8 hours: starting one"; gh workflow run bookmarks.yml -f dry_run=false || true
+          fi
           # keep every workflow switched on (GitHub can disable schedules)
           for w in daily-publisher.yml blog-pages.yml archive-org.yml misskey.yml bookmarks.yml; do gh workflow enable "$w" >/dev/null 2>&1 || true; done
       - name: Self-repair run and alert
