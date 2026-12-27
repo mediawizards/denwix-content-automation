@@ -1,0 +1,41 @@
+2026-12-27T09:08:10Z INFO    [main] Run started (dry_run=False) log=run-20261227-090810.log
+2026-12-27T09:08:27Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-27T09:08:27Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-27T09:08:27Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T09:08:27Z ERROR   [main] Could not update https://dev.to/denwix/how-to-convert-avif-to-jpg-for-upload-forms-denwix-2jom: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T09:08:27Z ERROR   [main] Could not update https://dev.to/denwix/how-to-fit-the-ip-address-converter-into-your-network-troubleshooting-workflow-362b: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T09:08:27Z INFO    [main] Self-repair: retrying publish of 'Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code' (attempt 2)
+2026-12-27T09:08:27Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-27T09:08:29Z ERROR   [checker] Check failed: placeholder or leftover marker: '}}'
+2026-12-27T09:08:29Z INFO    [checker] Check note: no screenshots in the article
+2026-12-27T09:08:29Z INFO    [checker] Check note: title is 65 characters (Yoast prefers 60 or fewer)
+2026-12-27T09:08:29Z INFO    [checker] Pre-publish check FAILED (1 errors, 2 warnings)
+2026-12-27T09:08:29Z WARNING [main] Not published to devto: pre-publish check failed: placeholder or leftover marker: '}}'
+2026-12-27T09:08:29Z INFO    [main] Self-repair: retrying publish of 'Schema Markup Use Cases for Web Developers' (attempt 1)
+2026-12-27T09:08:29Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-27T09:08:35Z INFO    [checker] Check note: no screenshots in the article
+2026-12-27T09:08:35Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-27T09:08:35Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T09:08:35Z WARNING [main] Not published to devto: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T09:12:14Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T09:12:15Z WARNING [promo] Daily tool post failed: mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token
+2026-12-27T09:12:15Z INFO    [scheduler] Articles to create this run: 0
+2026-12-27T09:12:15Z INFO    [main] Nothing to do this run
