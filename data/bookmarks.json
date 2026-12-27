@@ -457,6 +457,202 @@
       ],
       "story": "https://www.social-bookmarkingsites.com/story/color-contrast-checker-easy-wcag-aa-aaa-testing-tool",
       "at": "2026-12-27T01:20:36+00:00"
+    },
+    {
+      "site": "bookmarkingfree.com",
+      "url": "https://denwix.com/blog/hsts/",
+      "title": "HSTS: Safe Steps to Add Strict-Transport-Security",
+      "description": "HSTS helps secure your site by enforcing HTTPS. This guide breaks down how to add the header to your htaccess file. It explains a safe plan to raise max-age from five minutes to one year, avoiding common pitfalls like missing subdomains.",
+      "tags": [
+        "hsts",
+        "strict-transport-security",
+        "https header",
+        "htaccess security"
+      ],
+      "story": "https://www.bookmarkingfree.com/story/hsts-safe-steps-to-add-strict-transport-security",
+      "at": "2026-12-27T18:12:51+00:00"
+    },
+    {
+      "site": "mbookmarking.com",
+      "url": "https://denwix.com/email-extractor/",
+      "title": "Email Extractor: Stop Missing Hidden Addresses in HTML",
+      "description": "This email extractor helps you avoid missing hidden addresses often buried in messy HTML code. It runs locally in your browser to pull links and domains from any text input without requiring an account.",
+      "tags": [
+        "email extractor",
+        "html parser",
+        "browser tool",
+        "address finder"
+      ],
+      "story": "https://www.mbookmarking.com/story/email-extractor-stop-missing-hidden-addresses-in-html",
+      "at": "2026-12-27T18:12:58+00:00"
+    },
+    {
+      "site": "fastbookmarkings.com",
+      "url": "https://denwix.com/cpm-cpc-calculator/",
+      "title": "CPM Calculator: Free tool to estimate ad costs and profits",
+      "description": "A CPM calculator helps beginners quickly estimate advertising spend, impressions, clicks and conversions. This free online tool lets you input spend, impressions, clicks and conversions to see cost per thousand, CPC, CTR, ROAS and profit, all with clear formulas. No sign-up or uploads are required, making it easy to understand campaign numbers.",
+      "tags": [
+        "cpm calculator",
+        "ad budget",
+        "CPC tool",
+        "marketing metrics"
+      ],
+      "story": "https://fastbookmarkings.com/story/cpm-calculator-free-tool-to-estimate-ad-costs-and-profits",
+      "at": "2026-12-27T18:13:06+00:00"
+    },
+    {
+      "site": "sbookmarking.com",
+      "url": "https://denwix.com/blog/how-many-words-in-a-book/",
+      "title": "How Many Words in a Book: typical counts by genre and chapter",
+      "description": "This guide helps beginners answer how many words in a book by outlining typical word counts across different genres and chapters. It explains why publishers care about length and offers a clear breakdown for genres such as mystery, fantasy, nonfiction, and romance, giving writers a practical reference for planning their manuscripts.",
+      "tags": [
+        "how many words in a book",
+        "word count",
+        "book length",
+        "genre stats"
+      ],
+      "story": "https://www.sbookmarking.com/story/how-many-words-in-a-book-typical-counts-by-genre-and-chapter",
+      "at": "2026-12-27T18:13:15+00:00"
+    },
+    {
+      "site": "newsocialbookmarkingsite.com",
+      "url": "https://denwix.com/denwix-seo-crawler/",
+      "title": "SEO Spider Software for Windows: Denwix Crawler Review",
+      "description": "The Denwix SEO Crawler is SEO spider software that helps webmasters and SEOs analyze site structure on Windows. It can scan up to 1,000 URLs for free per crawl and offers an unlimited premium option. License verification is performed offline, and payments accept USDT on multiple blockchain networks.",
+      "tags": [
+        "seo spider software",
+        "seo tool",
+        "windows crawler",
+        "url analysis"
+      ],
+      "story": "https://www.newsocialbookmarkingsite.com/story/seo-spider-software-for-windows-denwix-crawler-review",
+      "at": "2026-12-27T18:13:27+00:00"
+    },
+    {
+      "site": "starbookmarking.com",
+      "url": "https://denwix.com/blog/html-bold/",
+      "title": "HTML Bold guide: using b and strong tags for beginners",
+      "description": "HTML bold is explained for newcomers who want to understand when to use the b tag, the strong tag, or CSS font-weight. This guide shows how each method affects page styling and SEO, and includes a step-by-step example of fixing excessive bold text on a page. It helps you choose the right approach for emphasis without overusing bold.",
+      "tags": [
+        "html bold",
+        "b tag",
+        "strong tag",
+        "CSS font-weight"
+      ],
+      "story": "https://www.starbookmarking.com/story/html-bold-guide-using-b-and-strong-tags-for-beginners",
+      "at": "2026-12-27T18:13:41+00:00"
+    },
+    {
+      "site": "realbookmarking.com",
+      "url": "https://denwix.com/blog/wcag-contrast-ratio/",
+      "title": "WCAG Contrast Ratio guide for mobile and shared computer users",
+      "description": "This article helps anyone working on a phone or a shared computer understand WCAG contrast ratio and why it matters for accessibility. It explains the concept, shows how the ratio is calculated, and offers clear steps to meet the required standards for both normal and large text, making digital content easier to read for everyone.",
+      "tags": [
+        "wcag contrast ratio",
+        "accessibility",
+        "contrast guide",
+        "web standards"
+      ],
+      "story": "https://www.realbookmarking.com/story/wcag-contrast-ratio-guide-for-mobile-and-shared-computer-users",
+      "at": "2026-12-27T18:13:49+00:00"
+    },
+    {
+      "site": "letsdobookmark.com",
+      "url": "https://denwix.com/blog/dmarc-record/",
+      "title": "DMARC Record guide for students: understand and implement email protection",
+      "description": "This article helps students learn what a DMARC record is and how to set it up in DNS. It explains the purpose of the record, shows how to move from p=none to stricter policies, and includes a concrete example of using pct=25 to test enforcement gradually. The guide also details reporting options like rua for daily summaries.",
+      "tags": [
+        "dmarc record",
+        "email security",
+        "DNS configuration",
+        "DMARC policy"
+      ],
+      "story": "https://www.letsdobookmark.com/story/dmarc-record-guide-for-students-understand-and-implement-email-protection",
+      "at": "2026-12-27T18:13:56+00:00"
+    },
+    {
+      "site": "ubookmarking.com",
+      "url": "https://denwix.com/image-converter/",
+      "title": "Image Converter: Faster than manual editing, free in-browser tool",
+      "description": "The image converter helps anyone who needs quick format changes without installing software. It runs entirely in your browser, supporting PNG, JPG, WebP, AVIF, GIF, BMP and SVG, and keeps all files local. You can process up to 100 images at once with just four clicks, making batch work simple and secure.",
+      "tags": [
+        "image converter",
+        "online conversion",
+        "batch resize",
+        "no upload"
+      ],
+      "story": "https://www.ubookmarking.com/story/image-converter-faster-than-manual-editing-free-in-browser-tool",
+      "at": "2026-12-27T18:14:08+00:00"
+    },
+    {
+      "site": "freewebmarks.com",
+      "url": "https://denwix.com/robots-txt-validator/",
+      "title": "Robots.txt Validator: Free tool to check syntax and rule priority",
+      "description": "The robots.txt validator helps webmasters ensure their crawl directives work correctly. It checks every line for syntax errors, fetches a live file, and shows which rule wins for each path per crawler. One concrete feature is its 20+ built-in checks that run instantly without uploading any files, giving clear feedback on problems and conflicts. This makes maintaining an honest robots.txt file straightforward and reliable.",
+      "tags": [
+        "robots txt validator",
+        "crawl directives",
+        "syntax checker",
+        "SEO tool"
+      ],
+      "story": "https://www.freewebmarks.com/story/robots-txt-validator-free-tool-to-check-syntax-and-rule-priority",
+      "at": "2026-12-27T18:14:17+00:00"
+    },
+    {
+      "site": "freebookmarkingsite.com",
+      "url": "https://denwix.com/proxy-checker/",
+      "title": "Proxy Checker vs manual testing: quickly validate proxy lists",
+      "description": "The proxy checker lets you compare manual proxy validation with an automated tool, saving time for anyone managing large proxy lists. It supports HTTP, HTTPS, SOCKS4 and SOCKS5 types and can process up to 10,000 entries per list without requiring sign-up. Results include live status, speed, country and risk level, helping you keep your proxy pool reliable and efficient.",
+      "tags": [
+        "proxy checker",
+        "proxy validation",
+        "proxy list",
+        "online tool"
+      ],
+      "story": "https://www.freebookmarkingsite.com/story/proxy-checker-vs-manual-testing-quickly-validate-proxy-lists",
+      "at": "2026-12-27T18:14:40+00:00"
+    },
+    {
+      "site": "free-socialbookmarking.com",
+      "url": "https://denwix.com/social-share-buttons-generator/",
+      "title": "Social Share Buttons Generator: Quick HTML Code for Daily Use",
+      "description": "Social share buttons let web designers and content creators add ready-made sharing options to their pages without extra scripts. This free tool offers 32 SVG icons, customizable shapes, smoothness and colors, and outputs either combined HTML + CSS or pure HTML, making it easy to copy into any workflow. It includes no tracking and fits seamlessly into daily site updates.",
+      "tags": [
+        "social share buttons",
+        "HTML generator",
+        "SVG icons",
+        "web tools"
+      ],
+      "story": "https://www.free-socialbookmarking.com/story/social-share-buttons-generator-quick-html-code-for-daily-use",
+      "at": "2026-12-27T18:14:50+00:00"
+    },
+    {
+      "site": "socialbookmarkingwebsite.com",
+      "url": "https://denwix.com/color-contrast-checker/",
+      "title": "Color Contrast Checker for Accessible Web Design: Free WCAG Tool",
+      "description": "The color contrast checker helps designers and developers ensure their text and UI meet accessibility standards. By entering two colors you receive the exact contrast ratio, see AA and AAA compliance results, and get a suggested fix if needed. It also offers a palette grid for up to 12 colors and a color-blind preview, supporting WCAG 2.2 guidelines.",
+      "tags": [
+        "color contrast checker",
+        "accessibility",
+        "WCAG",
+        "contrast ratio"
+      ],
+      "story": "https://www.socialbookmarkingwebsite.com/story/color-contrast-checker-for-accessible-web-design-free-wcag-tool",
+      "at": "2026-12-27T18:14:55+00:00"
+    },
+    {
+      "site": "social-bookmarkingsites.com",
+      "url": "https://denwix.com/ai-image-generator/",
+      "title": "AI Image Generator for developers: free, no sign-up, 15 images daily",
+      "description": "The AI image generator lets developers quickly produce visual assets without leaving the browser. It creates up to 15 high-resolution pictures each day, works on any device, and requires no registration or watermarks. Choose from multiple models, edit results by describing changes, and keep all files locally on your device.",
+      "tags": [
+        "ai image generator",
+        "image generation",
+        "no signup",
+        "free tool"
+      ],
+      "story": "https://www.social-bookmarkingsites.com/story/ai-image-generator-for-developers-free-no-sign-up-15-images-daily",
+      "at": "2026-12-27T18:15:06+00:00"
     }
   ],
   "sites": {}
