@@ -11806,7 +11806,7 @@
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: make the meta description 120-156 characters; too short: 896 words (minimum 1200); no markdown table section",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-25T13:17:23+00:00"
         },
         "tumblr": {
@@ -13684,8 +13684,8 @@
       "urls": {},
       "publish_reason": "devto: dev.to rejected DEVTO_API_KEY (HTTP 401)",
       "syndication": {},
-      "retries": 2,
-      "retry_at": "2026-12-27T11:43:32+00:00"
+      "retries": 3,
+      "retry_at": "2026-12-27T14:09:05+00:00"
     }
   ],
   "daily_promos": [
@@ -13903,6 +13903,17 @@
       "copy": "gemini",
       "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
       "at": "2026-12-27T11:53:34+00:00"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://denwix.com/bitwise-calculator/",
+      "name": "Bitwise Calculator",
+      "status": "failed",
+      "id": null,
+      "post_url": null,
+      "copy": "gemini",
+      "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
+      "at": "2026-12-27T14:13:29+00:00"
     }
   ]
 }
