@@ -220,7 +220,7 @@ def write_text(ai, page: dict, posts: list[dict]) -> dict:
     same = [p for p in posts if p["url"] == page["url"]]
     earlier = [p["description"] for p in same] + [p["description"] for p in posts[-600:] if p["url"] != page["url"]]
     taken = [p["title"] for p in same]
-    angle = ANGLES[len(same) % len(ANGLES)]
+    angle = ANGLES[(len(same) + sum(map(ord, page["url"]))) % len(ANGLES)]
     note, term = "", page["keyword"]
     for _ in range(6):
         prompt = (f"Page data: {json.dumps(page, ensure_ascii=False)}\n\nWrite a listing for this page of Denwix. Return JSON with "
@@ -228,7 +228,7 @@ def write_text(ai, page: dict, posts: list[dict]) -> dict:
                   'detail, in your own words, never copied from the page data) and "tags" (3 short tags: other terms people search for '
                   f'this page). The page must be found for the search term "{term}": put it near the start of the title, use it '
                   "word for word once in the first sentence of the description, at most twice in all, in natural sentences. "
-                  f"Write it with this reader or angle in mind: {angle}. "
+                  f"Write it with this reader or angle in mind, without naming the reader in the title: {angle}. "
                   f"Do not use these titles, they are taken: {json.dumps(taken[-15:])}" + note)
         try:
             item = json.loads(re.sub(r"^```(?:json)?|```$", "", ai.complete(SYSTEM, prompt).strip()), strict=False)
