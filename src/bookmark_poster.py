@@ -324,7 +324,7 @@ def enter(accs: list[dict], make_site, show: bool = False) -> list[tuple]:
             site = make_site(a)
             site.login()
             _, form, fields = site.submit_form()
-            if show:
+            if show and len(accs) == 1:
                 print(f"{a['site']}: {outline(form)}")
             return a, site, fields, ""
         except SiteProblem as exc:
@@ -336,7 +336,7 @@ def enter(accs: list[dict], make_site, show: bool = False) -> list[tuple]:
 def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=time.sleep, now: datetime | None = None,
         only: str = "") -> int:
     conf = settings["publishing"]["bookmarks"]
-    accs = [a for a in all_accounts(conf) if only in ("", "all", a["site"])]
+    accs = [a for a in all_accounts(conf) if only in ("", "all") or a["site"] in re.split(r"[\s,]+", only)]
     for a in accs:
         print(f"::add-mask::{a['password']}")
     state = read_json(LOG_PATH, {})
@@ -415,10 +415,10 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--only", default="", help="one post right now: a site, or all")
+    ap.add_argument("--only", default="", help="one post right now: one or more sites, or all")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
-    return run(load_settings(), args.dry_run, only=args.only.strip().lower().removeprefix("www."))
+    return run(load_settings(), args.dry_run, only=args.only.strip().lower().replace("www.", ""))
 
 
 if __name__ == "__main__":
