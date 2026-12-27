@@ -1,0 +1,82 @@
+{
+  "title": "ASCII Art Generator: 5 Common Myths and How It Works",
+  "subtitle": "Learn how browser-based text art works, from character grid settings to privacy rules and file exports.",
+  "description": "Explore how an ASCII art generator works. Clarify privacy rules, character width limits, and export options like PNG, TXT, and SVG.",
+  "tags": [
+    "ASCII Art",
+    "Text Tools",
+    "Image Conversion",
+    "Web Tools"
+  ],
+  "tool": "ASCII Art Generator",
+  "tool_url": "https://denwix.com/ascii-art-generator/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "ASCII art generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "ASCII art generator",
+    "density": 0.7,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 69.62335727135671,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.76335807252784,
+    "fog": 8.327486726050443,
+    "smog": 8.897043172969195,
+    "ari": 7.315322398560802,
+    "wps": 12.941747572815533,
+    "spw": 1.4666166541635408,
+    "words": 1333,
+    "sentences": 103,
+    "poly_pct": 7.876969242310578,
+    "long": []
+  },
+  "generated_at": "2026-12-27T20:30:37+00:00",
+  "words": 1536,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "ASCII art generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      },
+      {
+        "anchor": "ASCII art generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "ASCII Art Generator tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "ASCII Art Generator working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "ASCII Art Generator guide section on Denwix with the \"Watch the ASCII Art Generator in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "ASCII Art Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
