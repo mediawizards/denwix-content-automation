@@ -163,6 +163,18 @@ def defaults(form) -> dict:
     return data
 
 
+def outline(form) -> str:
+    """The form without any hidden values, to see what a site expects."""
+    parts = [f"action={form.get('action')} method={form.get('method')} enctype={form.get('enctype')}"]
+    for e in form.find_all(["input", "select", "textarea", "button"]):
+        kind = e.get("type") or ""
+        more = "" if kind in ("hidden", "password") else f" value={e.get('value')!r} {e.get('placeholder') or ''} maxlength={e.get('maxlength')}"
+        if e.name == "select":
+            more = " options=" + "; ".join(f"{o.get('value')}={o.get_text(strip=True)}" for o in e.find_all("option"))
+        parts.append(f"{e.name} {kind} name={e.get('name')}{more}")
+    return "\n  ".join(parts)
+
+
 def map_form(form) -> dict:
     found: dict = {}
     for e in form_fields(form):
@@ -269,13 +281,16 @@ class Site:
 
 
 # ---------------------------------------------------------------- run
-def enter(accs: list[dict], make_site) -> list[tuple]:
+def enter(accs: list[dict], make_site, show: bool = False) -> list[tuple]:
     """Logs in to all sites at the same time: (account, site, form fields, problem) for each."""
     def one(a: dict) -> tuple:
         try:
             site = make_site(a)
             site.login()
-            return a, site, site.submit_form()[2], ""
+            _, form, fields = site.submit_form()
+            if show:
+                print(f"{a['site']}: {outline(form)}")
+            return a, site, fields, ""
         except SiteProblem as exc:
             return a, None, {}, str(exc)
     with ThreadPoolExecutor(12) as pool:
@@ -296,7 +311,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
 
     if dry_run:
         code = 0
-        for a, _, fields, problem in enter(accs, make_site):
+        for a, _, fields, problem in enter(accs, make_site, show=bool(only)):
             if problem:
                 print(f"::error::{a['site']}: {problem}")
                 code = 1
@@ -338,7 +353,12 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
             page = item["todo"].pop(0)
             try:
                 text = write_text(ai, page, [p["description"] for p in posts])
-                story = item["site"].post(page, text)
+                try:
+                    story = item["site"].post(page, text)
+                except SiteProblem as exc:
+                    posts.append({"site": item["name"], "url": page["url"], **text, "story": "", "problem": str(exc), "at": utc_now_iso()})
+                    write_json(LOG_PATH, state)
+                    raise
                 posts.append({"site": item["name"], "url": page["url"], **text, "story": story, "at": utc_now_iso()})
                 write_json(LOG_PATH, state)
                 if not story:
