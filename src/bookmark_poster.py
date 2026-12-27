@@ -172,6 +172,12 @@ def outline(form) -> str:
         if e.name == "select":
             more = " options=" + "; ".join(f"{o.get('value')}={o.get_text(strip=True)}" for o in e.find_all("option"))
         parts.append(f"{e.name} {kind} name={e.get('name')}{more}")
+    page = form.find_parent("html") or form
+    for sc in page.find_all("script"):
+        if sc.get("src"):
+            parts.append(f"script {sc['src']}")
+        elif re.search(r"uniqueId|ajax|submit", sc.get_text()):
+            parts += ["JS " + line.strip() for line in sc.get_text().splitlines() if line.strip()]
     return "\n  ".join(parts)
 
 
