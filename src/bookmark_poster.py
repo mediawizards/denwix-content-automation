@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from urllib.parse import urljoin, urlparse
 from zoneinfo import ZoneInfo
@@ -267,6 +268,19 @@ class Site:
 
 
 # ---------------------------------------------------------------- run
+def enter(accs: list[dict], make_site) -> list[tuple]:
+    """Logs in to all sites at the same time: (account, site, form fields, problem) for each."""
+    def one(a: dict) -> tuple:
+        try:
+            site = make_site(a)
+            site.login()
+            return a, site, site.submit_form()[2], ""
+        except SiteProblem as exc:
+            return a, None, {}, str(exc)
+    with ThreadPoolExecutor(12) as pool:
+        return list(pool.map(one, accs))
+
+
 def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=time.sleep, now: datetime | None = None) -> int:
     conf = settings["publishing"]["bookmarks"]
     accs = all_accounts(conf)
@@ -280,15 +294,12 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
 
     if dry_run:
         code = 0
-        for a in accs:
-            try:
-                site = make_site(a)
-                site.login()
-                _, _, fields = site.submit_form()
-                print(f"{a['site']}: login OK, form fields {({k: e['name'] for k, e in fields.items()})}")
-            except SiteProblem as exc:
-                print(f"::error::{a['site']}: {exc}")
+        for a, _, fields, problem in enter(accs, make_site):
+            if problem:
+                print(f"::error::{a['site']}: {problem}")
                 code = 1
+            else:
+                print(f"{a['site']}: login OK, form fields {({k: e['name'] for k, e in fields.items()})}")
         if not accs:
             print("::notice::No logins yet: add the secret BOOKMARK_PASSWORD")
         done = {p["url"] for p in posts}
@@ -302,7 +313,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
         print("::notice::Bookmarks are waiting for the secret BOOKMARK_PASSWORD")
         return 0
     tz = ZoneInfo(settings["schedule"].get("timezone", "UTC"))
-    code, live = 0, []
+    code, live, plan = 0, [], {}
     for n, a in enumerate(accs):
         left = allowance(posts, a["site"], conf, tz, now)
         done = {p["url"] for p in posts if p["site"] == a["site"]}
@@ -312,14 +323,13 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
             print(f"::notice::{a['site']}: every Denwix page is already shared there")
         if not left or not todo:
             continue
-        try:
-            site = make_site(a)
-            site.login()
-            site.submit_form()
-            live.append({"name": a["site"], "site": site, "todo": todo[:left]})
-        except SiteProblem as exc:
-            print(f"::error::{a['site']}: {exc}")
+        plan[a["site"]] = todo[:left]
+    for a, site, _, problem in enter([a for a in accs if a["site"] in plan], make_site):
+        if problem:
+            print(f"::error::{a['site']}: {problem}")
             code = 1
+        else:
+            live.append({"name": a["site"], "site": site, "todo": plan[a["site"]]})
 
     while live:  # one post per site, a pause, then the next round
         for item in list(live):
