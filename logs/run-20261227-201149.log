@@ -1,0 +1,75 @@
+2026-12-27T20:11:49Z INFO    [main] Run started (dry_run=False) log=run-20261227-201149.log
+2026-12-27T20:12:05Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-27T20:12:05Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-27T20:12:05Z INFO    [main] Today's main article is written first, platform articles follow (Gemini quota)
+2026-12-27T20:12:07Z INFO    [syndication] Cross-posted to bluesky: https://bsky.app/profile/denwix.bsky.social/post/3n5ogpxpyzs23
+2026-12-27T20:12:07Z INFO    [scheduler] Articles to create this run: 1
+2026-12-27T20:12:08Z INFO    [main] === Less to CSS, SCSS to CSS | angle: step-by-step beginner tutorial
+2026-12-27T20:14:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:14:23Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 46 (Hard), needs 60+; 20% of words have 3+ syllables
+2026-12-27T20:16:16Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:16:16Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-27T20:16:19Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-27T20:19:52Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-27T20:19:52Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-27T20:22:08Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:22:08Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-27T20:22:08Z WARNING [main] Draft 'How to Convert Less to CSS: A Beginner Guide' too similar to 'How to Convert JPG to WebP in Your Browser: A Beginner Tutorial' (attempt 1)
+2026-12-27T20:23:10Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:23:11Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 50 (Hard), needs 60+; 18% of words have 3+ syllables
+2026-12-27T20:23:13Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-27T20:25:13Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-27T20:25:13Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-27T20:26:38Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:26:38Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-27T20:29:25Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:29:25Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-27T20:29:25Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-27T20:30:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:30:17Z WARNING [main] Draft 'How to Compile Less to CSS: A Beginner Tutorial' too similar to 'How to Convert JPG to WebP in Your Browser: A Beginner Tutorial' (attempt 2)
+2026-12-27T20:30:17Z ERROR   [main] Article for Less to CSS, SCSS to CSS failed: could not produce a non-duplicate article
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 173, in process_one
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 364, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-27T20:30:37Z INFO    [main] === ASCII Art Generator | angle: frequently misunderstood points, clarified
+2026-12-27T20:33:00Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:33:00Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 4 uses); readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-27T20:34:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:34:27Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 6 uses); readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 12% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-27T20:34:29Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-27T20:35:48Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-27T20:35:48Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 4 uses)
+2026-12-27T20:35:50Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-27T20:36:47Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-27T20:36:47Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-27T20:36:47Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-27T20:36:50Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-27T20:39:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-27T20:40:02Z INFO    [screenshots] Tool area: input target (-)
+2026-12-27T20:40:03Z INFO    [screenshots] Saved tool-interface.png (86 KB)
+2026-12-27T20:40:03Z INFO    [screenshots] Saved tool-panel.png (74 KB)
+2026-12-27T20:40:04Z INFO    [screenshots] Saved page-guide.png (373 KB)
+2026-12-27T20:40:06Z INFO    [screenshots] Saved full-page.png (1284 KB)
+2026-12-27T20:40:07Z INFO    [cover] Cover image saved (56 KB)
+2026-12-27T20:40:15Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-27T20:40:16Z INFO    [main] Platform articles waiting: 53, this run writes up to 1
+2026-12-27T20:40:16Z INFO    [main] === Own telegraph article for ASCII Art Generator | angle: explain the underlying concept, then show how the tool applies it
+2026-12-27T20:43:43Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:43:44Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 4 uses)
+2026-12-27T20:44:36Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:44:36Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.47%, 6 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-27T20:45:41Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:45:41Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.48%, 7 uses); readability: 7 sentences run past 25 words (max 3)
+2026-12-27T20:45:44Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-27T20:47:52Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-27T20:47:52Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-27T20:47:52Z INFO    [gemini] Readability pass 1/2: readability: 7 sentences run past 25 words (max 3)
+2026-12-27T20:49:40Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-27T20:49:41Z INFO    [cover] Cover image saved (56 KB)
+2026-12-27T20:49:49Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-27T20:49:56Z INFO    [main] Own article on telegraph: https://telegra.ph/ASCII-Art-Generator-Guide-Turn-Images-and-Words-into-Text-12-27
+2026-12-27T20:50:16Z INFO    [main] Run finished: 1/1 articles created
