@@ -10,7 +10,6 @@ Add every secret here: https://github.com/mediawizards/denwix-content-automation
 | Platform | Status | Secrets |
 |---|---|---|
 | Telegraph | **Live, automatic** (no sign-up) | none |
-| Mastodon | needs 2 secrets | `MASTODON_INSTANCE`, `MASTODON_TOKEN` |
 | Bluesky | needs 2 secrets | `BLUESKY_HANDLE`, `BLUESKY_APP_PASSWORD` |
 | Tumblr | needs 5 secrets | `TUMBLR_CONSUMER_KEY`, `TUMBLR_CONSUMER_SECRET`, `TUMBLR_TOKEN`, `TUMBLR_TOKEN_SECRET`, `TUMBLR_BLOG` |
 | Blogger | needs 4 secrets | `BLOGGER_CLIENT_ID`, `BLOGGER_CLIENT_SECRET`, `BLOGGER_REFRESH_TOKEN`, `BLOGGER_BLOG_ID` |
@@ -18,12 +17,6 @@ Add every secret here: https://github.com/mediawizards/denwix-content-automation
 | Write.as | needs 1-2 secrets | `WRITEAS_TOKEN`, optional `WRITEAS_COLLECTION` |
 | Mataroa | needs 1 secret, one article every 3 days | `MATAROA_API_KEY` |
 | Ghost | needs your own Ghost site | `GHOST_ADMIN_URL`, `GHOST_ADMIN_KEY` |
-
-## Mastodon (5 minutes)
-1. Sign in to your instance (for example https://mastodon.social).
-2. Preferences → Development → **New application**. Name: `Denwix`. Scopes: tick only `write:statuses`. Save.
-3. Open the app and copy **Your access token**.
-4. Secrets: `MASTODON_INSTANCE` = `mastodon.social` (your instance), `MASTODON_TOKEN` = the token.
 
 ## Bluesky (2 minutes)
 1. bsky.app → Settings → Privacy and security → **App passwords** → Add app password, name `Denwix`.

@@ -1,9 +1,9 @@
 """Cross-post published articles to other platforms through their official APIs.
 
 Each platform switches itself on when its GitHub secrets exist; nothing else to configure.
-Full articles go to Telegraph, Blogger, WordPress.com, Ghost, Tumblr, Write.as, Paragraph, Hashnode and an own Netlify blog, each with an
-"Originally published on dev.to" line (and a canonical URL where the platform supports one).
-Mastodon and Bluesky get a short post that links to the article.
+Full articles go to Telegraph, Blogger, WordPress.com, Ghost, Tumblr, Write.as, Paragraph, Hashnode and an own Netlify blog,
+each with its own article (and a canonical URL where the platform supports one).
+Bluesky gets a short post that links to the article.
 """
 from __future__ import annotations
 
@@ -817,7 +817,7 @@ class Netlify(Platform):
         return PublishResult(True, "published", url=f"{site['url']}{post_id}/", post_id=post_id)
 
 
-# ---------------------------------------------------------------- Mastodon (link post)
+# ---------------------------------------------------------------- social posts (shared helpers)
 POST_STYLE = 4  # bump to re-edit earlier social posts into a new layout
 
 
@@ -848,7 +848,7 @@ def first_sentence(text: str, n: int = 130) -> str:
 
 
 def post_length(text: str, url_len: int | None) -> int:
-    """Mastodon counts every link as 23 characters, whatever its real length."""
+    """Some sites count every link as a fixed number of characters, whatever its real length."""
     if url_len is None:
         return len(text)
     return len(re.sub(r"https?://\S+", "x" * url_len, text))
@@ -882,62 +882,6 @@ def fetch_image(session, url: str) -> bytes | None:
         return r.content if r.ok and len(r.content) < 950_000 else None
     except requests.RequestException:
         return None
-
-
-class Mastodon(Platform):
-    """Token from MASTODON_TOKEN or MASTODON_API_KEY; instance from MASTODON_INSTANCE (default mastodon.social)."""
-    name, full_article = "mastodon", False
-
-    @staticmethod
-    def token() -> str:
-        return env("MASTODON_TOKEN") or env("MASTODON_API_KEY")
-
-    @staticmethod
-    def instance() -> str:
-        inst = (env("MASTODON_INSTANCE") or "mastodon.social").rstrip("/")
-        return inst if inst.startswith("http") else "https://" + inst
-
-    def available(self) -> bool:
-        return bool(self.token())
-
-    def _auth(self) -> dict:
-        return {"Authorization": f"Bearer {self.token()}", **UA}
-
-    def _media(self, post: dict) -> list[str]:
-        """Attach the article cover with alt text, so the post shows a proper image."""
-        img = fetch_image(self.s, post.get("cover_url", ""))
-        if not img:
-            return []
-        r = self.s.post(f"{self.instance()}/api/v2/media", timeout=TIMEOUT, headers=self._auth(),
-                        files={"file": ("cover.png", img, "image/png")},
-                        data={"description": clip(f"Cover image: {post['title']}", 1400)})
-        return [str(r.json()["id"])] if r.ok else []
-
-    def publish(self, post: dict) -> PublishResult:
-        who = self.s.get(f"{self.instance()}/api/v1/accounts/verify_credentials", timeout=TIMEOUT, headers=self._auth())
-        if not who.ok:
-            return PublishResult(False, "failed", f"mastodon: key not accepted by {self.instance()} "
-                                 f"(HTTP {who.status_code}); set MASTODON_INSTANCE or use the app's access token")
-        data = {"status": post.get("text") or social_text(post, 490, url_len=23), "visibility": "public", "language": "en"}
-        media = self._media(post)
-        if media:
-            data["media_ids[]"] = media
-        resp = self.s.post(f"{self.instance()}/api/v1/statuses", timeout=TIMEOUT, data=data,
-                           headers={**self._auth(), "Idempotency-Key": hashlib.sha1(post["link"].encode()).hexdigest()})
-        if resp.ok:
-            out = resp.json()
-            return PublishResult(True, "published", url=out.get("url"), post_id=out.get("id"))
-        return fail(resp, "mastodon")
-
-    def update(self, post_id: str, post: dict) -> PublishResult:
-        data = {"status": post.get("text") or social_text(post, 490, url_len=23), "language": "en"}
-        media = self._media(post)
-        if media:
-            data["media_ids[]"] = media
-        resp = self.s.put(f"{self.instance()}/api/v1/statuses/{post_id}", timeout=TIMEOUT, data=data, headers=self._auth())
-        if resp.ok:
-            return PublishResult(True, "published", url=resp.json().get("url"), post_id=post_id)
-        return fail(resp, "mastodon edit")
 
 
 # ---------------------------------------------------------------- Bluesky (link post with card)
@@ -1024,8 +968,8 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, Wix, Netlify, Mastodon, Bluesky]
-SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID", "MASTODON_TOKEN", "MASTODON_API_KEY", "MASTODON_INSTANCE",
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, Wix, Netlify, Bluesky]
+SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})
 

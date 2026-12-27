@@ -29,7 +29,6 @@ from .common import (ARTICLES_DIR, HISTORY_PATH, LOGS_DIR, TOOLS_PATH, load_sett
 from .duplicate_detector import DuplicateDetector, minhash
 from .gemini_writer import GeminiError, GeminiWriter
 from .cover_image import COVER_NAME, make_cover
-from .daily_promo import post_daily_promo
 from .blog_publisher import BlogPublisher, prepare_body, short_tags
 from .prepublish_checker import check_article, url_ok
 from .readability_check import score as readability_score
@@ -100,7 +99,6 @@ def run(argv=None) -> int:
         safely("ZyVOP drafts", publish_zyvop_drafts, settings)
         safely("cross-posting", cross_post_recent, settings, history, tools_db, links, detector,
                lambda: lazy_writer(settings), 7, variants_ok)
-        safely("daily tool post", post_daily_promo, settings, tools_db, history, lambda: lazy_writer(settings))
         safely("restyle of earlier blog posts", restyle_full_posts, settings, history)
         from .syndication import Netlify
         safely("netlify deploy", lambda: Netlify().flush())
@@ -155,7 +153,6 @@ def run(argv=None) -> int:
 
     if publishers:
         safely("cross-posting", cross_post_recent, settings, history, tools_db, links, detector, lambda: writer)
-        safely("daily tool post", post_daily_promo, settings, tools_db, history, lambda: writer)
         write_json(HISTORY_PATH, history)
     reasons = {e.get("publish_reason") for e in history["articles"][-len(jobs):] if e.get("publish_reason")}
     if reasons:
@@ -382,7 +379,7 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
 
     Full-article platforms each get their OWN article: Gemini writes a new piece about the same tool from a
     different angle, it passes the same originality and pre-publish checks, and only then goes out.
-    Mastodon and Bluesky get a short post linking to the tool page. Failures retry on later runs."""
+    Bluesky gets a short post linking to the tool page. Failures retry on later runs."""
     from .syndication import build_post, enabled_platforms, gave_up, syndicate
 
     platforms = enabled_platforms(settings)
