@@ -1,0 +1,86 @@
+{
+  "title": "Schema Markup Use Cases for Web Developers",
+  "subtitle": "How structured data and JSON-LD help developers build cleaner code and stand out in search results.",
+  "description": "Discover practical schema markup use cases for web developers. Learn how JSON-LD structured data creates rich search results and cleaner code.",
+  "tags": [
+    "web development",
+    "structured data",
+    "schema markup",
+    "seo"
+  ],
+  "tool": "What Is Schema Markup? Structured Data Guide",
+  "tool_url": "https://denwix.com/blog/what-is-schema-markup/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "schema markup use cases",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "schema markup use cases",
+    "density": 0.36,
+    "uses": 5,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 62.496028679937154,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.904263576043302,
+    "fog": 9.011437052558058,
+    "smog": 9.43228470229965,
+    "ari": 9.294882661079097,
+    "wps": 13.532608695652174,
+    "spw": 1.5437751004016065,
+    "words": 1245,
+    "sentences": 92,
+    "poly_pct": 8.995983935742972,
+    "long": []
+  },
+  "generated_at": "2026-12-27T05:12:33+00:00",
+  "words": 1505,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "What Is Schema Markup? Structured Data Guide",
+        "url": "https://denwix.com/blog/what-is-schema-markup/"
+      },
+      {
+        "anchor": "Schema Markup Generator",
+        "url": "https://denwix.com/schema-markup-generator/"
+      },
+      {
+        "anchor": "Random Data Generator",
+        "url": "https://denwix.com/random-data-generator/"
+      },
+      {
+        "anchor": "What Is Schema Markup? Structured Data Guide",
+        "url": "https://denwix.com/blog/what-is-schema-markup/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "What Is Schema Markup? Structured Data Guide on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "What Is Schema Markup? Structured Data Guide guide section on Denwix with the \"Why It Matters: Rich Results: What is..."
+    },
+    {
+      "file": "full-page.png",
+      "alt": "What Is Schema Markup? Structured Data Guide on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
