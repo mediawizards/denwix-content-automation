@@ -264,11 +264,19 @@ class Site:
         at, form, fields = self.submit_form()
         values = {"url": page["url"], "title": text["title"], "description": text["description"], "tags": ", ".join(text["tags"])}
         data = defaults(form)
+        for b in form.find_all("input", type="submit"):
+            data.pop(b.get("name"), None)  # the page sends the form by script, which leaves the button out
         for key, e in fields.items():
             data[e["name"]] = pick_category(e, page) if e.name == "select" else values.get(key, "")
-        kw = {"files": {k: (None, v) for k, v in data.items()}} if "multipart" in (form.get("enctype") or "") else {"data": data}
-        r, soup = self.open("POST", urljoin(at, form.get("action") or at), headers={"Referer": at}, **kw)
-        found = self.find_story(r, soup, text["title"])
+        r, soup = self.open("POST", urljoin(at, form.get("action") or at), files={k: (None, v) for k, v in data.items()},
+                            headers={"Referer": at, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, */*"})
+        try:
+            answer = r.json()
+        except ValueError:
+            answer = {}
+        if isinstance(answer, dict) and answer and not answer.get("success"):
+            raise SiteProblem(f"the site refused the story: {str(answer.get('error_message') or answer.get('errors') or answer)[:200]}")
+        found = answer["url"] if isinstance(answer, dict) and "/story/" in str(answer.get("url")) else self.find_story(r, soup, text["title"])
         if not found:
             r, soup = self.open("GET", self.a["base"])
             found = self.find_story(r, soup, text["title"])

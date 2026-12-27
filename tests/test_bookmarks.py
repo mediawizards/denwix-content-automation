@@ -21,12 +21,13 @@ NOON = datetime.now(timezone.utc).replace(hour=9, minute=0)
 
 
 class Web:
+    answer = None
     """A small copy of the bookmarking site."""
 
     def __init__(self, password="pw", submit=SUBMIT, show=True):
         self.headers, self.password, self.submit, self.show, self.ok, self.sent = {}, password, submit, show, False, []
 
-    def request(self, method, url, data=None, **kw):
+    def request(self, method, url, data=None, files=None, **kw):
         text, at = "<p>home</p>", url
         if method == "POST" and url.endswith("/login"):
             self.ok = data["password"] == self.password and data["resubmit"] == "" and data["submit"] == "Login"
@@ -35,9 +36,14 @@ class Web:
         elif url.endswith("/submit"):
             text = self.submit if self.ok else LOGIN
             if method == "POST":
+                data = {k: v[1] for k, v in files.items()}
+                assert "submit" not in data and kw["headers"]["X-Requested-With"] == "XMLHttpRequest"
                 self.sent.append(data)
+                if self.answer:
+                    text = json.dumps(self.answer)
+                    return SimpleNamespace(status_code=200, text=text, url=at, headers={}, json=lambda: self.answer)
                 text = f'<a href="/story/s{len(self.sent)}">{data["title"]}</a>' if self.show else "<p>?</p>"
-        return SimpleNamespace(status_code=200, text=text, url=at, headers={})
+        return SimpleNamespace(status_code=200, text=text, url=at, headers={}, json=lambda: json.loads(text))
 
 
 class AI:
@@ -87,6 +93,16 @@ def test_posts_and_never_repeats(go):
     assert go(web) == 0
     assert len({s["url"] for s in web.sent}) == len(web.sent) == 5
     assert read_json(bp.LOG_PATH, {})["posts"][0]["story"] == "https://b.example/story/s1"
+
+
+def test_refused_story_is_not_sent_again(go, capsys):
+    web = Web()
+    web.answer = {"success": False, "error_message": "Url already exists"}
+    assert go(web, only="b.example") == 1 and "already exists" in capsys.readouterr().out
+    web.answer = {"success": True, "url": "https://b.example/story/x"}
+    assert go(web, only="b.example") == 0
+    assert web.sent[0]["url"] != web.sent[1]["url"]
+    assert read_json(bp.LOG_PATH, {})["posts"][1]["story"] == "https://b.example/story/x"
 
 
 def test_only_sends_one(go):
