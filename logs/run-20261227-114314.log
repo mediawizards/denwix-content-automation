@@ -1,0 +1,49 @@
+2026-12-27T11:43:14Z INFO    [main] Run started (dry_run=False) log=run-20261227-114314.log
+2026-12-27T11:43:30Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-27T11:43:30Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-27T11:43:30Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T11:43:30Z ERROR   [main] Could not update https://dev.to/denwix/how-to-convert-avif-to-jpg-for-upload-forms-denwix-2jom: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T11:43:30Z ERROR   [main] Could not update https://dev.to/denwix/how-to-fit-the-ip-address-converter-into-your-network-troubleshooting-workflow-362b: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T11:43:30Z INFO    [main] Self-repair: retrying publish of 'Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code' (attempt 3)
+2026-12-27T11:43:31Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-27T11:43:32Z ERROR   [checker] Check failed: placeholder or leftover marker: '}}'
+2026-12-27T11:43:32Z INFO    [checker] Check note: no screenshots in the article
+2026-12-27T11:43:32Z INFO    [checker] Check note: title is 65 characters (Yoast prefers 60 or fewer)
+2026-12-27T11:43:32Z INFO    [checker] Pre-publish check FAILED (1 errors, 2 warnings)
+2026-12-27T11:43:32Z WARNING [main] Not published to devto: pre-publish check failed: placeholder or leftover marker: '}}'
+2026-12-27T11:43:32Z INFO    [main] Self-repair: retrying publish of 'Schema Markup Use Cases for Web Developers' (attempt 2)
+2026-12-27T11:43:32Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-27T11:43:38Z INFO    [checker] Check note: no screenshots in the article
+2026-12-27T11:43:38Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-27T11:43:38Z WARNING [devto] dev.to publishing unavailable: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T11:43:38Z WARNING [main] Not published to devto: dev.to rejected DEVTO_API_KEY (HTTP 401)
+2026-12-27T11:43:51Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-27T11:44:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-27T11:44:59Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-27T11:46:26Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-27T11:48:41Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-27T11:48:49Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-27T11:49:05Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-27T11:49:36Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 40s
+2026-12-27T11:53:33Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 4)
+2026-12-27T11:53:34Z WARNING [promo] Daily tool post failed: mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token
+2026-12-27T11:53:34Z INFO    [scheduler] Articles to create this run: 0
+2026-12-27T11:53:34Z INFO    [main] Nothing to do this run
