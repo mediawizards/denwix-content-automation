@@ -1,0 +1,88 @@
+{
+  "title": "ASCII Art Generator Guide: Turn Images and Words into Text",
+  "subtitle": "Discover how character grids turn visual darkness into text art and how to tune your exports.",
+  "description": "Learn how an ascii art generator turns photos and words into text graphics, with step-by-step guidance on width, styles, and export files.",
+  "tags": [
+    "ASCII Art",
+    "Text Tools",
+    "Image Converter",
+    "Web Design"
+  ],
+  "tool": "ASCII Art Generator",
+  "tool_url": "https://denwix.com/ascii-art-generator/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "ascii art generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "ascii art generator",
+    "density": 0.81,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.64521322091888,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.772364369501467,
+    "fog": 9.583626588465298,
+    "smog": 9.853215113715708,
+    "ari": 8.105369012707726,
+    "wps": 14.208333333333334,
+    "spw": 1.5102639296187683,
+    "words": 1364,
+    "sentences": 96,
+    "poly_pct": 9.750733137829911,
+    "long": [
+      {
+        "words": 26,
+        "text": "When you want to share a visual design in a code comment, a plain text document, or a terminal window, regular image files will not work."
+      }
+    ]
+  },
+  "generated_at": "2026-12-27T20:49:41+00:00",
+  "words": 1553,
+  "platform": "telegraph",
+  "variant_of": "articles/ascii-art-generator/2026-12-28-ascii-art-generator-5-common-myths-and-how-it-works",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "ASCII Art Generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      },
+      {
+        "anchor": "ASCII Art Generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "ASCII Art Generator tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "ASCII Art Generator working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "ASCII Art Generator guide section on Denwix with the \"Watch the ASCII Art Generator in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "ASCII Art Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
