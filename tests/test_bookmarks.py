@@ -1,4 +1,5 @@
 import json
+import re
 from datetime import datetime, timezone
 from types import SimpleNamespace
 from zoneinfo import ZoneInfo
@@ -58,7 +59,8 @@ class AI:
     def complete(self, system, prompt):
         AI.n += 1
         words = " ".join(f"w{chr(97 + AI.n % 26)}{chr(97 + AI.n // 26)}{chr(97 + i)}" for i in range(25)).replace("0", "")
-        return json.dumps({"title": "A listing title that is long enough", "description": words + " " + words[:40], "tags": ["seo", "web, tools"]})
+        kw = re.search(r'search term "([^"]+)"', prompt)[1]
+        return json.dumps({"title": f"{kw}: listing title number {words[:4]}", "description": f"This {kw} helps. " + words + " " + words[:40], "tags": ["seo", "web, tools"]})
 
 
 @pytest.fixture
@@ -66,6 +68,7 @@ def go(tmp_path, monkeypatch):
     monkeypatch.setattr(bp, "LOG_PATH", tmp_path / "b.json")
     monkeypatch.setattr(bp, "TOOLS_PATH", tmp_path / "t.json")
     write_json(bp.TOOLS_PATH, PAGES)
+    monkeypatch.setattr(bp, "KEYWORDS_PATH", tmp_path / "k.json")
     monkeypatch.setattr(bp.Site, "wait", 0)
     monkeypatch.setenv("BOOKMARK_ACCOUNTS", "https://b.example/ | me | pw")
 
@@ -87,7 +90,7 @@ def test_shared_password_and_own_login(monkeypatch):
 
 
 def test_pages_skip_languages_and_legal():
-    assert len(bp.pages(PAGES)) == 5
+    assert len(bp.pages(PAGES, {})) == 5
 
 
 def test_posts_and_never_repeats(go):
@@ -95,7 +98,7 @@ def test_posts_and_never_repeats(go):
     assert go(web) == 0
     assert len(web.sent) == 4
     first = web.sent[0]
-    assert first["url"] == "https://denwix.com/seo-checker/" and first["category"] == "2" and first["tok"] == "t1" and first["tag"] == "seo, web tools"
+    assert first["url"] == "https://denwix.com/seo-checker/" and first["category"] == "2" and first["tok"] == "t1" and first["tag"] == "seo-checker, seo, web tools"
     assert web.sent[1]["category"] == "4"
     assert go(web) == 0
     assert len({s["url"] for s in web.sent}) == len(web.sent) == 5
@@ -163,9 +166,12 @@ def test_allowance_grows_over_the_day():
 
 
 def test_text_rules():
-    page = {"url": "u", "name": "n", "about": "one two three four five six seven eight nine ten " * 4}
-    ok = {"title": "A title that is long enough", "tags": [], "description": "fresh words here " * 11}
+    page = {"url": "u", "name": "n", "keyword": "robots.txt test", "about": "one two three four five six seven eight nine ten " * 4}
+    ok = {"title": "A robots.txt test that is long enough", "tags": [], "description": "One Robots.txt test. " + "fresh words here " * 11}
+    assert "search term" in bp.text_problem({**ok, "title": "A title without the term"}, page, [])
+    assert "0 times" in bp.text_problem({**ok, "description": "fresh words here " * 11}, page, [])
+    assert "3 times" in bp.text_problem({**ok, "description": ok["description"] + "robots.txt test robots.txt test"}, page, [])
     assert bp.text_problem(ok, page, []) == ""
-    assert "number" in bp.text_problem({**ok, "title": "Trusted by 5000 companies"}, page, [])
-    assert "repeats" in bp.text_problem({**ok, "description": page["about"]}, page, [])
+    assert "number" in bp.text_problem({**ok, "title": "Robots.txt test for 5000 companies"}, page, [])
+    assert "repeats" in bp.text_problem({**ok, "description": "Robots.txt test " + page["about"]}, page, [])
     assert "repeats" in bp.text_problem(ok, page, [ok["description"]])

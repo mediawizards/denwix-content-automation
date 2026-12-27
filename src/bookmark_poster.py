@@ -28,11 +28,12 @@ from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 
-from .common import DATA_DIR, TOOLS_PATH, load_settings, parse_iso, read_json, slugify, utc_now, utc_now_iso, write_json
+from .common import DATA_DIR, ROOT, TOOLS_PATH, load_settings, parse_iso, read_json, slugify, utc_now, utc_now_iso, write_json
 from .groq_writer import GroqError, GroqWriter
 
 log = logging.getLogger("bookmarks")
 LOG_PATH = DATA_DIR / "bookmarks.json"
+KEYWORDS_PATH = ROOT / "config" / "keywords.json"  # page path -> the search term that page is written for (Ubersuggest)
 UA = {"User-Agent": "denwix-content-automation/1.0 (+https://denwix.com/)"}
 CAPTCHA = re.compile(r"g-recaptcha|h-captcha|hcaptcha|cf-turnstile|recaptcha/api\.js", re.I)
 FIELDS = {  # which form field is which, matched on name, id, placeholder and label; the order matters
@@ -72,8 +73,8 @@ def all_accounts(conf: dict) -> list[dict]:
     return own + [a for a in shared if a["site"] not in {o["site"] for o in own}]
 
 
-def pages(db: dict) -> list[dict]:
-    """English Denwix pages with a description, from the daily scan."""
+def pages(db: dict, keywords: dict) -> list[dict]:
+    """English Denwix pages with a description from the daily scan and a target keyword."""
     out, seen = [], set()
     for group in ("tools", "site_articles", "other_pages"):
         items = db.get(group) or []
@@ -84,10 +85,11 @@ def pages(db: dict) -> list[dict]:
             path = urlparse(url).path
             if (not url.startswith("https://denwix.com/") or url in seen or len(about) < 40 or rec.get("in_sitemap") is False
                     or re.match(r"/(es|de|fr|ar|hi|pt|it|ur|nl|tr|id|ru|ja|zh)(/|$)", path)
-                    or re.search(r"privacy|terms|cookie|disclaimer|contact|refund|payment", path)):
+                    or path == "/blog/" or re.search(r"privacy|terms|cookie|disclaimer|contact|refund|payment", path)):
                 continue
             seen.add(url)
-            out.append({"url": url, "name": rec.get("name") or rec.get("title") or "", "title": rec.get("title") or "",
+            title = re.split(r"\s+[|\u2013\u2014-]\s+(?=Denwix)|:\s", (rec.get("title") or rec.get("name") or "").removeprefix("Denwix - "))[0]
+            out.append({"url": url, "keyword": keywords.get(path) or title.strip().lower(), "name": rec.get("name") or rec.get("title") or "", "title": rec.get("title") or "",
                         "about": about, "features": [f for f in rec.get("features") or [] if len(f) < 90][:8]})
     return out
 
@@ -106,6 +108,10 @@ def shingles(text: str, n: int = 6) -> set[tuple]:
     return {tuple(words[i:i + n]) for i in range(len(words) - n + 1)}
 
 
+def flat(text: str) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
+
+
 def text_problem(item: dict, page: dict, earlier: list[str]) -> str:
     title, desc, tags = item.get("title"), item.get("description"), item.get("tags")
     if not isinstance(title, str) or not isinstance(desc, str) or not isinstance(tags, list):
@@ -114,6 +120,12 @@ def text_problem(item: dict, page: dict, earlier: list[str]) -> str:
         return f"the title has {len(title)} characters, it needs 20 to 90"
     if not 150 <= len(desc) <= 450:
         return f"the description has {len(desc)} characters, it needs 150 to 450"
+    kw = flat(page["keyword"])
+    if set(kw.split()) - set(flat(title).split()):
+        return f"the title must contain the search term \"{page['keyword']}\""
+    uses = len(re.findall(rf"\b{re.escape(kw)}\b", flat(desc)))
+    if not 1 <= uses <= 2:
+        return f"the description uses the exact search term \"{page['keyword']}\" {uses} times, it needs 1 or 2"
     if re.search(r"https?://|www\.|[<>]", title + desc):
         return "it contains a link or HTML"
     known = set(re.findall(r"\d+", json.dumps(page)))
@@ -134,12 +146,17 @@ def plain(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def write_text(ai: GroqWriter, page: dict, earlier: list[str]) -> dict:
-    note = ""
-    for _ in range(4):
+def write_text(ai: GroqWriter, page: dict, posts: list[dict]) -> dict:
+    earlier = [p["description"] for p in posts]
+    taken = [p["title"] for p in posts if p["url"] == page["url"]]
+    note, term = "", page["keyword"]
+    for _ in range(6):
         prompt = (f"Page data: {json.dumps(page, ensure_ascii=False)}\n\nWrite a listing for this page of Denwix. Return JSON with "
                   '"title" (30 to 80 characters), "description" (200 to 400 characters: who it helps, what it does, one concrete '
-                  'detail, in your own words, never copied from the page data) and "tags" (3 short tags).' + note)
+                  'detail, in your own words, never copied from the page data) and "tags" (3 short tags: other terms people search for '
+                  f'this page). The page must be found for the search term "{term}": put it near the start of the title, use it '
+                  "word for word once in the first sentence of the description, at most twice in all, in natural sentences. "
+                  f"Do not use these titles, they are taken: {json.dumps(taken[-15:])}" + note)
         try:
             item = json.loads(re.sub(r"^```(?:json)?|```$", "", ai.complete(SYSTEM, prompt).strip()), strict=False)
         except ValueError:
@@ -149,9 +166,13 @@ def write_text(ai: GroqWriter, page: dict, earlier: list[str]) -> dict:
             if isinstance(item.get(k), str):
                 item[k] = plain(item[k])
         problem = text_problem(item, page, earlier)
+        if not problem and flat(item["title"]) in {flat(t) for t in taken}:
+            problem = "this title is taken, write another one"
         if not problem:
             tags = [re.sub(r"[^A-Za-z0-9 -]", "", plain(str(t))).strip() for t in item["tags"]]
-            return {"title": item["title"], "description": item["description"], "tags": [t for t in tags if t][:3]}
+            first = page["keyword"].replace(".", " ").strip()
+            tags = [first] + [t for t in tags if t and flat(t) != flat(first)]
+            return {"title": item["title"], "description": item["description"], "tags": tags[:4]}
         note = f"\n\nYour last answer was rejected: {problem}. Write it again."
     raise GroqError(f"no usable text for {page['url']}: {problem}")
 
@@ -350,7 +371,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
         print(f"::add-mask::{a['password']}")
     state = read_json(LOG_PATH, {})
     posts = state.setdefault("posts", [])
-    all_pages = pages(read_json(TOOLS_PATH, {}))
+    all_pages = pages(read_json(TOOLS_PATH, {}), read_json(KEYWORDS_PATH, {}))
     log.info("%d Denwix pages can be shared", len(all_pages))
     ai = ai or GroqWriter(settings)
 
@@ -365,8 +386,8 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
         if not accs:
             print("::notice::No logins yet: add the secret BOOKMARK_PASSWORD")
         done = {p["url"] for p in posts}
-        for page in [p for p in all_pages if p["url"] not in done][:2]:
-            print("SAMPLE", page["url"], json.dumps(write_text(ai, page, [p["description"] for p in posts]), indent=1))
+        for page in [p for p in all_pages if p["url"] not in done][::27][:8]:
+            print("SAMPLE", page["url"], "|", page["keyword"], "|", json.dumps(write_text(ai, page, posts)))
         return code
 
     if not conf.get("enabled", True):
@@ -397,7 +418,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
         for item in list(live):
             page = item["todo"].pop(0)
             try:
-                text = write_text(ai, page, [p["description"] for p in posts])
+                text = write_text(ai, page, posts)
                 try:
                     story = item["site"].post(page, text)
                 except SiteProblem as exc:
