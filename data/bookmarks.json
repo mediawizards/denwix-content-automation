@@ -155,6 +155,73 @@
       ],
       "story": "https://www.ybookmarking.com/story/denwix-seo-crawler-windows-seo-spider-tool",
       "at": "2026-12-27T00:37:55+00:00"
+    },
+    {
+      "site": "freewebmarks.com",
+      "url": "https://denwix.com/seo-checker/",
+      "title": "Free On-Page SEO Checker with 100+ Checks and Scoring",
+      "description": "Website owners and marketers can audit any page for free to identify immediate on-page issues. This tool evaluates over a hundred specific factors across 28 categories, assigning a score out of 100 to help you prioritize fixes. It requires no account creation, offering a direct view of what needs attention and why each item impacts visibility.",
+      "tags": [
+        "seo-audit",
+        "on-page-analysis",
+        "website-maintenance"
+      ],
+      "story": "https://www.freewebmarks.com/story/free-on-page-seo-checker-with-100-checks-and-scoring",
+      "at": "2026-12-27T01:07:34+00:00"
+    },
+    {
+      "site": "freebookmarkingsite.com",
+      "url": "https://denwix.com/webp-to-jpg-converter/",
+      "title": "Denwix WebP to JPG Converter, Free In‑Browser Conversion",
+      "description": "A browser‑based tool for anyone who needs to turn WebP images into widely compatible JPG files without uploading anything. Users can set output quality, choose a backdrop colour, and process up to 100 images at once, making it useful for quick edits or bulk conversions directly on the device.",
+      "tags": [
+        "webp",
+        "jpg",
+        "converter"
+      ],
+      "story": "",
+      "problem": "HTTP 500 on POST /submit, server Apache: ",
+      "at": "2026-12-27T01:07:54+00:00"
+    },
+    {
+      "site": "free-socialbookmarking.com",
+      "url": "https://denwix.com/hash-generator/",
+      "title": "Free Online Hash Generator, MD5, SHA‑256, HMAC",
+      "description": "A web‑based utility for developers, security professionals and anyone needing to verify data integrity. It creates cryptographic hashes for both text strings and uploaded files, supporting MD5, SHA‑1, SHA‑256, SHA‑384, SHA‑512 and HMAC keys. The tool also offers a checksum comparison box to spot differences quickly, and can decode Base64 signatures for added convenience.",
+      "tags": [
+        "hash",
+        "security",
+        "tool"
+      ],
+      "story": "https://www.free-socialbookmarking.com/story/free-online-hash-generator-md5-sha-256-hmac",
+      "at": "2026-12-27T01:08:06+00:00"
+    },
+    {
+      "site": "socialbookmarkingwebsite.com",
+      "url": "https://denwix.com/www-redirect-generator/",
+      "title": "Free www to non‑www redirect generator for Apache and Nginx",
+      "description": "This tool assists webmasters and developers who need to force a single host version of their site. It creates ready‑to‑paste redirect rules for Apache .htaccess files or Nginx server blocks, handling both www‑to‑non‑www and the reverse while also enforcing HTTPS in a single request. No installation is required, just input your domain and copy the generated code.",
+      "tags": [
+        "redirect",
+        "apache",
+        "nginx"
+      ],
+      "story": "",
+      "problem": "HTTP 500 on POST /submit, server LiteSpeed: ",
+      "at": "2026-12-27T01:08:11+00:00"
+    },
+    {
+      "site": "social-bookmarkingsites.com",
+      "url": "https://denwix.com/yaml-to-json-converter/",
+      "title": "Free YAML to JSON Converter, Resolve Anchors Online",
+      "description": "A web‑based tool for developers and sysadmins who need to transform YAML configuration files into JSON quickly. It runs entirely in the browser, requires no sign‑up, and handles YAML features such as anchors, merge keys, and preserves literal values like \"no\" and \"on\". Errors are highlighted with line numbers, making debugging straightforward.",
+      "tags": [
+        "yaml",
+        "json",
+        "converter"
+      ],
+      "story": "https://www.social-bookmarkingsites.com/story/free-yaml-to-json-converter-resolve-anchors-online",
+      "at": "2026-12-27T01:08:21+00:00"
     }
   ]
 }
