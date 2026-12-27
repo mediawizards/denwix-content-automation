@@ -12,6 +12,20 @@
       ],
       "story": "https://ybookmarking.com/story/free-on-page-seo-checker-with-100-checks",
       "at": "2026-12-27T00:32:00+00:00"
+    },
+    {
+      "site": "ybookmarking.com",
+      "url": "https://denwix.com/keyword-density-checker/",
+      "title": "Free Keyword Density Checker by Denwix",
+      "description": "Perfect for writers and SEO specialists needing to balance keyword usage. This tool instantly calculates how often specific terms appear in your document, displaying both raw counts and percentages. It processes data locally in your browser, ensuring your content remains private without requiring an account.",
+      "tags": [
+        "SEO",
+        "Text Analysis",
+        "Privacy"
+      ],
+      "story": "",
+      "problem": "HTTP 500 on POST /submit, server Apache: ",
+      "at": "2026-12-27T00:34:04+00:00"
     }
   ]
 }
