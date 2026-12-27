@@ -1,4 +1,4 @@
-"""Social bookmarking sites: logs in to each account and shares Denwix pages, up to 10 a day per site.
+"""Social bookmarking sites: logs in to each account and shares Denwix pages, a few a day per site.
 
 Sites and username: publishing.bookmarks in config/settings.json. Password: the secret BOOKMARK_PASSWORD.
 A site with its own login goes into the optional secret BOOKMARK_ACCOUNTS, one per line: site | username | password
