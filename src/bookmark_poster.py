@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from urllib.parse import urljoin, urlparse
@@ -125,6 +126,14 @@ def text_problem(item: dict, page: dict, earlier: list[str]) -> str:
     return ""
 
 
+def plain(text: str) -> str:
+    """Plain ASCII: some of these sites answer 500 and drop the story when it has a typographic character."""
+    text = re.sub(r"\s*[\u2013\u2014]\s*", ", ", text)
+    text = text.translate({0x2010: "-", 0x2011: "-", 0x2212: "-", 0x2018: "'", 0x2019: "'", 0x201C: '"', 0x201D: '"', 0x2192: "to", 0xD7: "x"})
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def write_text(ai: GroqWriter, page: dict, earlier: list[str]) -> dict:
     note = ""
     for _ in range(4):
@@ -138,10 +147,10 @@ def write_text(ai: GroqWriter, page: dict, earlier: list[str]) -> dict:
         item = item if isinstance(item, dict) else {}
         for k in ("title", "description"):
             if isinstance(item.get(k), str):
-                item[k] = re.sub(r"\s+", " ", re.sub(r"\s*[\u2013\u2014]\s*", ", ", item[k])).strip()
+                item[k] = plain(item[k])
         problem = text_problem(item, page, earlier)
         if not problem:
-            tags = [re.sub(r"[^A-Za-z0-9 -]", "", str(t)).strip() for t in item["tags"]]
+            tags = [re.sub(r"[^A-Za-z0-9 -]", "", plain(str(t))).strip() for t in item["tags"]]
             return {"title": item["title"], "description": item["description"], "tags": [t for t in tags if t][:3]}
         note = f"\n\nYour last answer was rejected: {problem}. Write it again."
     raise GroqError(f"no usable text for {page['url']}: {problem}")

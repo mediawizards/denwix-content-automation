@@ -121,6 +121,10 @@ def test_error_500_after_saving(go):
     assert go(web, only="all") == 1
 
 
+def test_text_is_plain_ascii():
+    assert bp.plain("SHA\u2011256 \u2013 it\u2019s caf\u00e9\u202fok \u2705") == "SHA-256, it's cafe ok"
+
+
 def test_only_sends_one(go):
     web = Web()
     assert go(web, only="b.example") == 0 and len(web.sent) == 1
