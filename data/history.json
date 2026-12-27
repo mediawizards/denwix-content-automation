@@ -11641,7 +11641,7 @@
         "wordpress": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 5 uses); readability: Flesch Reading Ease 54 (Fairly hard",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-25T17:04:03+00:00"
         },
         "netlify": {
@@ -13925,6 +13925,17 @@
       "copy": "gemini",
       "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
       "at": "2026-12-27T16:11:54+00:00"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://denwix.com/bitwise-calculator/",
+      "name": "Bitwise Calculator",
+      "status": "failed",
+      "id": null,
+      "post_url": null,
+      "copy": "gemini",
+      "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
+      "at": "2026-12-27T18:56:30+00:00"
     }
   ]
 }
