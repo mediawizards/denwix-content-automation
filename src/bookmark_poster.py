@@ -27,7 +27,7 @@ from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 
-from .common import DATA_DIR, TOOLS_PATH, load_settings, parse_iso, read_json, utc_now, utc_now_iso, write_json
+from .common import DATA_DIR, TOOLS_PATH, load_settings, parse_iso, read_json, slugify, utc_now, utc_now_iso, write_json
 from .groq_writer import GroqError, GroqWriter
 
 log = logging.getLogger("bookmarks")
@@ -209,6 +209,8 @@ def pick_category(select, page: dict) -> str:
 
 
 class Site:
+    wait = 3
+
     def __init__(self, account: dict, session: requests.Session | None = None):
         self.a, self.s = account, session or requests.Session()
         self.s.headers.update(UA)
@@ -268,8 +270,14 @@ class Site:
             data.pop(b.get("name"), None)  # the page sends the form by script, which leaves the button out
         for key, e in fields.items():
             data[e["name"]] = pick_category(e, page) if e.name == "select" else values.get(key, "")
-        r, soup = self.open("POST", urljoin(at, form.get("action") or at), files={k: (None, v) for k, v in data.items()},
-                            headers={"Referer": at, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, */*"})
+        try:
+            r, soup = self.open("POST", urljoin(at, form.get("action") or at), files={k: (None, v) for k, v in data.items()},
+                                headers={"Referer": at, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, */*"})
+        except SiteProblem:  # these sites often save the story and then answer with an error 500: look for it
+            found = self.live_story(page["url"], text["title"])
+            if found:
+                return found
+            raise
         try:
             answer = r.json()
         except ValueError:
@@ -277,10 +285,24 @@ class Site:
         if isinstance(answer, dict) and answer and not answer.get("success"):
             raise SiteProblem(f"the site refused the story: {str(answer.get('error_message') or answer.get('errors') or answer)[:200]}")
         found = answer["url"] if isinstance(answer, dict) and "/story/" in str(answer.get("url")) else self.find_story(r, soup, text["title"])
-        if not found:
-            r, soup = self.open("GET", self.a["base"])
-            found = self.find_story(r, soup, text["title"])
-        return found
+        return found or self.live_story(page["url"], text["title"])
+
+    def live_story(self, url: str, title: str) -> str:
+        """The story's public address, only when that page really shows our link."""
+        time.sleep(self.wait)
+        tries = [urljoin(self.a["base"], "story/" + slugify(title, 200))]
+        try:
+            tries.append(self.find_story(*self.open("GET", self.a["base"]), title))
+        except SiteProblem:
+            pass
+        for address in dict.fromkeys(t for t in tries if t):
+            try:
+                r, soup = self.open("GET", address)
+            except SiteProblem:
+                continue
+            if soup.find("a", href=url):
+                return r.url
+        return ""
 
     @staticmethod
     def find_story(r, soup, title: str) -> str:
@@ -314,7 +336,7 @@ def enter(accs: list[dict], make_site, show: bool = False) -> list[tuple]:
 def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=time.sleep, now: datetime | None = None,
         only: str = "") -> int:
     conf = settings["publishing"]["bookmarks"]
-    accs = [a for a in all_accounts(conf) if only in ("", a["site"])]
+    accs = [a for a in all_accounts(conf) if only in ("", "all", a["site"])]
     for a in accs:
         print(f"::add-mask::{a['password']}")
     state = read_json(LOG_PATH, {})
@@ -393,7 +415,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--only", default="", help="one site, one post right now")
+    ap.add_argument("--only", default="", help="one post right now: a site, or all")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     return run(load_settings(), args.dry_run, only=args.only.strip().lower().removeprefix("www."))

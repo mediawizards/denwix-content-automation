@@ -11,7 +11,7 @@ on:
         type: boolean
         default: true
       only:
-        description: "One site, for example ybookmarking.com: sends one post there right now"
+        description: "One post right now: a site such as ybookmarking.com, or all"
         type: string
         default: ""
 

@@ -22,6 +22,7 @@ NOON = datetime.now(timezone.utc).replace(hour=9, minute=0)
 
 class Web:
     answer = None
+    crash = False
     """A small copy of the bookmarking site."""
 
     def __init__(self, password="pw", submit=SUBMIT, show=True):
@@ -33,12 +34,17 @@ class Web:
             self.ok = data["password"] == self.password and data["resubmit"] == "" and data["submit"] == "Login"
         elif url.endswith("/login"):
             text = LOGIN
+        elif "/story/" in url:
+            if any(url.endswith(bp.slugify(d["title"], 200)) for d in self.sent) and self.show:
+                text = f'<a href="{self.sent[-1]["url"]}">x</a>'
         elif url.endswith("/submit"):
             text = self.submit if self.ok else LOGIN
             if method == "POST":
                 data = {k: v[1] for k, v in files.items()}
                 assert "submit" not in data and kw["headers"]["X-Requested-With"] == "XMLHttpRequest"
                 self.sent.append(data)
+                if self.crash:
+                    return SimpleNamespace(status_code=500, text="", url=at, headers={})
                 if self.answer:
                     text = json.dumps(self.answer)
                     return SimpleNamespace(status_code=200, text=text, url=at, headers={}, json=lambda: self.answer)
@@ -60,6 +66,7 @@ def go(tmp_path, monkeypatch):
     monkeypatch.setattr(bp, "LOG_PATH", tmp_path / "b.json")
     monkeypatch.setattr(bp, "TOOLS_PATH", tmp_path / "t.json")
     write_json(bp.TOOLS_PATH, PAGES)
+    monkeypatch.setattr(bp.Site, "wait", 0)
     monkeypatch.setenv("BOOKMARK_ACCOUNTS", "https://b.example/ | me | pw")
 
     def call(web, **kw):
@@ -103,6 +110,15 @@ def test_refused_story_is_not_sent_again(go, capsys):
     assert go(web, only="b.example") == 0
     assert web.sent[0]["url"] != web.sent[1]["url"]
     assert read_json(bp.LOG_PATH, {})["posts"][1]["story"] == "https://b.example/story/x"
+
+
+def test_error_500_after_saving(go):
+    web = Web()
+    web.crash = True
+    assert go(web, only="all") == 0
+    assert read_json(bp.LOG_PATH, {})["posts"][0]["story"].startswith("https://b.example/story/")
+    web.show = False
+    assert go(web, only="all") == 1
 
 
 def test_only_sends_one(go):
