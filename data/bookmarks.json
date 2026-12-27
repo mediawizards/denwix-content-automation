@@ -25,6 +25,136 @@
       ],
       "story": "https://www.ybookmarking.com/story/free-keyword-density-checker-by-denwix",
       "at": "2026-12-27T00:34:04+00:00"
+    },
+    {
+      "site": "bookmarkingfree.com",
+      "url": "https://denwix.com/seo-checker/",
+      "title": "SEO Checker: Free On-Page Analysis with 100+ Checks",
+      "description": "This tool helps website owners and marketers identify specific on-page issues. It runs over a hundred checks to provide a score out of 100, explaining why each item matters and showing the impact of fixes without requiring a sign-up or long-term contract.",
+      "tags": [
+        "seo",
+        "audit",
+        "free-tools"
+      ],
+      "story": "https://www.bookmarkingfree.com/story/seo-checker-free-on-page-analysis-with-100-checks",
+      "at": "2026-12-27T00:36:39+00:00"
+    },
+    {
+      "site": "mbookmarking.com",
+      "url": "https://denwix.com/webp-to-jpg-converter/",
+      "title": "Browser-Based WebP to JPG Converter with Quality Controls",
+      "description": "Denwix offers a client-side tool for converting WebP images to JPG format. It allows users to adjust image quality and background settings locally within the browser, ensuring privacy by avoiding file uploads. The interface supports processing multiple files at once, making it useful for quick batch conversions without relying on external servers or complex software.",
+      "tags": [
+        "image-converter",
+        "webp-to-jpg",
+        "browser-tool"
+      ],
+      "story": "https://www.mbookmarking.com/story/browser-based-webp-to-jpg-converter-with-quality-controls",
+      "at": "2026-12-27T00:36:46+00:00"
+    },
+    {
+      "site": "fastbookmarkings.com",
+      "url": "https://denwix.com/hash-generator/",
+      "title": "Free Online Hash Generator for MD5 and SHA",
+      "description": "This tool helps developers and users verify file integrity or create signatures. It calculates multiple hash algorithms simultaneously and includes a comparison box to identify differences between two checksums. It also supports generating HMAC keys and decoding Base64 strings.",
+      "tags": [
+        "hashing",
+        "checksum",
+        "security"
+      ],
+      "story": "https://fastbookmarkings.com/story/free-online-hash-generator-for-md5-and-sha",
+      "at": "2026-12-27T00:36:54+00:00"
+    },
+    {
+      "site": "sbookmarking.com",
+      "url": "https://denwix.com/www-redirect-generator/",
+      "title": "Apache and Nginx WWW Redirect Generator",
+      "description": "This tool helps web administrators standardize their domain by generating the necessary configuration code. It creates rules that redirect traffic between www and non-www versions while simultaneously enforcing HTTPS. The generated snippets are designed to work seamlessly with both Apache and Nginx server environments.",
+      "tags": [
+        "server config",
+        "www redirect",
+        "https"
+      ],
+      "story": "https://www.sbookmarking.com/story/apache-and-nginx-www-redirect-generator",
+      "at": "2026-12-27T00:37:02+00:00"
+    },
+    {
+      "site": "newsocialbookmarkingsite.com",
+      "url": "https://denwix.com/yaml-to-json-converter/",
+      "title": "YAML to JSON Converter with Anchor Resolution",
+      "description": "A free browser-based tool for developers needing to convert YAML files to JSON. It handles complex structures by resolving anchors and merge keys while preserving boolean-like strings as text. The converter also pinpoints specific line numbers if indent errors occur.",
+      "tags": [
+        "yaml",
+        "json",
+        "developer-tools"
+      ],
+      "story": "https://www.newsocialbookmarkingsite.com/story/yaml-to-json-converter-with-anchor-resolution",
+      "at": "2026-12-27T00:37:14+00:00"
+    },
+    {
+      "site": "starbookmarking.com",
+      "url": "https://denwix.com/json-viewer/",
+      "title": "JSON Viewer Online: Tree, Table, and Editor",
+      "description": "A browser-based tool for developers to inspect and modify JSON data without leaving the page. It displays structures as trees or tables, allowing users to search keys, copy paths, and fix syntax errors directly. No account creation or file uploads are required.",
+      "tags": [
+        "json",
+        "developer-tools",
+        "browser"
+      ],
+      "story": "https://www.starbookmarking.com/story/json-viewer-online-tree-table-and-editor",
+      "at": "2026-12-27T00:37:26+00:00"
+    },
+    {
+      "site": "realbookmarking.com",
+      "url": "https://denwix.com/string-escape-unescape/",
+      "title": "String Escape And Unescape For Code And HTML",
+      "description": "Developers and data analysts can safely encode text for various programming languages and formats right in their browser. This tool handles conversions for HTML, JavaScript, Python, SQL, and CSV without requiring any account creation or file uploads to a server.",
+      "tags": [
+        "encoding",
+        "web-dev",
+        "utility"
+      ],
+      "story": "https://www.realbookmarking.com/story/string-escape-and-unescape-for-code-and-html",
+      "at": "2026-12-27T00:37:31+00:00"
+    },
+    {
+      "site": "letsdobookmark.com",
+      "url": "https://denwix.com/curl-converter/",
+      "title": "curl Converter: Turn Commands Into Code",
+      "description": "Developers and testers can quickly turn complex network requests into executable code. Paste a standard curl string to generate equivalent scripts in popular languages like Python, Go, or Java. The tool processes everything locally, so no account creation or file uploads are required to view the results.",
+      "tags": [
+        "developer-tools",
+        "api-conversion",
+        "code-generation"
+      ],
+      "story": "https://www.letsdobookmark.com/story/curl-converter-turn-commands-into-code",
+      "at": "2026-12-27T00:37:36+00:00"
+    },
+    {
+      "site": "ubookmarking.com",
+      "url": "https://denwix.com/length-converter/",
+      "title": "Denwix Length Converter: Metric and Imperial Units",
+      "description": "This tool helps anyone needing to switch between metric and imperial measurements quickly. It handles everything from micrometres to astronomical units, displaying the exact conversion factor to ensure your calculations remain precise without rounding errors.",
+      "tags": [
+        "measurement",
+        "conversion",
+        "units"
+      ],
+      "story": "https://www.ubookmarking.com/story/denwix-length-converter-metric-and-imperial-units",
+      "at": "2026-12-27T00:37:49+00:00"
+    },
+    {
+      "site": "ybookmarking.com",
+      "url": "https://denwix.com/denwix-seo-crawler/",
+      "title": "Denwix SEO Crawler, Windows SEO Spider Tool",
+      "description": "Denwix SEO Crawler is a Windows‑based SEO spider that helps webmasters and SEOs analyze site structure and detect technical issues. It lets users crawl up to 1,000 URLs for free, offering a quick audit before deciding on a premium plan for unlimited crawling. License verification is performed offline, and the service accepts USDT payments on multiple blockchain networks.",
+      "tags": [
+        "SEO",
+        "Crawler",
+        "Windows"
+      ],
+      "story": "https://www.ybookmarking.com/story/denwix-seo-crawler-windows-seo-spider-tool",
+      "at": "2026-12-27T00:37:55+00:00"
     }
   ]
 }
