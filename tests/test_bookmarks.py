@@ -37,7 +37,7 @@ class Web:
             if method == "POST":
                 self.sent.append(data)
                 text = f'<a href="/story/s{len(self.sent)}">{data["title"]}</a>' if self.show else "<p>?</p>"
-        return SimpleNamespace(status_code=200, text=text, url=at)
+        return SimpleNamespace(status_code=200, text=text, url=at, headers={})
 
 
 class AI:

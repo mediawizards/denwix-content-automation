@@ -201,9 +201,10 @@ class Site:
         try:
             r = self.s.request(method, url, timeout=40, **kw)
         except requests.RequestException as exc:
-            raise SiteProblem(f"no answer ({exc.__class__.__name__})") from None
+            raise SiteProblem(f"no answer on {method} {urlparse(url).path} ({exc.__class__.__name__})") from None
         if r.status_code >= 400:
-            raise SiteProblem(f"HTTP {r.status_code} at {urlparse(url).path}")
+            said = " ".join(BeautifulSoup(r.text, "html.parser").get_text(" ").split())[:160]
+            raise SiteProblem(f"HTTP {r.status_code} on {method} {urlparse(url).path}, server {r.headers.get('server', '?')}: {said}")
         return r, BeautifulSoup(r.text, "html.parser")
 
     @staticmethod
