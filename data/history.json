@@ -10705,7 +10705,7 @@
         "telegraph": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: put the focus keyphrase in the meta description; use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '#",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-25T14:30:50+00:00"
         },
         "wordpress": {
@@ -13914,6 +13914,17 @@
       "copy": "gemini",
       "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
       "at": "2026-12-27T14:13:29+00:00"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://denwix.com/bitwise-calculator/",
+      "name": "Bitwise Calculator",
+      "status": "failed",
+      "id": null,
+      "post_url": null,
+      "copy": "gemini",
+      "reason": "mastodon: key not accepted by https://mastodon.social (HTTP 403); set MASTODON_INSTANCE or use the app's access token",
+      "at": "2026-12-27T16:11:54+00:00"
     }
   ]
 }
