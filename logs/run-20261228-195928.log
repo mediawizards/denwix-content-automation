@@ -1,0 +1,6 @@
+2026-12-28T19:59:28Z INFO    [main] Run started (dry_run=False) log=run-20261228-195928.log
+2026-12-28T19:59:44Z INFO    [scanner] Discovered 233 relevant URLs
+2026-12-28T19:59:46Z INFO    [scanner] Scan done: 1 pages fetched, 178 tools, 55 site articles
+2026-12-28T19:59:46Z INFO    [main] Today's main article is written first, platform articles follow (Gemini quota)
+2026-12-28T19:59:46Z INFO    [scheduler] Articles to create this run: 1
+2026-12-28T19:59:47Z INFO    [main] === Random Data Generator | angle: troubleshooting guide for typical problems

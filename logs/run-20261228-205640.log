@@ -1,0 +1,100 @@
+2026-12-28T20:56:40Z INFO    [main] Run started (dry_run=False) log=run-20261228-205640.log
+2026-12-28T20:56:40Z INFO    [main] Today's main article is written first, platform articles follow (Gemini quota)
+2026-12-28T20:56:41Z INFO    [scheduler] Articles to create this run: 1
+2026-12-28T20:56:42Z INFO    [main] === URL Cleaner | angle: step-by-step beginner tutorial
+2026-12-28T20:58:45Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-28T20:58:45Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 4 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2026-12-28T21:00:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-28T21:00:21Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-28T21:00:44Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-28T21:00:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-28T21:00:59Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-28T21:00:59Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-28T21:01:12Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-28T21:01:12Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-28T21:01:23Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-28T21:01:23Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-28T21:01:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 2/5 in 21s
+2026-12-28T21:01:55Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 3/5 in 41s
+2026-12-28T21:02:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 4/5 in 81s
+2026-12-28T21:03:57Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ClientError 429
+2026-12-28T21:07:19Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 1)
+2026-12-28T21:07:19Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 6 uses); readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-28T21:07:19Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-28T21:07:31Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-28T21:07:31Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY); switching to Groq
+2026-12-28T21:07:31Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-28T21:07:31Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-28T21:07:34Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:07:34Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.22%, 2 uses); a bit short: 956 words (target 1200-1800)
+2026-12-28T21:07:36Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:07:36Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: make the meta description 120-156 characters
+2026-12-28T21:08:00Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:08:00Z WARNING [gemini] Yoast fix pass 2: still Yoast SEO: make the meta description 120-156 characters
+2026-12-28T21:08:25Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:08:25Z WARNING [gemini] Yoast fix pass 3: still Yoast SEO: make the meta description 120-156 characters
+2026-12-28T21:08:25Z ERROR   [main] Article for URL Cleaner failed: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.22%, 2 uses); a bit short: 956 words (target 1200-1800)
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 173, in process_one
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 358, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 409, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing); make the meta description 120-156 characters (density now 0.22%, 2 uses); a bit short: 956 words (target 1200-1800)
+2026-12-28T21:08:45Z INFO    [main] === Meta Description Length | angle: common mistakes and how to avoid them
+2026-12-28T21:08:58Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:08:58Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 884 words (minimum 1200)
+2026-12-28T21:09:30Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:09:30Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; a bit short: 1002 words (target 1200-1800)
+2026-12-28T21:10:03Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:10:03Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings
+2026-12-28T21:10:30Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:10:30Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-28T21:10:30Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-28T21:10:59Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:11:00Z INFO    [backlinks] Removed link /title-description-length-checker/ (not a Denwix URL)
+2026-12-28T21:11:06Z INFO    [screenshots] Saved tool-interface.png (143 KB)
+2026-12-28T21:11:07Z INFO    [screenshots] Saved page-guide.png (209 KB)
+2026-12-28T21:11:09Z INFO    [screenshots] Saved full-page.png (915 KB)
+2026-12-28T21:11:09Z INFO    [cover] Cover image saved (75 KB)
+2026-12-28T21:11:31Z INFO    [checker] Check note: title is 79 characters (Yoast prefers 60 or fewer)
+2026-12-28T21:11:31Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-28T21:11:31Z INFO    [main] Platform articles waiting: 79, this run writes up to 1
+2026-12-28T21:11:31Z INFO    [main] === Own netlify article for Meta Description Length | angle: workflow guide: where this tool fits in a bigger task
+2026-12-28T21:11:34Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:11:34Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 16% of words have 3+ syllables; a bit short: 992 words (target 1200-1800)
+2026-12-28T21:12:07Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:12:07Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; too short: 824 words (minimum 1200)
+2026-12-28T21:12:35Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:12:35Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; readability: 4 sentences run past 25 words (max 3); a bit short: 978 words (target 1200-1800)
+2026-12-28T21:13:00Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:13:00Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-28T21:13:00Z INFO    [gemini] Readability pass 1/2: readability: 4 sentences run past 25 words (max 3)
+2026-12-28T21:13:25Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:13:25Z WARNING [main] Draft 'How Meta Description Length Fits Into Your SEO Workflow' too similar to 'How a Short Link Generator Fits Into Your Content Sharing Workflow' (attempt 1)
+2026-12-28T21:14:00Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:14:00Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; a bit short: 920 words (target 1200-1800)
+2026-12-28T21:14:32Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:14:32Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; a bit short: 975 words (target 1200-1800)
+2026-12-28T21:15:08Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:15:08Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; a bit short: 930 words (target 1200-1800)
+2026-12-28T21:15:31Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:15:31Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings
+2026-12-28T21:15:50Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-28T21:15:50Z INFO    [gemini] Yoast fix pass 2 worked
+2026-12-28T21:15:50Z WARNING [main] Draft 'How Meta Description Length Fits Into Your SEO Workflow' too similar to 'How a Short Link Generator Fits Into Your Content Sharing Workflow' (attempt 2)
+2026-12-28T21:15:50Z ERROR   [main] Own article for netlify failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 442, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 520, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 364, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-28T21:16:10Z INFO    [main] Run finished: 1/1 articles created
