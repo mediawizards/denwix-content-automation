@@ -7,7 +7,7 @@
   },
   "openai/gpt-oss-120b": {
    "fails": 0,
-   "last_ok": "2026-12-26T14:43:11.012495+00:00",
+   "last_ok": "2026-12-28T16:28:00.528103+00:00",
    "rest_until": null
   },
   "openai/gpt-oss-20b": {
@@ -17,9 +17,9 @@
   },
   "qwen/qwen3.8-27b": {
    "fails": 0,
-   "last_ok": "2026-12-26T14:44:55.220007+00:00",
+   "last_ok": "2026-12-28T16:26:25.749406+00:00",
    "rest_until": null
   }
  },
- "preferred": "qwen/qwen3.8-27b"
+ "preferred": "openai/gpt-oss-120b"
 }

@@ -13834,6 +13834,12 @@
           "path": "articles/ascii-art-generator/2026-12-28-how-to-make-ascii-art-without-common-mistakes",
           "tries": 1,
           "at": "2026-12-28T09:18:54+00:00"
+        },
+        "netlify": {
+          "status": "failed",
+          "reason": "RuntimeError: could not produce a non-duplicate article",
+          "tries": 1,
+          "at": "2026-12-28T16:28:00+00:00"
         }
       }
     },
