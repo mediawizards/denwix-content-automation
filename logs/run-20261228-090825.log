@@ -1,0 +1,16 @@
+2026-12-28T09:08:25Z INFO    [main] Run started (dry_run=False) log=run-20261228-090825.log
+2026-12-28T09:08:41Z INFO    [scanner] Discovered 232 relevant URLs
+2026-12-28T09:08:41Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 54 site articles
+2026-12-28T09:08:41Z INFO    [main] Platform articles waiting: 32, this run writes up to 1
+2026-12-28T09:08:42Z INFO    [main] === Own whiz article for ASCII Art Generator | angle: common mistakes and how to avoid them
+2026-12-28T09:11:58Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-28T09:11:58Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 4 uses)
+2026-12-28T09:15:29Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-28T09:15:29Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-28T09:15:42Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-28T09:18:34Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-28T09:18:35Z INFO    [cover] Cover image saved (54 KB)
+2026-12-28T09:18:44Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-28T09:18:54Z INFO    [main] Own article on whiz: https://denwix.whiz.pub/how-to-make-ascii-art-without-common-mistakes
+2026-12-28T09:19:14Z INFO    [scheduler] Articles to create this run: 0
+2026-12-28T09:19:14Z INFO    [main] Nothing to do this run
