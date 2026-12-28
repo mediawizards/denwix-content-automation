@@ -1,0 +1,83 @@
+{
+  "title": "ASCII Art Generator Workflow for Readmes and Code",
+  "subtitle": "Build clean text banners and character graphics for your documentation and terminal projects.",
+  "description": "Learn how to use an ASCII art generator in your documentation workflow. Create clean banners, convert graphics, and export text files easily.",
+  "tags": [
+    "ASCII Art",
+    "Documentation",
+    "Developer Tools",
+    "Text Formats"
+  ],
+  "tool": "ASCII Art Generator",
+  "tool_url": "https://denwix.com/ascii-art-generator/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "ascii art generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "ascii art generator",
+    "density": 0.72,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 64.99123901682907,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.9991053144375535,
+    "fog": 8.76755004428698,
+    "smog": 9.3871,
+    "ari": 7.710766164747561,
+    "wps": 11.29,
+    "spw": 1.54118689105403,
+    "words": 1129,
+    "sentences": 100,
+    "poly_pct": 10.628875110717448,
+    "long": []
+  },
+  "generated_at": "2026-12-28T05:57:06+00:00",
+  "words": 1359,
+  "platform": "tumblr",
+  "variant_of": "articles/ascii-art-generator/2026-12-28-ascii-art-generator-5-common-myths-and-how-it-works",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "ASCII Art Generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      },
+      {
+        "anchor": "ASCII Art Generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "ASCII Art Generator tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "ASCII Art Generator working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "ASCII Art Generator guide section on Denwix with the \"Watch the ASCII Art Generator in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "ASCII Art Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
