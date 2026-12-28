@@ -1,0 +1,89 @@
+{
+  "title": "Avoid Common Meta Description Length Mistakes and Boost Your Click‑Through Rate",
+  "subtitle": "Learn the typical errors that cut your snippets short and how to write the right‑sized meta descriptions for desktop and mobile.",
+  "description": "Discover the most common meta description length mistakes, why they happen, and practical steps to write snippets that stay within Google's pixel limits.",
+  "tags": [
+    "SEO",
+    "Meta Description",
+    "Snippet Writing",
+    "CTR",
+    "Google"
+  ],
+  "tool": "Meta Description Length",
+  "tool_url": "https://denwix.com/blog/meta-description-length/",
+  "angle": "common mistakes and how to avoid them",
+  "focus_keyword": "meta description length",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "meta description length",
+    "density": 1.11,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 79 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 60.116852060982524,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 8.201006964050443,
+    "fog": 11.243967626576325,
+    "smog": 11.14938580212863,
+    "ari": 9.136788537549407,
+    "wps": 13.391304347826088,
+    "spw": 1.5735930735930737,
+    "words": 924,
+    "sentences": 69,
+    "poly_pct": 14.718614718614718,
+    "long": [
+      {
+        "words": 32,
+        "text": "By avoiding the common pitfalls—ignoring mobile priorities, treating character count as absolute, overlooking Google’s rewrite behavior, using vague language, and skipping a CTA—you can craft snippets that stay intact and entice clicks."
+      }
+    ]
+  },
+  "generated_at": "2026-12-28T21:08:45+00:00",
+  "words": 1168,
+  "model": "groq:openai/gpt-oss-120b",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Meta Description Length",
+        "url": "https://denwix.com/blog/meta-description-length/",
+        "inserted": true
+      }
+    ],
+    "removed": [
+      {
+        "anchor": "Title and Meta Description Length Checker",
+        "url": "/title-description-length-checker/",
+        "reason": "not a Denwix URL"
+      }
+    ]
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Meta Description Length on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Meta Description Length guide section on Denwix with the \"The Pixel Truth: Meta description length\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Meta Description Length on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
