@@ -1,0 +1,87 @@
+{
+  "title": "Mastering Meta Description Length: Pixels vs Characters",
+  "subtitle": "Learn how pixel limits and character counts decide whether your snippet gets cut off in search results.",
+  "description": "Understand meta description length limits on desktop and mobile. Learn how pixel widths affect snippet truncation in search engines.",
+  "tags": [
+    "meta description",
+    "seo snippet",
+    "search optimization",
+    "pixel width"
+  ],
+  "tool": "Meta Description Length",
+  "tool_url": "https://denwix.com/blog/meta-description-length/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "meta description length",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "meta description length",
+    "density": 0.8,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.90617030864723,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.583107388827482,
+    "fog": 10.25301930107984,
+    "smog": 10.449679010749872,
+    "ari": 9.042873480146245,
+    "wps": 13.031578947368422,
+    "spw": 1.5331179321486268,
+    "words": 1238,
+    "sentences": 95,
+    "poly_pct": 12.60096930533118,
+    "long": []
+  },
+  "generated_at": "2026-12-29T14:15:41+00:00",
+  "words": 1435,
+  "platform": "zyvop",
+  "variant_of": "articles/blog-meta-description-length/2026-12-29-avoid-common-meta-description-length-mistakes-and-boost",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Denwix guide to meta description length",
+        "url": "https://denwix.com/blog/meta-description-length/"
+      },
+      {
+        "anchor": "Meta Description Generator",
+        "url": "https://denwix.com/meta-description-writer/"
+      },
+      {
+        "anchor": "Title and Meta Description Length Checker",
+        "url": "https://denwix.com/title-description-length-checker/"
+      },
+      {
+        "anchor": "Denwix meta description length post",
+        "url": "https://denwix.com/blog/meta-description-length/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Meta Description Length on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Meta Description Length guide section on Denwix with the \"The Pixel Truth: Meta description length\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Meta Description Length on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
