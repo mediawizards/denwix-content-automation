@@ -14257,9 +14257,9 @@
       "syndication": {
         "netlify": {
           "status": "failed",
-          "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 2,
-          "at": "2026-12-29T00:00:55+00:00"
+          "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)",
+          "tries": 3,
+          "at": "2026-12-29T05:19:13+00:00"
         }
       }
     }

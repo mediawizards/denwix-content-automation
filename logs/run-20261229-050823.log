@@ -1,0 +1,52 @@
+2026-12-29T05:08:23Z INFO    [main] Run started (dry_run=False) log=run-20261229-050823.log
+2026-12-29T05:08:40Z INFO    [scanner] Discovered 233 relevant URLs
+2026-12-29T05:08:40Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 55 site articles
+2026-12-29T05:08:40Z INFO    [main] Platform articles waiting: 79, this run writes up to 1
+2026-12-29T05:08:40Z INFO    [main] === Own netlify article for Meta Description Length | angle: workflow guide: where this tool fits in a bigger task
+2026-12-29T05:08:40Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-29T05:08:55Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-29T05:09:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 40s
+2026-12-29T05:10:05Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-29T05:13:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 5)
+2026-12-29T05:13:44Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.47%, 6 uses); readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 17% of words have 3+ syllables
+2026-12-29T05:13:44Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-29T05:13:55Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-29T05:13:55Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-29T05:14:08Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-29T05:14:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 13s
+2026-12-29T05:14:21Z WARNING [gemini] Gemini key GEMINI_API_KEY_4 failed (429 quota on GEMINI_API_KEY_4); trying the next key
+2026-12-29T05:14:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-29T05:15:31Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-29T05:15:31Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T05:17:51Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T05:17:51Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)
+2026-12-29T05:17:51Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 10s
+2026-12-29T05:18:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-29T05:18:30Z WARNING [gemini] Gemini key GEMINI_API_KEY_5 failed (429 quota on GEMINI_API_KEY_5); trying the next key
+2026-12-29T05:18:30Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 12s
+2026-12-29T05:18:42Z WARNING [gemini] Gemini key GEMINI_API_KEY failed (429 quota on GEMINI_API_KEY); trying the next key
+2026-12-29T05:18:42Z WARNING [gemini] Gemini failed (429 quota on GEMINI_API_KEY); switching to Groq
+2026-12-29T05:18:42Z WARNING [groq] Groq models no longer listed, skipped: llama-3.3-70b-versatile, qwen/qwen3-32b, meta-llama/llama-4-maverick-17b-128e-instruct, meta-llama/llama-4-scout-17b-16e-instruct, moonshotai/kimi-k2-instruct, llama-3.1-8b-instant
+2026-12-29T05:18:42Z INFO    [groq] Groq models in use: openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, qwen/qwen3.8-27b
+2026-12-29T05:18:45Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-29T05:18:45Z WARNING [gemini] Yoast fix pass 1: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)
+2026-12-29T05:18:49Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-29T05:18:49Z WARNING [gemini] Yoast fix pass 2: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)
+2026-12-29T05:19:13Z INFO    [groq] Groq openai/gpt-oss-120b answered
+2026-12-29T05:19:13Z WARNING [gemini] Yoast fix pass 3: still Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 6 uses)
+2026-12-29T05:19:13Z ERROR   [main] Own article for netlify failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 442, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 520, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 358, in unique_draft
+    draft = writer.generate(tool, angle, related, detector.previous_titles())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/gemini_writer.py", line 409, in generate
+    raise GeminiError(f"Article failed quality checks: {feedback}")
+src.gemini_writer.GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)
+2026-12-29T05:19:33Z INFO    [scheduler] Articles to create this run: 0
+2026-12-29T05:19:33Z INFO    [main] Nothing to do this run
