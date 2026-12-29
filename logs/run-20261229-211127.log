@@ -1,0 +1,54 @@
+2026-12-29T21:11:27Z INFO    [main] Run started (dry_run=False) log=run-20261229-211127.log
+2026-12-29T21:11:43Z INFO    [scanner] Discovered 234 relevant URLs
+2026-12-29T21:11:43Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2026-12-29T21:11:43Z INFO    [main] Today's main article is written first, platform articles follow (Gemini quota)
+2026-12-29T21:11:45Z INFO    [syndication] Cross-posted to bluesky: https://bsky.app/profile/denwix.bsky.social/post/3n5tkygwsya2j
+2026-12-29T21:11:45Z INFO    [scheduler] Articles to create this run: 1
+2026-12-29T21:11:46Z INFO    [main] === Redirect Checker | angle: troubleshooting guide for typical problems
+2026-12-29T21:13:21Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:13:21Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-29T21:16:04Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:16:04Z WARNING [main] Draft 'How to Fix Redirect Chains: Step-by-Step Guide' too similar to 'How to Compress with Gzip: A Step-by-Step Guide' (attempt 1)
+2026-12-29T21:16:07Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-29T21:17:32Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-29T21:17:32Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 3 uses); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 17% of words have 3+ syllables
+2026-12-29T21:17:34Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-29T21:19:40Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-29T21:19:40Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.45%, 6 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T21:20:20Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:20:20Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 6 uses)
+2026-12-29T21:20:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:20:44Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-29T21:20:52Z INFO    [screenshots] Tool area: input target (-)
+2026-12-29T21:20:53Z INFO    [screenshots] Saved tool-interface.png (122 KB)
+2026-12-29T21:20:54Z INFO    [screenshots] Saved tool-panel.png (70 KB)
+2026-12-29T21:20:54Z INFO    [screenshots] Saved page-guide.png (202 KB)
+2026-12-29T21:20:56Z INFO    [screenshots] Saved full-page.png (1236 KB)
+2026-12-29T21:20:57Z INFO    [cover] Cover image saved (63 KB)
+2026-12-29T21:21:05Z INFO    [checker] Check note: readability: Flesch Reading Ease 60 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-29T21:21:05Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-29T21:21:05Z INFO    [main] Platform articles waiting: 33, this run writes up to 1
+2026-12-29T21:21:05Z INFO    [main] === Own mataroa article for Redirect Checker | angle: step-by-step beginner tutorial
+2026-12-29T21:21:25Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:21:25Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 5 uses); readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T21:22:00Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:22:00Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-29T21:22:33Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:22:33Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 5 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-29T21:22:57Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:22:57Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-29T21:22:57Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-29T21:23:11Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:23:11Z WARNING [main] Draft 'How to Trace Redirect Chains Step by Step – Denwix' too similar to 'How to Fix Redirect Chains and Route Errors – Denwix' (attempt 1)
+2026-12-29T21:23:24Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:23:24Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 3 uses); readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables; a bit short: 989 words (target 1200-1800)
+2026-12-29T21:23:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:23:49Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 5 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T21:24:24Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:24:24Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 5 uses)
+2026-12-29T21:24:50Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T21:24:50Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-29T21:24:51Z INFO    [cover] Cover image saved (63 KB)
+2026-12-29T21:24:59Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-29T21:25:07Z INFO    [main] Own article on mataroa: https://denwix.mataroa.blog/blog/redirect-chain-checker-step-by-step-beginner-guide/
+2026-12-29T21:25:27Z INFO    [main] Run finished: 1/1 articles created
