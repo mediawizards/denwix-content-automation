@@ -1,0 +1,13 @@
+2026-12-29T14:08:24Z INFO    [main] Run started (dry_run=False) log=run-20261229-140824.log
+2026-12-29T14:08:40Z INFO    [scanner] Discovered 234 relevant URLs
+2026-12-29T14:08:40Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2026-12-29T14:08:41Z INFO    [main] Platform articles waiting: 44, this run writes up to 1
+2026-12-29T14:08:41Z INFO    [main] === Own zyvop article for Meta Description Length | angle: explain the underlying concept, then show how the tool applies it
+2026-12-29T14:12:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T14:12:27Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.4%, 6 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T14:15:37Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T14:15:41Z INFO    [cover] Cover image saved (72 KB)
+2026-12-29T14:16:05Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-29T14:16:14Z INFO    [main] Own article on zyvop: https://zyvop.com/mastering-meta-description-length-pixels-vs-characters-ux1sl
+2026-12-29T14:16:34Z INFO    [scheduler] Articles to create this run: 0
+2026-12-29T14:16:34Z INFO    [main] Nothing to do this run
