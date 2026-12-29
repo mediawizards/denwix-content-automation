@@ -1,0 +1,83 @@
+{
+  "title": "ASCII Art Generator Checklist: How to Get Crisp Results",
+  "subtitle": "A practical checklist to help you turn photos and text into clean character art with the right width, contrast, and export settings.",
+  "description": "Use this ASCII art generator checklist to turn pictures or words into clean text art. Pick the right width, tweak contrast, and export with ease.",
+  "tags": [
+    "ASCII Art",
+    "Text Art",
+    "Web Tools",
+    "Image Conversion"
+  ],
+  "tool": "ASCII Art Generator",
+  "tool_url": "https://denwix.com/ascii-art-generator/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "ASCII art generator",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "ASCII art generator",
+    "density": 1.03,
+    "uses": 13,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 70.10864532019708,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.421154116819142,
+    "fog": 8.148486980999298,
+    "smog": 8.870918962663312,
+    "ari": 6.852746657283603,
+    "wps": 11.83673469387755,
+    "spw": 1.4741379310344827,
+    "words": 1160,
+    "sentences": 98,
+    "poly_pct": 8.53448275862069,
+    "long": []
+  },
+  "generated_at": "2026-12-29T09:33:13+00:00",
+  "words": 1379,
+  "platform": "netlify",
+  "variant_of": "articles/ascii-art-generator/2026-12-28-ascii-art-generator-5-common-myths-and-how-it-works",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "ASCII Art Generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      },
+      {
+        "anchor": "ASCII Art Generator",
+        "url": "https://denwix.com/ascii-art-generator/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "ASCII Art Generator tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "ASCII Art Generator working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "ASCII Art Generator guide section on Denwix with the \"Watch the ASCII Art Generator in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "ASCII Art Generator on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
