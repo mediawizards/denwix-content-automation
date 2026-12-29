@@ -1,0 +1,87 @@
+{
+  "title": "Meta Description Length: 5 Common Myths Clarified",
+  "subtitle": "Clear up the confusion around snippet limits, pixel widths, and how to write descriptions that earn clicks.",
+  "description": "Get clear facts on meta description length, pixel limits, and mobile truncation so your snippets avoid cutoffs and earn more search clicks.",
+  "tags": [
+    "SEO",
+    "Meta Descriptions",
+    "Search Snippets",
+    "Content Writing"
+  ],
+  "tool": "Meta Description Length",
+  "tool_url": "https://denwix.com/blog/meta-description-length/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "meta description length",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "meta description length",
+    "density": 0.86,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 68.4096816568855,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.866739229334424,
+    "fog": 9.556280424002548,
+    "smog": 9.940381839280889,
+    "ari": 8.195961512215092,
+    "wps": 12.676470588235293,
+    "spw": 1.4841453982985306,
+    "words": 1293,
+    "sentences": 102,
+    "poly_pct": 11.214230471771074,
+    "long": []
+  },
+  "generated_at": "2026-12-29T13:35:38+00:00",
+  "words": 1480,
+  "platform": "wordpress",
+  "variant_of": "articles/blog-meta-description-length/2026-12-29-avoid-common-meta-description-length-mistakes-and-boost",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "guide to meta description length",
+        "url": "https://denwix.com/blog/meta-description-length/"
+      },
+      {
+        "anchor": "Title and Meta Description Length Checker",
+        "url": "https://denwix.com/title-description-length-checker/"
+      },
+      {
+        "anchor": "Meta Description Generator",
+        "url": "https://denwix.com/meta-description-writer/"
+      },
+      {
+        "anchor": "Denwix meta description length post",
+        "url": "https://denwix.com/blog/meta-description-length/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Meta Description Length on Denwix: the tool interface as it appears when the page opens"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Meta Description Length guide section on Denwix with the \"The Pixel Truth: Meta description length\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Meta Description Length on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
