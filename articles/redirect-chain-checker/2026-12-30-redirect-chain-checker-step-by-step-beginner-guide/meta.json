@@ -1,0 +1,83 @@
+{
+  "title": "Redirect Chain Checker: Step-by-Step Beginner Guide",
+  "subtitle": "Trace every hop between your old link and the final page to find loops and protect your site speed.",
+  "description": "Use this free redirect chain checker to trace every hop, spot redirect loops, and fix server rules that slow down your website.",
+  "tags": [
+    "SEO",
+    "Web Development",
+    "Site Speed",
+    "Redirects"
+  ],
+  "tool": "Redirect Checker",
+  "tool_url": "https://denwix.com/redirect-chain-checker/",
+  "angle": "step-by-step beginner tutorial",
+  "focus_keyword": "redirect chain checker",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "redirect chain checker",
+    "density": 0.87,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 69.40869348473312,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.611212549826412,
+    "fog": 8.843912523120443,
+    "smog": 9.40998124635144,
+    "ari": 7.0755117160067655,
+    "wps": 12.208791208791208,
+    "spw": 1.477947794779478,
+    "words": 1111,
+    "sentences": 91,
+    "poly_pct": 9.900990099009901,
+    "long": []
+  },
+  "generated_at": "2026-12-29T21:24:51+00:00",
+  "words": 1352,
+  "platform": "mataroa",
+  "variant_of": "articles/redirect-chain-checker/2026-12-30-how-to-fix-redirect-chains-and-route-errors-denwix",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Redirect Checker",
+        "url": "https://denwix.com/redirect-chain-checker/"
+      },
+      {
+        "anchor": "Redirect Checker",
+        "url": "https://denwix.com/redirect-chain-checker/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Redirect Checker tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Redirect Checker working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Redirect Checker guide section on Denwix with the \"How the Redirect Chain Checker Works, Step by Step\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Redirect Checker on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
