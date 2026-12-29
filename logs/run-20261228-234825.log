@@ -1,0 +1,47 @@
+2026-12-28T23:48:25Z INFO    [main] Run started (dry_run=False) log=run-20261228-234825.log
+2026-12-28T23:48:41Z INFO    [scanner] Discovered 233 relevant URLs
+2026-12-28T23:48:41Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 55 site articles
+2026-12-28T23:48:41Z INFO    [main] Platform articles waiting: 79, this run writes up to 1
+2026-12-28T23:48:42Z INFO    [main] === Own netlify article for Meta Description Length | angle: step-by-step beginner tutorial
+2026-12-28T23:49:13Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-28T23:49:13Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-28T23:49:13Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-28T23:49:25Z WARNING [gemini] Gemini key GEMINI_API_KEY_2 failed (429 quota on GEMINI_API_KEY_2); trying the next key
+2026-12-28T23:49:25Z WARNING [gemini] Gemini gemini-3.8-flash transient error 429 (ClientError); retry 1/5 in 11s
+2026-12-28T23:51:03Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2026-12-28T23:51:03Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings
+2026-12-28T23:51:09Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-28T23:51:23Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-28T23:51:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-28T23:52:37Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-28T23:53:59Z WARNING [gemini] Gemini key GEMINI_API_KEY_3 failed (429 quota on GEMINI_API_KEY_3); trying the next key
+2026-12-28T23:54:13Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-28T23:54:58Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-28T23:55:39Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-28T23:58:28Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2026-12-28T23:58:28Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-28T23:58:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-28T23:58:44Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-28T23:58:45Z WARNING [main] Draft 'How to Write a Meta Description: A Beginner Tutorial' too similar to 'the Denwix page (12 words copied in a row)' (attempt 1)
+2026-12-28T23:59:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-28T23:59:17Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-28T23:59:39Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-28T23:59:39Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 6 uses); readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T00:00:04Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T00:00:04Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph
+2026-12-29T00:00:55Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T00:00:55Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-29T00:00:55Z WARNING [main] Draft 'How to Write a Meta Description: A Beginner Guide' too similar to 'How to Use a Text Diff Tool for Easy Draft Comparison – Beginner Guide' (attempt 2)
+2026-12-29T00:00:55Z ERROR   [main] Own article for netlify failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 442, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 520, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 364, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-29T00:01:15Z INFO    [scheduler] Articles to create this run: 0
+2026-12-29T00:01:15Z INFO    [main] Nothing to do this run

@@ -14258,8 +14258,8 @@
         "netlify": {
           "status": "failed",
           "reason": "RuntimeError: could not produce a non-duplicate article",
-          "tries": 1,
-          "at": "2026-12-28T21:15:50+00:00"
+          "tries": 2,
+          "at": "2026-12-29T00:00:55+00:00"
         }
       }
     }
