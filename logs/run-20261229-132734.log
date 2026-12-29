@@ -1,0 +1,31 @@
+2026-12-29T13:27:34Z INFO    [main] Run started (dry_run=False) log=run-20261229-132734.log
+2026-12-29T13:27:52Z INFO    [scanner] Discovered 234 relevant URLs
+2026-12-29T13:27:53Z INFO    [scanner] Scan done: 1 pages fetched, 178 tools, 56 site articles
+2026-12-29T13:27:53Z INFO    [main] Self-repair: retrying publish of 'Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code' (attempt 1)
+2026-12-29T13:27:54Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-29T13:27:55Z INFO    [checker] Check note: no screenshots in the article
+2026-12-29T13:27:55Z INFO    [checker] Check note: title is 65 characters (Yoast prefers 60 or fewer)
+2026-12-29T13:27:55Z INFO    [checker] Pre-publish check PASSED (0 errors, 2 warnings)
+2026-12-29T13:27:55Z INFO    [main] Platform articles waiting: 59, this run writes up to 1
+2026-12-29T13:27:56Z INFO    [main] === Own wordpress article for Meta Description Length | angle: frequently misunderstood points, clarified
+2026-12-29T13:30:12Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T13:30:13Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.39%, 6 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T13:33:34Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T13:33:34Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.49%, 7 uses)
+2026-12-29T13:35:11Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T13:35:11Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 17% of words have 3+ syllables
+2026-12-29T13:35:33Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T13:35:38Z INFO    [cover] Cover image saved (71 KB)
+2026-12-29T13:35:46Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-29T13:35:54Z INFO    [main] Own article on wordpress: https://mediawizards8.wordpress.com/2026/12/29/meta-description-length-5-common-myths-clarified/
+2026-12-29T13:36:14Z INFO    [scheduler] Articles to create this run: 0
+2026-12-29T13:36:14Z INFO    [main] Nothing to do this run

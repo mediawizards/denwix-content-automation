@@ -9095,7 +9095,7 @@
       "tool_name": "Code Beautifier",
       "angle": "step-by-step beginner tutorial",
       "created_at": "2026-12-21T22:07:29+00:00",
-      "status": "check_failed",
+      "status": "published",
       "dry_run": false,
       "title": "Step‑by‑Step Code Beautifier Tutorial for Clean Java, C, C++ Code",
       "path": "articles/code-beautifier/2026-12-22-stepbystep-code-beautifier-tutorial-for-clean-java-c-c-code",
@@ -9175,20 +9175,24 @@
         "beginner tutorial"
       ],
       "destinations": {
-        "devto": {
-          "status": "check_failed",
-          "url": null,
-          "id": null,
-          "reason": "pre-publish check failed: placeholder or leftover marker: '}}'",
-          "publish_status": null,
+        "blog": {
+          "status": "published",
+          "url": "https://mediawizards.github.io/denwix-content-automation/posts/stepbystep-code-beautifier-tutorial-for-clean-java-c-c-code/",
+          "id": "stepbystep-code-beautifier-tutorial-for-clean-java-c-c-code",
+          "reason": null,
+          "publish_status": "public",
           "images": false,
-          "check_ok": false
+          "check_ok": true
         }
       },
-      "urls": {},
-      "publish_reason": "devto: pre-publish check failed: placeholder or leftover marker: '}}'",
-      "retries": 3,
-      "retry_at": "2026-12-27T11:43:30+00:00"
+      "urls": {
+        "blog": "https://mediawizards.github.io/denwix-content-automation/posts/stepbystep-code-beautifier-tutorial-for-clean-java-c-c-code/"
+      },
+      "publish_reason": null,
+      "retries": 1,
+      "retry_at": "2026-12-29T13:27:53+00:00",
+      "published_at": "2026-12-29T13:27:55+00:00",
+      "syndication": {}
     },
     {
       "id": "95a23a348ee2",
@@ -14263,6 +14267,15 @@
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)",
           "tries": 3,
           "at": "2026-12-29T05:19:13+00:00"
+        },
+        "wordpress": {
+          "status": "published",
+          "url": "https://mediawizards8.wordpress.com/2026/12/29/meta-description-length-5-common-myths-clarified/",
+          "id": "56",
+          "reason": null,
+          "path": "articles/blog-meta-description-length/2026-12-29-meta-description-length-5-common-myths-clarified",
+          "tries": 1,
+          "at": "2026-12-29T13:35:54+00:00"
         }
       }
     },
@@ -14364,6 +14377,106 @@
       },
       "urls": {
         "netlify": "https://denwix-tools-blog.netlify.app/ascii-art-generator-checklist-how-to-get-crisp-results/"
+      }
+    },
+    {
+      "id": "5abf8c8635f1",
+      "tool_url": "https://denwix.com/blog/meta-description-length/",
+      "tool_name": "Meta Description Length",
+      "angle": "frequently misunderstood points, clarified",
+      "created_at": "2026-12-29T13:35:47+00:00",
+      "published_at": "2026-12-29T13:35:47+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Meta Description Length: 5 Common Myths Clarified",
+      "path": "articles/blog-meta-description-length/2026-12-29-meta-description-length-5-common-myths-clarified",
+      "words": 1480,
+      "screenshots": 3,
+      "tags": [
+        "SEO",
+        "Meta Descriptions",
+        "Search Snippets",
+        "Content Writing"
+      ],
+      "minhash": [
+        13568099753314996,
+        3266339270172313,
+        20898955641843573,
+        36005227939290840,
+        8652462553903887,
+        30444271208630137,
+        987043051455732,
+        2832887581435376,
+        33312264137294493,
+        77004863523367876,
+        8901592427506373,
+        882628457540375,
+        3478159549613403,
+        18307900735979268,
+        13623345445258136,
+        10315348074604980,
+        15216038500267572,
+        7942121859449976,
+        19357973807015788,
+        21410031811462966,
+        4466162821823165,
+        3101851455735820,
+        3047167066861993,
+        7069861691707781,
+        3393986288279583,
+        4956276413215034,
+        5724007619369987,
+        13162273727538246,
+        11316133721203022,
+        9924281516324646,
+        1992983784919341,
+        1419288460600707,
+        3784527386479258,
+        4195766029350203,
+        9303141335547321,
+        36470797717354642,
+        15251824387360318,
+        739437328667442,
+        5241364189270248,
+        30854996834548680,
+        24063054482606850,
+        22609926832437425,
+        43044310030818029,
+        940674673820382,
+        2283850096177896,
+        15291881628267312,
+        3274420858994494,
+        6041301619676450,
+        54174060376480177,
+        10235853003040978,
+        2361513033722842,
+        42684383373759576,
+        33163681743167649,
+        11740862485362926,
+        11928636298572561,
+        794914830236426,
+        3936481530507130,
+        8890589218782951,
+        3433023453840112,
+        1737419597296954,
+        54031517319024051,
+        10316044196748061,
+        5243541334312203,
+        357095627430455
+      ],
+      "variant_of": "260d5d402187",
+      "platform": "wordpress",
+      "destinations": {
+        "wordpress": {
+          "status": "published",
+          "url": "https://mediawizards8.wordpress.com/2026/12/29/meta-description-length-5-common-myths-clarified/",
+          "id": "56",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "wordpress": "https://mediawizards8.wordpress.com/2026/12/29/meta-description-length-5-common-myths-clarified/"
       }
     }
   ],

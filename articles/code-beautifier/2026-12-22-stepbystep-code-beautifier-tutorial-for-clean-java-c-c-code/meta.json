@@ -86,10 +86,8 @@
     }
   ],
   "prepublish_check": {
-    "ok": false,
-    "errors": [
-      "placeholder or leftover marker: '}}'"
-    ],
+    "ok": true,
+    "errors": [],
     "warnings": [
       "no screenshots in the article",
       "title is 65 characters (Yoast prefers 60 or fewer)"
