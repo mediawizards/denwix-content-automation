@@ -1,0 +1,20 @@
+2026-12-29T09:24:03Z INFO    [main] Run started (dry_run=False) log=run-20261229-092403.log
+2026-12-29T09:24:26Z INFO    [scanner] No sitemap URLs found; falling back to homepage links
+2026-12-29T09:24:28Z INFO    [scanner] Discovered 13 relevant URLs
+2026-12-29T09:24:28Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 55 site articles
+2026-12-29T09:24:28Z INFO    [main] Platform articles waiting: 69, this run writes up to 1
+2026-12-29T09:24:29Z INFO    [main] === Own netlify article for ASCII Art Generator | angle: quick checklist for getting good results
+2026-12-29T09:27:18Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T09:27:18Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-29T09:28:43Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T09:28:43Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.35%, 4 uses)
+2026-12-29T09:28:57Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-29T09:29:10Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-29T09:32:35Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-29T09:32:35Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-29T09:33:12Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T09:33:13Z INFO    [cover] Cover image saved (55 KB)
+2026-12-29T09:33:21Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-29T09:33:28Z INFO    [main] Own article on netlify: https://denwix-tools-blog.netlify.app/ascii-art-generator-checklist-how-to-get-crisp-results/
+2026-12-29T09:33:48Z INFO    [scheduler] Articles to create this run: 0
+2026-12-29T09:33:48Z INFO    [main] Nothing to do this run
