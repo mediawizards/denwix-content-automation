@@ -1,0 +1,81 @@
+2026-12-29T17:11:49Z INFO    [main] Run started (dry_run=False) log=run-20261229-171149.log
+2026-12-29T17:12:05Z INFO    [scanner] Discovered 234 relevant URLs
+2026-12-29T17:12:05Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2026-12-29T17:12:05Z INFO    [main] Self-repair: retrying publish of 'Schema Markup Use Cases for Web Developers' (attempt 1)
+2026-12-29T17:12:05Z WARNING [main] git commit failed: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   data/tools.json
+
+Untracked files:
+  (use "git add <file>..." 
+2026-12-29T17:12:11Z INFO    [checker] Check note: no screenshots in the article
+2026-12-29T17:12:11Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-29T17:12:11Z INFO    [main] Platform articles waiting: 31, this run writes up to 1
+2026-12-29T17:12:12Z INFO    [main] === Own mataroa article for Meta Description Length | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2026-12-29T17:17:07Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-29T17:17:07Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 4 uses); readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-29T17:17:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-29T17:17:30Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-29T17:17:53Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-29T17:18:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-29T17:20:08Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-29T17:20:09Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-29T17:20:23Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-29T17:20:51Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-29T17:21:37Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-29T17:27:03Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 5)
+2026-12-29T17:27:03Z WARNING [main] Draft 'Meta Description Length for Small Business Websites' too similar to '301 vs 302 Redirects for Small Business Websites' (attempt 1)
+2026-12-29T17:27:04Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-29T17:27:27Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-29T17:27:50Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-29T17:28:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-29T17:29:57Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-29T17:29:58Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-29T17:30:14Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-29T17:30:38Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-29T17:31:27Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-29T17:32:50Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2026-12-29T17:32:50Z WARNING [gemini] Gemini gemini-3.5-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-29T17:33:48Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 2)
+2026-12-29T17:33:48Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-29T17:33:51Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2026-12-29T17:34:02Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-29T17:34:23Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-29T17:37:08Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2026-12-29T17:37:08Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 6 uses)
+2026-12-29T17:37:08Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-29T17:37:39Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-29T17:38:01Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-29T17:38:45Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-29T17:40:10Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-29T17:40:13Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-29T17:40:26Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 20s
+2026-12-29T17:42:45Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 3)
+2026-12-29T17:42:45Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 17% of words have 3+ syllables
+2026-12-29T17:42:50Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2026-12-29T17:43:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-29T17:43:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2026-12-29T17:45:58Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2026-12-29T17:45:58Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-29T17:45:58Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 17% of words have 3+ syllables
+2026-12-29T17:46:01Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-29T17:46:17Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2026-12-29T17:48:02Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-29T17:48:02Z WARNING [main] Draft 'Meta Description Length: Practical Guide for Store Owners' too similar to '2026-12-29-meta-description-length-5-common-myths-clarified (a long passage repeated word for word)' (attempt 2)
+2026-12-29T17:48:02Z ERROR   [main] Own article for mataroa failed
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 442, in cross_post_recent
+    new = publish_variant(settings, entry, meta, platform, tools_db, links, detector, writer, history,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 520, in publish_variant
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 364, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2026-12-29T17:48:22Z INFO    [scheduler] Articles to create this run: 0
+2026-12-29T17:48:22Z INFO    [main] Nothing to do this run

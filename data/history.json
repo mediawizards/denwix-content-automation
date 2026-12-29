@@ -13596,7 +13596,7 @@
       "tool_name": "What Is Schema Markup? Structured Data Guide",
       "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
       "created_at": "2026-12-27T05:12:33+00:00",
-      "status": "publish_unavailable",
+      "status": "published",
       "dry_run": false,
       "title": "Schema Markup Use Cases for Web Developers",
       "path": "articles/blog-what-is-schema-markup/2026-12-27-schema-markup-use-cases-for-web-developers",
@@ -13675,18 +13675,20 @@
         "seo"
       ],
       "destinations": {
-        "devto": {
-          "status": "unavailable",
-          "url": null,
-          "id": null,
-          "reason": "dev.to rejected DEVTO_API_KEY (HTTP 401)",
-          "publish_status": null,
+        "blog": {
+          "status": "published",
+          "url": "https://mediawizards.github.io/denwix-content-automation/posts/schema-markup-use-cases-for-web-developers/",
+          "id": "schema-markup-use-cases-for-web-developers",
+          "reason": null,
+          "publish_status": "public",
           "images": false,
           "check_ok": true
         }
       },
-      "urls": {},
-      "publish_reason": "devto: dev.to rejected DEVTO_API_KEY (HTTP 401)",
+      "urls": {
+        "blog": "https://mediawizards.github.io/denwix-content-automation/posts/schema-markup-use-cases-for-web-developers/"
+      },
+      "publish_reason": null,
       "syndication": {
         "bluesky": {
           "status": "published",
@@ -13698,8 +13700,9 @@
           "style": 4
         }
       },
-      "retries": 3,
-      "retry_at": "2026-12-27T14:09:05+00:00"
+      "retries": 1,
+      "retry_at": "2026-12-29T17:12:05+00:00",
+      "published_at": "2026-12-29T17:12:11+00:00"
     },
     {
       "id": "396d67c1759f",
@@ -14285,6 +14288,12 @@
           "path": "articles/blog-meta-description-length/2026-12-29-mastering-meta-description-length-pixels-vs-characters",
           "tries": 1,
           "at": "2026-12-29T14:16:14+00:00"
+        },
+        "mataroa": {
+          "status": "failed",
+          "reason": "RuntimeError: could not produce a non-duplicate article",
+          "tries": 1,
+          "at": "2026-12-29T17:48:02+00:00"
         }
       }
     },
