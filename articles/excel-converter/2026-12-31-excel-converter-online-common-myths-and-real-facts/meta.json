@@ -1,0 +1,86 @@
+{
+  "title": "Excel Converter Online: Common Myths and Real Facts",
+  "subtitle": "Discover how in-browser conversion protects your data and handles complex spreadsheet formats.",
+  "description": "Use an excel converter online without sending private files to remote servers. Learn how browser conversion handles your sheets safely.",
+  "tags": [
+    "Excel Converter",
+    "Spreadsheets",
+    "JSON Conversion",
+    "Data Privacy"
+  ],
+  "tool": "Excel Converter Online",
+  "tool_url": "https://denwix.com/excel-converter/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "excel converter online",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "excel converter online",
+    "density": 0.57,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 70.69021507543476,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.387134055050101,
+    "fog": 7.2175285039732815,
+    "smog": 7.9889121714841265,
+    "ari": 7.020072555568351,
+    "wps": 12.026315789473685,
+    "spw": 1.4649890590809629,
+    "words": 914,
+    "sentences": 76,
+    "poly_pct": 6.017505470459518,
+    "long": []
+  },
+  "generated_at": "2026-12-30T20:45:08+00:00",
+  "words": 1127,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Case Converter",
+        "url": "https://denwix.com/case-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Excel Converter Online tool interface on Denwix with main tool area and the upload area highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Excel Converter Online working area on Denwix with the upload area highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Excel Converter Online guide section on Denwix with the \"Using the Excel Converter: A Short Video Guide\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Excel Converter Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
