@@ -1073,48 +1073,268 @@
       ],
       "story": "https://www.socialbookmarkingwebsite.com/story/schema-markup-generator-free-json-ld-tool-for-freelancers",
       "at": "2026-12-29T11:37:32+00:00"
+    },
+    {
+      "site": "sbookmarking.com",
+      "url": "https://denwix.com/decibel-meter/",
+      "title": "Decibel Meter Mistake: Avoid Inaccurate Noise Readings",
+      "description": "The decibel meter on this page lets anyone who needs a quick, on-the-fly check of ambient sound get a live reading from their microphone. It works entirely in the browser, showing current, average and peak levels without uploading data or creating an account. This helps avoid the common error of relying on smartphone apps that require permissions or external hardware, giving a straightforward view of noise intensity in real time.",
+      "tags": [
+        "decibel meter",
+        "sound level",
+        "noise measurement",
+        "browser tool"
+      ],
+      "story": "https://www.sbookmarking.com/story/decibel-meter-mistake-avoid-inaccurate-noise-readings",
+      "at": "2026-12-30T11:12:41+00:00"
+    },
+    {
+      "site": "realbookmarking.com",
+      "url": "https://denwix.com/highlight/",
+      "title": "Syntax Highlighter for quick code coloring in daily workflow",
+      "description": "A syntax highlighter helps developers and writers quickly colour code listings for better readability. It supports 12 languages, adds optional line-number gutters, and outputs ready-to-paste HTML or word-processor blocks, all without uploading files. Ideal for embedding styled code into documentation or blogs.",
+      "tags": [
+        "syntax highlighter",
+        "code coloring",
+        "HTML output",
+        "line numbers"
+      ],
+      "story": "https://www.realbookmarking.com/story/syntax-highlighter-for-quick-code-coloring-in-daily-workflow",
+      "at": "2026-12-30T11:12:46+00:00"
+    },
+    {
+      "site": "letsdobookmark.com",
+      "url": "https://denwix.com/string-escape-unescape/",
+      "title": "String Escape tool for mobile and shared computers: Denwix",
+      "description": "The string escape utility helps developers and casual coders who work on phones or shared computers quickly convert text for safe use in HTML, XML, JavaScript, and other languages. It runs entirely in the browser, so no sign-up or file uploads are required. One concrete feature is the ability to escape and unescape URLs alongside code snippets, making it handy for on-the-go debugging and posting.",
+      "tags": [
+        "string escape",
+        "escape",
+        "encoding",
+        "developer"
+      ],
+      "story": "https://www.letsdobookmark.com/story/string-escape-tool-for-mobile-and-shared-computers-denwix",
+      "at": "2026-12-30T11:12:52+00:00"
+    },
+    {
+      "site": "freewebmarks.com",
+      "url": "https://denwix.com/blog/qr-code-with-logo/",
+      "title": "QR Code with Logo guide: colors, size and transparent PNG",
+      "description": "The QR code with logo tool helps designers and marketers create scannable codes that incorporate brand logos without losing readability. It lets you choose scan-safe colors, add a transparent background, and export PNG or SVG files. A key tip is to keep the logo under 20% of the code width for reliable scanning.",
+      "tags": [
+        "qr code with logo",
+        "qr code",
+        "logo design",
+        "transparent png"
+      ],
+      "story": "https://www.freewebmarks.com/story/qr-code-with-logo-guide-colors-size-and-transparent-png",
+      "at": "2026-12-30T11:13:00+00:00"
+    },
+    {
+      "site": "socialbookmarkingwebsite.com",
+      "url": "https://denwix.com/line-graph-maker/",
+      "title": "Line Graph Maker: Quick Browser-Based Charts for Designers",
+      "description": "The line graph maker helps designers who need to create clear visual data for client hand-offs. It runs directly in the browser, letting you paste labels and values, choose line, curve, area or scatter styles, and export the result as PNG or SVG. No file uploads are required, so you can generate a polished chart and deliver it instantly.",
+      "tags": [
+        "line graph maker",
+        "chart tool",
+        "online graph",
+        "data visualization"
+      ],
+      "story": "https://www.socialbookmarkingwebsite.com/story/line-graph-maker-quick-browser-based-charts-for-designers",
+      "at": "2026-12-30T11:13:05+00:00"
+    },
+    {
+      "site": "sbookmarking.com",
+      "url": "https://denwix.com/moodboard-maker/",
+      "title": "Moodboard Maker: Free Online Collage Tool for Marketers",
+      "description": "The moodboard maker lets content writers and marketers quickly assemble visual collages directly in the browser. You can drop images onto a chosen grid, masonry layout, or free-form canvas, then export the entire board as a single image file. No uploads are required, and the tool supports three layout options, making it easy to create polished moodboards for campaigns, presentations, or creative brainstorming sessions.",
+      "tags": [
+        "moodboard maker",
+        "visual collage",
+        "online design",
+        "creative planning"
+      ],
+      "story": "https://www.sbookmarking.com/story/moodboard-maker-free-online-collage-tool-for-marketers",
+      "at": "2026-12-30T11:14:13+00:00"
+    },
+    {
+      "site": "realbookmarking.com",
+      "url": "https://denwix.com/javascript-validator/",
+      "title": "Javascript Validator: Free tool for finding script syntax errors",
+      "description": "The javascript validator helps students and teachers quickly locate syntax problems in their code. It scans any JavaScript file and reports the exact line and column of issues such as unbalanced brackets, stray commas, or unfinished strings. It works without executing the code and supports the latest ES2024 syntax, making it a reliable aid for learning and debugging scripts.",
+      "tags": [
+        "javascript validator",
+        "code debugging",
+        "syntax checker",
+        "ES2024"
+      ],
+      "story": "https://www.realbookmarking.com/story/javascript-validator-free-tool-for-finding-script-syntax-errors",
+      "at": "2026-12-30T11:14:18+00:00"
+    },
+    {
+      "site": "letsdobookmark.com",
+      "url": "https://denwix.com/px-to-rem-converter/",
+      "title": "PX to REM Converter: Quick tool for designers delegating CSS work",
+      "description": "The PX to rem converter helps designers who hand off projects to developers by instantly translating pixel values into rem, em, pt, percent, vw or vh. It works with a custom root size and can process an entire stylesheet in one step, eliminating manual calculations and keeping typographic scales consistent. No sign-up or file uploads are required, making it ready for immediate use.",
+      "tags": [
+        "px to rem converter",
+        "css conversion",
+        "responsive design",
+        "unit calculator"
+      ],
+      "story": "https://www.letsdobookmark.com/story/px-to-rem-converter-quick-tool-for-designers-delegating-css-work",
+      "at": "2026-12-30T11:14:23+00:00"
+    },
+    {
+      "site": "freewebmarks.com",
+      "url": "https://denwix.com/blog/title-tag-seo/",
+      "title": "Title Tag SEO guide for small business owners: Best practices and examples",
+      "description": "Title tag SEO is essential for small businesses looking to improve search visibility. This guide helps owners identify missing title words, adjust H1 alignment, and ensure pixel width compliance. It includes a step-by-step method to locate the title tag, list each word, and remove unnecessary small words and brand names, providing clear, actionable advice.",
+      "tags": [
+        "title tag seo",
+        "SEO tips",
+        "title optimization",
+        "search ranking"
+      ],
+      "story": "https://www.freewebmarks.com/story/title-tag-seo-guide-for-small-business-owners-best-practices-and-examples",
+      "at": "2026-12-30T11:14:31+00:00"
+    },
+    {
+      "site": "socialbookmarkingwebsite.com",
+      "url": "https://denwix.com/ascii-art-generator/",
+      "title": "ASCII Art Generator for Freelancers: Convert Images & Text Quickly",
+      "description": "Freelancers can use this ascii art generator to transform client images or text into customizable ASCII art. The web app lets you select character sets and output width, then copy the result, download it as PNG or view it as TXT. It supports multiple export formats including SVG and GIF, making it easy to deliver stylized assets for various projects.",
+      "tags": [
+        "ascii art generator",
+        "ASCII conversion",
+        "image to text",
+        "online tool"
+      ],
+      "story": "https://www.socialbookmarkingwebsite.com/story/ascii-art-generator-for-freelancers-convert-images-text-quickly",
+      "at": "2026-12-30T11:14:36+00:00"
+    },
+    {
+      "site": "sbookmarking.com",
+      "url": "https://denwix.com/svg-editor/",
+      "title": "SVG Editor: Avoid messy code with a clean browser tool",
+      "description": "Designers and developers who need to tweak vector graphics quickly can use this free SVG editor in their browser. It lets you paste or draw shapes, move and resize them, then copy or download tidy SVG markup without any file uploads. The interface provides step-by-step editing and ensures the output is clean and ready for production.",
+      "tags": [
+        "svg editor",
+        "vector graphics",
+        "online SVG",
+        "browser tool"
+      ],
+      "story": "https://www.sbookmarking.com/story/svg-editor-avoid-messy-code-with-a-clean-browser-tool",
+      "at": "2026-12-30T11:15:45+00:00"
+    },
+    {
+      "site": "realbookmarking.com",
+      "url": "https://denwix.com/html-formatter/",
+      "title": "HTML Formatter: Quickly clean and compress markup in your workflow",
+      "description": "The HTML formatter helps developers and content editors tidy up their code as part of a daily routine. It can beautify poorly indented files, minify them for faster loading, and flag line-by-line issues. One concrete feature is its ability to close implied tags automatically, ensuring valid markup without manual edits.",
+      "tags": [
+        "html formatter",
+        "beautify",
+        "minify",
+        "markup"
+      ],
+      "story": "https://www.realbookmarking.com/story/html-formatter-quickly-clean-and-compress-markup-in-your-workflow",
+      "at": "2026-12-30T11:15:50+00:00"
+    },
+    {
+      "site": "letsdobookmark.com",
+      "url": "https://denwix.com/random-number-generator/",
+      "title": "Random Number Generator for Daily Data Tasks: Secure and Repeat-Free",
+      "description": "The random number generator helps developers, analysts, and hobbyists who need quick, reliable numbers for scripts, testing, or simulations. It produces whole numbers, decimals, primes, bytes, and strings from a secure source, and can avoid repeats when required. A step-by-step guide shows how to set parameters and retrieve results instantly, making it a handy part of routine workflows.",
+      "tags": [
+        "random number generator",
+        "random numbers",
+        "secure RNG",
+        "no repeats"
+      ],
+      "story": "https://www.letsdobookmark.com/story/random-number-generator-for-daily-data-tasks-secure-and-repeat-free",
+      "at": "2026-12-30T11:15:55+00:00"
+    },
+    {
+      "site": "freewebmarks.com",
+      "url": "https://denwix.com/blog/image-converter-benchmark/",
+      "title": "PNG to WEBP Converter comparison: Denwix vs 9 other tools",
+      "description": "If you need a PNG to WEBP converter that works in the browser, Denwix lets you drop up to 100 images at once, convert them without uploading to a server, and download the results as a ZIP file. It also supports lossless WebP, AVIF, and HEIC conversions, all without sign-up. Ideal for designers and developers looking for fast, offline batch processing.",
+      "tags": [
+        "png to webp converter",
+        "image conversion",
+        "batch converter",
+        "online tool"
+      ],
+      "story": "https://www.freewebmarks.com/story/png-to-webp-converter-comparison-denwix-vs-9-other-tools",
+      "at": "2026-12-30T11:16:04+00:00"
+    },
+    {
+      "site": "socialbookmarkingwebsite.com",
+      "url": "https://denwix.com/javascript-obfuscator/",
+      "title": "Javascript Obfuscator: automate renaming and encoding versus manual effort",
+      "description": "The javascript obfuscator on Denwix helps developers who would otherwise rename variables and hide strings by hand. It automatically applies four transforms, moves strings into a lookup array, and compacts the module without uploading any code or executing it. This free tool lets you protect source quickly and safely.",
+      "tags": [
+        "javascript obfuscator",
+        "code protection",
+        "variable renaming",
+        "online obfuscation"
+      ],
+      "story": "https://www.socialbookmarkingwebsite.com/story/javascript-obfuscator-automate-renaming-and-encoding-versus-manual-effort",
+      "at": "2026-12-30T11:16:09+00:00"
     }
   ],
   "sites": {
     "bookmarkingfree.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "mbookmarking.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "fastbookmarkings.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "newsocialbookmarkingsite.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "starbookmarking.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "ubookmarking.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "ybookmarking.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "freebookmarkingsite.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "free-socialbookmarking.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     },
     "social-bookmarkingsites.com": {
       "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n"
+      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
+      "alerted": "2026-12-30T11:10:34+00:00"
     }
   }
 }
