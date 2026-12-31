@@ -7150,9 +7150,9 @@
       "last_scanned": "2026-12-26T05:13:17+00:00",
       "in_sitemap": true,
       "last_http_status": 200,
-      "publication_status": "not_published",
-      "last_article_date": null,
-      "article_count": 0
+      "publication_status": "published",
+      "last_article_date": "2026-12-31T21:00:39+00:00",
+      "article_count": 1
     },
     "https://denwix.com/timesheet-calculator/": {
       "name": "Timesheet Calculator",
@@ -10872,5 +10872,5 @@
     }
   },
   "other_pages": {},
-  "last_scan": "2026-12-31T17:09:03+00:00"
+  "last_scan": "2026-12-31T21:00:35+00:00"
 }
