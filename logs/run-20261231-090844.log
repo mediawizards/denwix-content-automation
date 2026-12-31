@@ -1,0 +1,23 @@
+2026-12-31T09:08:44Z INFO    [main] Run started (dry_run=False) log=run-20261231-090844.log
+2026-12-31T09:09:06Z INFO    [scanner] No sitemap URLs found; falling back to homepage links
+2026-12-31T09:09:08Z INFO    [scanner] Discovered 13 relevant URLs
+2026-12-31T09:09:08Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2026-12-31T09:09:08Z INFO    [main] Platform articles waiting: 23, this run writes up to 1
+2026-12-31T09:09:09Z INFO    [main] === Own tumblr article for Excel Converter Online | angle: explain the underlying concept, then show how the tool applies it
+2026-12-31T09:09:19Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-31T09:09:33Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-31T09:12:38Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2026-12-31T09:12:38Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-31T09:15:09Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T09:15:09Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.49%, 6 uses)
+2026-12-31T09:15:58Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T09:15:58Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 46 (Hard), needs 60+; 15% of words have 3+ syllables
+2026-12-31T09:16:20Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T09:16:20Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2026-12-31T09:16:41Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T09:16:44Z INFO    [cover] Cover image saved (58 KB)
+2026-12-31T09:16:52Z INFO    [checker] Check note: title is 61 characters (Yoast prefers 60 or fewer)
+2026-12-31T09:16:52Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2026-12-31T09:16:59Z INFO    [main] Own article on tumblr: https://denwix.tumblr.com/post/837506682156400640
+2026-12-31T09:17:19Z INFO    [scheduler] Articles to create this run: 0
+2026-12-31T09:17:19Z INFO    [main] Nothing to do this run

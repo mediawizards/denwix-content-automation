@@ -14268,7 +14268,7 @@
         "netlify": {
           "status": "failed",
           "reason": "GeminiError: Article failed quality checks: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.21%, 3 uses)",
-          "tries": 3,
+          "tries": 0,
           "at": "2026-12-29T05:19:13+00:00"
         },
         "wordpress": {
@@ -15036,6 +15036,15 @@
           "path": "articles/excel-converter/2026-12-31-troubleshooting-excel-converter-online-issues",
           "tries": 2,
           "at": "2026-12-31T05:23:33+00:00"
+        },
+        "tumblr": {
+          "status": "published",
+          "url": "https://denwix.tumblr.com/post/837506682156400640",
+          "id": "837506682156400640",
+          "reason": null,
+          "path": "articles/excel-converter/2026-12-31-excel-converter-online-how-to-transform-spreadsheets-to-data",
+          "tries": 1,
+          "at": "2026-12-31T09:16:59+00:00"
         }
       }
     },
@@ -15137,6 +15146,107 @@
       },
       "urls": {
         "telegraph": "https://telegra.ph/Troubleshooting-Excel-Converter-Online-Issues-12-31"
+      }
+    },
+    {
+      "id": "0a210548cff8",
+      "tool_url": "https://denwix.com/excel-converter/",
+      "tool_name": "Excel Converter Online",
+      "angle": "explain the underlying concept, then show how the tool applies it",
+      "created_at": "2026-12-31T09:16:52+00:00",
+      "published_at": "2026-12-31T09:16:52+00:00",
+      "status": "published",
+      "dry_run": false,
+      "title": "Excel Converter Online: How to Transform Spreadsheets to Data",
+      "path": "articles/excel-converter/2026-12-31-excel-converter-online-how-to-transform-spreadsheets-to-data",
+      "words": 1266,
+      "screenshots": 4,
+      "tags": [
+        "excel converter",
+        "json",
+        "csv",
+        "spreadsheets",
+        "data conversion"
+      ],
+      "minhash": [
+        30342283670118931,
+        47404201279304912,
+        85096161585165143,
+        5572086946439696,
+        1739083914747523,
+        1728151904600203,
+        2613286042040136,
+        8533619504157106,
+        33073483046880831,
+        11742552655564524,
+        9811166917675327,
+        17557449090273916,
+        66403483810541642,
+        3704927765066854,
+        9077025444099736,
+        22455811033496360,
+        49393242722079006,
+        3644590237475951,
+        7405662853820261,
+        3314096968431168,
+        4976508926916540,
+        13304884155181968,
+        12953334774996271,
+        8198017321282963,
+        7524320650441728,
+        6425780408667657,
+        86851337999892,
+        39251893908525067,
+        1005025516329872,
+        2684568769505022,
+        18578061257346346,
+        15812664432738654,
+        9194449957729911,
+        20263626789349507,
+        16760021944909686,
+        11560243282532954,
+        11644482850568832,
+        33499478988720979,
+        15887109988428245,
+        4401842488787497,
+        25472354497352087,
+        92604894201501519,
+        1263361898725931,
+        2230931138990009,
+        6622892482990395,
+        36498913234449486,
+        7706607346481864,
+        43869433370754948,
+        8122526151209349,
+        42602357082968500,
+        51297280968090731,
+        5681531103121070,
+        18895134634484384,
+        14962993987913410,
+        6120313388963815,
+        11938129475008426,
+        894369033979111,
+        2763743142447844,
+        33405740774211964,
+        26246612667983847,
+        20708403760239361,
+        489732253110987,
+        9032158590817293,
+        4379378264401023
+      ],
+      "variant_of": "2ea1fc544263",
+      "platform": "tumblr",
+      "destinations": {
+        "tumblr": {
+          "status": "published",
+          "url": "https://denwix.tumblr.com/post/837506682156400640",
+          "id": "837506682156400640",
+          "reason": null,
+          "style": 3
+        }
+      },
+      "urls": {
+        "tumblr": "https://denwix.tumblr.com/post/837506682156400640"
       }
     }
   ],
