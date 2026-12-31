@@ -1,0 +1,37 @@
+2026-12-31T05:08:24Z INFO    [main] Run started (dry_run=False) log=run-20261231-050824.log
+2026-12-31T05:08:41Z INFO    [scanner] Discovered 234 relevant URLs
+2026-12-31T05:08:41Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2026-12-31T05:08:41Z INFO    [main] Platform articles waiting: 33, this run writes up to 1
+2026-12-31T05:08:41Z INFO    [main] === Own telegraph article for Excel Converter Online | angle: troubleshooting guide for typical problems
+2026-12-31T05:08:44Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2026-12-31T05:08:58Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2026-12-31T05:09:26Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-31T05:10:12Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 82s
+2026-12-31T05:11:37Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-31T05:11:40Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-31T05:17:52Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 2)
+2026-12-31T05:17:52Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.32%, 4 uses); readability: Flesch Reading Ease 48 (Hard), needs 60+; 16% of words have 3+ syllables
+2026-12-31T05:18:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:18:46Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 5 uses); readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2026-12-31T05:19:08Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:19:08Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.3%, 4 uses)
+2026-12-31T05:19:28Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:19:28Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-31T05:19:28Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2026-12-31T05:19:48Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:19:48Z WARNING [main] Draft 'Excel Converter Online: Fix Common Spreadsheet Export Issues' too similar to 'Excel Converter Online: Common Myths and Real Facts' (attempt 1)
+2026-12-31T05:20:09Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:20:09Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.23%, 3 uses); readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2026-12-31T05:20:30Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:20:30Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.23%, 3 uses); readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2026-12-31T05:21:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:21:27Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 4 uses); readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2026-12-31T05:21:48Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:21:48Z INFO    [gemini] Yoast fix pass 1 worked
+2026-12-31T05:21:48Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2026-12-31T05:23:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T05:23:18Z INFO    [cover] Cover image saved (53 KB)
+2026-12-31T05:23:26Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-31T05:23:33Z INFO    [main] Own article on telegraph: https://telegra.ph/Troubleshooting-Excel-Converter-Online-Issues-12-31
+2026-12-31T05:23:53Z INFO    [scheduler] Articles to create this run: 0
+2026-12-31T05:23:53Z INFO    [main] Nothing to do this run
