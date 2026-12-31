@@ -1,0 +1,88 @@
+{
+  "title": "How to Use an Excel Converter Online in Data Workflows",
+  "subtitle": "Bridge the gap between human workbooks and code by converting spreadsheets to JSON, CSV, or XML directly in your browser.",
+  "description": "Learn how an Excel converter online transforms spreadsheets into JSON or CSV directly in your browser without exposing private numbers.",
+  "tags": [
+    "excel converter",
+    "json",
+    "csv",
+    "spreadsheets",
+    "data workflow"
+  ],
+  "tool": "Excel Converter Online",
+  "tool_url": "https://denwix.com/excel-converter/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "Excel converter online",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "Excel converter online",
+    "density": 0.55,
+    "uses": 7,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 60.44801331037962,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.563138646288209,
+    "fog": 9.015199865636546,
+    "smog": 9.565088089820218,
+    "ari": 8.644964897547869,
+    "wps": 11.009615384615385,
+    "spw": 1.5982532751091703,
+    "words": 1145,
+    "sentences": 104,
+    "poly_pct": 11.528384279475983,
+    "long": []
+  },
+  "generated_at": "2026-12-31T13:10:47+00:00",
+  "words": 1368,
+  "platform": "whiz",
+  "variant_of": "articles/excel-converter/2026-12-31-excel-converter-online-common-myths-and-real-facts",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Case Converter",
+        "url": "https://denwix.com/case-converter/"
+      },
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Excel Converter Online tool interface on Denwix with main tool area and the upload area highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Excel Converter Online working area on Denwix with the upload area highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Excel Converter Online guide section on Denwix with the \"Using the Excel Converter: A Short Video Guide\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Excel Converter Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
