@@ -1,0 +1,83 @@
+{
+  "title": "Troubleshooting Excel Converter Online Issues",
+  "subtitle": "Solve common spreadsheet export problems, fix messy headers, and convert data safely in your browser.",
+  "description": "Fix common spreadsheet export errors with an Excel converter online. Learn how to handle missing headers, hidden sheets, and bad formatting.",
+  "tags": [
+    "Excel Converter",
+    "Data Troubleshooting",
+    "Spreadsheets",
+    "File Conversion"
+  ],
+  "tool": "Excel Converter Online",
+  "tool_url": "https://denwix.com/excel-converter/",
+  "angle": "troubleshooting guide for typical problems",
+  "focus_keyword": "Excel converter online",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "Excel converter online",
+    "density": 0.67,
+    "uses": 8,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 65.6162359550562,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.088314606741573,
+    "fog": 8.133333333333333,
+    "smog": 8.841846274778883,
+    "ari": 8.164101123595508,
+    "wps": 12,
+    "spw": 1.5252808988764044,
+    "words": 1068,
+    "sentences": 89,
+    "poly_pct": 8.333333333333334,
+    "long": []
+  },
+  "generated_at": "2026-12-31T05:23:18+00:00",
+  "words": 1289,
+  "platform": "telegraph",
+  "variant_of": "articles/excel-converter/2026-12-31-excel-converter-online-common-myths-and-real-facts",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Excel converter online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Excel converter online",
+        "url": "https://denwix.com/excel-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Excel Converter Online tool interface on Denwix with main tool area and the upload area highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Excel Converter Online working area on Denwix with the upload area highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Excel Converter Online guide section on Denwix with the \"Using the Excel Converter: A Short Video Guide\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Excel Converter Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
