@@ -1,0 +1,23 @@
+2026-12-31T12:59:52Z INFO    [main] Run started (dry_run=False) log=run-20261231-125952.log
+2026-12-31T13:00:10Z INFO    [scanner] Discovered 234 relevant URLs
+2026-12-31T13:00:10Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2026-12-31T13:00:10Z INFO    [main] Platform articles waiting: 12, this run writes up to 1
+2026-12-31T13:00:10Z INFO    [main] === Own whiz article for Excel Converter Online | angle: workflow guide: where this tool fits in a bigger task
+2026-12-31T13:00:40Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T13:00:40Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.42%, 5 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2026-12-31T13:01:10Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-31T13:01:23Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-31T13:01:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2026-12-31T13:02:38Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2026-12-31T13:04:04Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2026-12-31T13:04:30Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 12s
+2026-12-31T13:04:46Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 21s
+2026-12-31T13:05:14Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 43s
+2026-12-31T13:09:32Z INFO    [gemini] Gemini gemini-3.7-flash answered (attempt 4)
+2026-12-31T13:09:32Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2026-12-31T13:10:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2026-12-31T13:10:47Z INFO    [cover] Cover image saved (58 KB)
+2026-12-31T13:10:55Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2026-12-31T13:11:05Z INFO    [main] Own article on whiz: https://denwix.whiz.pub/how-to-use-an-excel-converter-online-in-data-workflows
+2026-12-31T13:11:25Z INFO    [scheduler] Articles to create this run: 0
+2026-12-31T13:11:25Z INFO    [main] Nothing to do this run
