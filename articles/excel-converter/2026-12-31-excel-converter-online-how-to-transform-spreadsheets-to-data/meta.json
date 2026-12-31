@@ -1,0 +1,90 @@
+{
+  "title": "Excel Converter Online: How to Transform Spreadsheets to Data",
+  "subtitle": "Understand how spreadsheet grids translate into JSON, CSV, and XML, and convert files safely in your browser.",
+  "description": "Use this private excel converter online to turn spreadsheets into JSON, CSV, XML, and YAML, or build workbooks directly in your browser.",
+  "tags": [
+    "excel converter",
+    "json",
+    "csv",
+    "spreadsheets",
+    "data conversion"
+  ],
+  "tool": "Excel Converter Online",
+  "tool_url": "https://denwix.com/excel-converter/",
+  "angle": "explain the underlying concept, then show how the tool applies it",
+  "focus_keyword": "excel converter online",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "excel converter online",
+    "density": 0.51,
+    "uses": 6,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": [
+      "title is 61 characters (Yoast prefers 60 or fewer)"
+    ]
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.4519722295521,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.2615310142764855,
+    "fog": 8.004982666217778,
+    "smog": 8.841846274778883,
+    "ari": 8.085347358076817,
+    "wps": 10.359223300970873,
+    "spw": 1.5941893158388003,
+    "words": 1067,
+    "sentences": 103,
+    "poly_pct": 9.653233364573572,
+    "long": []
+  },
+  "generated_at": "2026-12-31T09:16:44+00:00",
+  "words": 1266,
+  "platform": "tumblr",
+  "variant_of": "articles/excel-converter/2026-12-31-excel-converter-online-common-myths-and-real-facts",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      },
+      {
+        "anchor": "Image Converter",
+        "url": "https://denwix.com/image-converter/"
+      },
+      {
+        "anchor": "Excel Converter Online",
+        "url": "https://denwix.com/excel-converter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Excel Converter Online tool interface on Denwix with main tool area and the upload area highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Excel Converter Online working area on Denwix with the upload area highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Excel Converter Online guide section on Denwix with the \"Using the Excel Converter: A Short Video Guide\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Excel Converter Online on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
