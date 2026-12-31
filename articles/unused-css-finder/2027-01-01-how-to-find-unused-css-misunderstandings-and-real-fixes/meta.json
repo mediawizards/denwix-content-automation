@@ -1,0 +1,91 @@
+{
+  "title": "How to Find Unused CSS: Misunderstandings and Real Fixes",
+  "subtitle": "Learn how browser-based stylesheet scanning works, how it treats dynamic scripts, and how to safely clean dead rules.",
+  "description": "Learn how to find unused CSS across your web pages without breaking interactive styles. Clear up common myths and clean your stylesheets.",
+  "tags": [
+    "CSS",
+    "Web Performance",
+    "Web Development",
+    "Code Optimization"
+  ],
+  "tool": "Unused CSS Finder",
+  "tool_url": "https://denwix.com/unused-css-finder/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "find unused CSS",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "find unused CSS",
+    "density": 0.59,
+    "uses": 9,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 61.36690677966101,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.840714285714288,
+    "fog": 10.650363196125909,
+    "smog": 10.724812524180994,
+    "ari": 8.428123486682807,
+    "wps": 12.642857142857142,
+    "spw": 1.5677966101694916,
+    "words": 1416,
+    "sentences": 112,
+    "poly_pct": 13.983050847457626,
+    "long": []
+  },
+  "generated_at": "2026-12-31T21:15:23+00:00",
+  "words": 1620,
+  "platform": "wordpress",
+  "variant_of": "articles/unused-css-finder/2027-01-01-how-to-use-an-unused-css-finder-step-by-step-tutorial",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Unused CSS Finder",
+        "url": "https://denwix.com/unused-css-finder/"
+      },
+      {
+        "anchor": "CSS Selector Tester",
+        "url": "https://denwix.com/css-selector-tester/"
+      },
+      {
+        "anchor": "CSS Validator",
+        "url": "https://denwix.com/css-validator/"
+      },
+      {
+        "anchor": "CSS Minifier",
+        "url": "https://denwix.com/css-minifier/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Unused CSS Finder tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Unused CSS Finder working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Unused CSS Finder guide section on Denwix with the \"The Unused CSS Finder in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Unused CSS Finder on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
