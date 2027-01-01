@@ -1,0 +1,95 @@
+{
+  "title": "How Web Developers Format XML Files and Fix Parser Errors",
+  "subtitle": "A step-by-step guide for web developers to validate, clean up, and format XML files right in the browser.",
+  "description": "Learn how web developers format XML files, catch syntax errors by line and column, and keep data private without any software install.",
+  "tags": [
+    "XML",
+    "Web Development",
+    "Debugging",
+    "Data Formatting"
+  ],
+  "tool": "XML Formatter",
+  "tool_url": "https://denwix.com/xml-formatter/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "format XML files",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "format XML files",
+    "density": 0.85,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.9957631052234,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.587859629447912,
+    "fog": 9.373017764382451,
+    "smog": 9.775396895583466,
+    "ari": 8.042262953357792,
+    "wps": 13.1010101010101,
+    "spw": 1.5312259059367772,
+    "words": 1297,
+    "sentences": 99,
+    "poly_pct": 10.33153430994603,
+    "long": []
+  },
+  "generated_at": "2027-01-01T21:37:45+00:00",
+  "words": 1504,
+  "platform": "mataroa",
+  "variant_of": "articles/xml-formatter/2027-01-02-how-to-format-xml-files-in-a-clean-data-workflow",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "XML Formatter",
+        "url": "https://denwix.com/xml-formatter/"
+      },
+      {
+        "anchor": "JSON Formatter",
+        "url": "https://denwix.com/json-formatter/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "SQL Formatter",
+        "url": "https://denwix.com/sql-formatter/"
+      },
+      {
+        "anchor": "XML Formatter",
+        "url": "https://denwix.com/xml-formatter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "XML Formatter tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "XML Formatter working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "XML Formatter guide section on Denwix with the \"See the XML Formatter at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "XML Formatter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
