@@ -1,0 +1,84 @@
+{
+  "title": "Unused CSS Finder: Clean Your Stylesheet Step by Step",
+  "subtitle": "Learn how to use an unused CSS finder to audit your site, keep dynamic classes, and prune dead rules safely.",
+  "description": "Run an unused CSS finder to spot dead rules across your site, protect dynamic script classes, and download clean stylesheets safely.",
+  "tags": [
+    "CSS",
+    "Web Performance",
+    "Web Development",
+    "Front End"
+  ],
+  "tool": "Unused CSS Finder",
+  "tool_url": "https://denwix.com/unused-css-finder/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "unused CSS finder",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "unused CSS finder",
+    "density": 0.73,
+    "uses": 12,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 63.93307715445934,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 7.678629618488998,
+    "fog": 10.017285807389584,
+    "smog": 10.263478520987931,
+    "ari": 8.275801248308017,
+    "wps": 13.431192660550458,
+    "spw": 1.5280054644808743,
+    "words": 1464,
+    "sentences": 109,
+    "poly_pct": 11.612021857923498,
+    "long": [
+      {
+        "words": 26,
+        "text": "You might test individual complex selectors, check the CSS grammar for any stray syntax errors, and minify the final file to shrink download sizes even further."
+      }
+    ]
+  },
+  "generated_at": "2027-01-01T05:23:55+00:00",
+  "words": 1720,
+  "platform": "zyvop",
+  "variant_of": "articles/unused-css-finder/2027-01-01-how-to-use-an-unused-css-finder-step-by-step-tutorial",
+  "model": "gemini-3.5-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "Unused CSS Finder",
+        "url": "https://denwix.com/unused-css-finder/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Unused CSS Finder tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Unused CSS Finder working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Unused CSS Finder guide section on Denwix with the \"The Unused CSS Finder in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Unused CSS Finder on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
