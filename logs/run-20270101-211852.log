@@ -1,0 +1,83 @@
+2027-01-01T21:18:52Z INFO    [main] Run started (dry_run=False) log=run-20270101-211852.log
+2027-01-01T21:19:08Z INFO    [scanner] Discovered 234 relevant URLs
+2027-01-01T21:19:34Z INFO    [scanner] Scan done: 13 pages fetched, 178 tools, 56 site articles
+2027-01-01T21:19:34Z INFO    [main] Today's main article is written first, platform articles follow (Gemini quota)
+2027-01-01T21:19:34Z INFO    [scheduler] Articles to create this run: 1
+2027-01-01T21:19:34Z INFO    [main] === Public vs Private IP | angle: troubleshooting guide for typical problems
+2027-01-01T21:19:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2027-01-01T21:19:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2027-01-01T21:21:05Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2027-01-01T21:21:05Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:21:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:21:49Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 11% of words have 3+ syllables
+2027-01-01T21:22:32Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:22:32Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 12% of words have 3+ syllables
+2027-01-01T21:22:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:22:50Z WARNING [main] Draft 'Fixing Private IP Address Problems on Home Networks' too similar to 'the Denwix page (13 words copied in a row)' (attempt 1)
+2027-01-01T21:23:29Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:23:29Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 42 (Hard), needs 60+; 16% of words have 3+ syllables
+2027-01-01T21:23:48Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:23:48Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 10% of words have 3+ syllables
+2027-01-01T21:24:10Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:24:10Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 10% of words have 3+ syllables
+2027-01-01T21:24:10Z WARNING [main] Draft 'Private IP Address Troubleshooting: Fix Network Errors' too similar to 'RSS Feed Viewer Troubleshooting: Fix Common Errors' (attempt 2)
+2027-01-01T21:24:10Z ERROR   [main] Article for Public vs Private IP failed: could not produce a non-duplicate article
+Traceback (most recent call last):
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 173, in process_one
+    article = unique_draft(settings, writer, detector, tool, angle, links.related_tools(tool))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/denwix-content-automation/denwix-content-automation/src/main.py", line 364, in unique_draft
+    raise RuntimeError("could not produce a non-duplicate article")
+RuntimeError: could not produce a non-duplicate article
+2027-01-01T21:24:30Z INFO    [main] === XML Formatter | angle: workflow guide: where this tool fits in a bigger task
+2027-01-01T21:24:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:24:49Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.39%, 4 uses); readability: Flesch Reading Ease 45 (Hard), needs 60+; 18% of words have 3+ syllables; a bit short: 1073 words (target 1200-1800)
+2027-01-01T21:25:09Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:25:09Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.44%, 5 uses); readability: Flesch Reading Ease 50 (Hard), needs 60+; 16% of words have 3+ syllables
+2027-01-01T21:25:31Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:25:31Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.48%, 6 uses); readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:25:58Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:25:58Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-01T21:25:58Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:26:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:26:17Z WARNING [main] Draft 'How to Format XML in Your Daily Data Workflow' too similar to 'How to Host and Share Temporary Images in Your Daily Workflow' (attempt 1)
+2027-01-01T21:26:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:26:46Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.24%, 3 uses); readability: Flesch Reading Ease 40 (Hard), needs 60+; 20% of words have 3+ syllables
+2027-01-01T21:27:20Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:27:20Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.27%, 4 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 18% of words have 3+ syllables
+2027-01-01T21:28:01Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:28:01Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.35%, 5 uses); readability: Flesch Reading Ease 50 (Hard), needs 60+; 16% of words have 3+ syllables
+2027-01-01T21:28:20Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:28:20Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-01T21:28:20Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 50 (Hard), needs 60+; 16% of words have 3+ syllables
+2027-01-01T21:28:36Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:28:36Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 53 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:28:54Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:28:54Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:29:07Z INFO    [screenshots] Tool area: button target (Format)
+2027-01-01T21:29:07Z INFO    [screenshots] Saved tool-interface.png (104 KB)
+2027-01-01T21:29:08Z INFO    [screenshots] Saved tool-panel.png (83 KB)
+2027-01-01T21:29:08Z INFO    [screenshots] Saved page-guide.png (218 KB)
+2027-01-01T21:29:09Z INFO    [screenshots] Saved full-page.png (837 KB)
+2027-01-01T21:29:09Z INFO    [cover] Cover image saved (55 KB)
+2027-01-01T21:29:18Z INFO    [checker] Check note: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:29:18Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2027-01-01T21:29:18Z INFO    [main] Platform articles waiting: 17, this run writes up to 1
+2027-01-01T21:29:18Z INFO    [main] === Own mataroa article for XML Formatter | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2027-01-01T21:31:27Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:31:27Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.31%, 4 uses); readability: Flesch Reading Ease 42 (Hard), needs 60+; 19% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2027-01-01T21:31:28Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2027-01-01T21:31:41Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2027-01-01T21:32:06Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2027-01-01T21:35:07Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2027-01-01T21:35:07Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 5 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 16% of words have 3+ syllables
+2027-01-01T21:35:35Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:35:35Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.43%, 6 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:36:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:36:23Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-01T21:36:23Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T21:37:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T21:37:45Z INFO    [cover] Cover image saved (61 KB)
+2027-01-01T21:37:53Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2027-01-01T21:38:01Z INFO    [main] Own article on mataroa: https://denwix.mataroa.blog/blog/how-web-developers-format-xml-files-and-fix-parser-errors/
+2027-01-01T21:38:21Z INFO    [main] Run finished: 1/1 articles created
