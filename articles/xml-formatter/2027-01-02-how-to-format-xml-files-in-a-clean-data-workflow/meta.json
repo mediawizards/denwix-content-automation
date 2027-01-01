@@ -1,0 +1,92 @@
+{
+  "title": "How to Format XML Files in a Clean Data Workflow",
+  "subtitle": "Format messy markup, validate tags by line number, and protect your data right inside your browser.",
+  "description": "Learn how to format XML files, spot syntax errors by line and column, and prepare clean data for your applications with this free browser tool.",
+  "tags": [
+    "XML",
+    "Data Formatting",
+    "Web Development",
+    "Debugging"
+  ],
+  "tool": "XML Formatter",
+  "tool_url": "https://denwix.com/xml-formatter/",
+  "angle": "workflow guide: where this tool fits in a bigger task",
+  "focus_keyword": "format XML files",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "format XML files",
+    "density": 0.76,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 53.84717348726937,
+    "band": "Fairly hard",
+    "kind": "warn",
+    "fk": 8.791399512077792,
+    "fog": 10.502078823488986,
+    "smog": 10.611699319007222,
+    "ari": 9.199965570559733,
+    "wps": 12.247706422018348,
+    "spw": 1.6614232209737827,
+    "words": 1335,
+    "sentences": 109,
+    "poly_pct": 14.00749063670412,
+    "long": []
+  },
+  "generated_at": "2027-01-01T21:24:30+00:00",
+  "words": 1565,
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "XML Formatter",
+        "url": "https://denwix.com/xml-formatter/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "SQL Formatter",
+        "url": "https://denwix.com/sql-formatter/"
+      },
+      {
+        "anchor": "JSON Formatter",
+        "url": "https://denwix.com/json-formatter/"
+      }
+    ],
+    "removed": []
+  },
+  "quality_warnings": [
+    "readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables"
+  ],
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "XML Formatter tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "XML Formatter working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "XML Formatter guide section on Denwix with the \"See the XML Formatter at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "XML Formatter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
