@@ -15,6 +15,14 @@
       "title": "Watch the ASCII Art Generator in Action",
       "uploaded_at": "2026-12-29T15:56:34+00:00",
       "status": "live"
+    },
+    "ai-image-generator": {
+      "identifier": "denwix-ai-image-generator-tutorial",
+      "page": "https://archive.org/details/denwix-ai-image-generator-tutorial",
+      "links_to": "https://denwix.com/ai-image-generator/",
+      "title": "A Quick Walkthrough of the AI Image Generator",
+      "uploaded_at": "2027-01-01T16:01:35+00:00",
+      "status": "live"
     }
   },
   "no_video": {}
