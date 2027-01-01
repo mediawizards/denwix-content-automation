@@ -1,0 +1,29 @@
+2027-01-01T05:10:15Z INFO    [main] Run started (dry_run=False) log=run-20270101-051015.log
+2027-01-01T05:10:36Z INFO    [scanner] No sitemap URLs found; falling back to homepage links
+2027-01-01T05:10:38Z INFO    [scanner] Discovered 13 relevant URLs
+2027-01-01T05:10:38Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2027-01-01T05:10:38Z INFO    [main] Platform articles waiting: 24, this run writes up to 1
+2027-01-01T05:10:39Z INFO    [main] === Own zyvop article for Unused CSS Finder | angle: workflow guide: where this tool fits in a bigger task
+2027-01-01T05:11:52Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T05:11:52Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.29%, 4 uses); readability: Flesch Reading Ease 49 (Hard), needs 60+; 17% of words have 3+ syllables
+2027-01-01T05:13:36Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T05:13:37Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 5 uses); readability: Flesch Reading Ease 59 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-01T05:14:09Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T05:14:09Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.43%, 7 uses)
+2027-01-01T05:15:50Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 12s
+2027-01-01T05:16:05Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2027-01-01T05:16:30Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 41s
+2027-01-01T05:17:36Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2027-01-01T05:18:59Z ERROR   [gemini] Gemini gemini-3.8-flash failed: ServerError 503
+2027-01-01T05:18:59Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 1/5 in 13s
+2027-01-01T05:19:15Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 2/5 in 21s
+2027-01-01T05:19:39Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 3/5 in 41s
+2027-01-01T05:20:27Z WARNING [gemini] Gemini gemini-3.7-flash transient error 503 (ServerError); retry 4/5 in 82s
+2027-01-01T05:21:50Z ERROR   [gemini] Gemini gemini-3.7-flash failed: ServerError 503
+2027-01-01T05:23:54Z INFO    [gemini] Gemini gemini-3.5-flash answered (attempt 1)
+2027-01-01T05:23:54Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-01T05:23:55Z INFO    [cover] Cover image saved (54 KB)
+2027-01-01T05:24:04Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2027-01-01T05:24:11Z INFO    [main] Own article on zyvop: https://zyvop.com/unused-css-finder-clean-your-stylesheet-step-by-step-3jyaq
+2027-01-01T05:24:31Z INFO    [scheduler] Articles to create this run: 0
+2027-01-01T05:24:31Z INFO    [main] Nothing to do this run
