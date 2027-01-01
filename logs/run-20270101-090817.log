@@ -1,0 +1,35 @@
+2027-01-01T09:08:17Z INFO    [main] Run started (dry_run=False) log=run-20270101-090817.log
+2027-01-01T09:08:33Z INFO    [scanner] Discovered 234 relevant URLs
+2027-01-01T09:08:33Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2027-01-01T09:08:34Z INFO    [main] Platform articles waiting: 12, this run writes up to 1
+2027-01-01T09:08:34Z INFO    [main] === Own netlify article for Unused CSS Finder | angle: practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)
+2027-01-01T09:10:39Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T09:10:39Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.38%, 5 uses); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 17% of words have 3+ syllables
+2027-01-01T09:10:41Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2027-01-01T09:12:31Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2027-01-01T09:12:31Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.19%, 3 uses); readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-01T09:12:33Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2027-01-01T09:12:46Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 22s
+2027-01-01T09:13:15Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 40s
+2027-01-01T09:15:17Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 4)
+2027-01-01T09:15:17Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; a bit short: 1062 words (target 1200-1800)
+2027-01-01T09:15:23Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 10s
+2027-01-01T09:15:35Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 23s
+2027-01-01T09:22:05Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2027-01-01T09:22:05Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-01T09:22:05Z WARNING [main] Draft 'Clean Unused CSS: A Practical Guide for Web Developers' too similar to 'Schema Markup Use Cases for Web Developers' (attempt 1)
+2027-01-01T09:22:33Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T09:22:33Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.28%, 5 uses); readability: Flesch Reading Ease 47 (Hard), needs 60+; 19% of words have 3+ syllables
+2027-01-01T09:22:56Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T09:22:56Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.41%, 6 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 16% of words have 3+ syllables
+2027-01-01T09:24:06Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T09:24:06Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-01T09:26:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T09:26:46Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-01T09:26:46Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-01T09:28:16Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-01T09:28:23Z INFO    [cover] Cover image saved (56 KB)
+2027-01-01T09:28:32Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2027-01-01T09:28:39Z INFO    [main] Own article on netlify: https://denwix-tools-blog.netlify.app/unused-css-finder-guide-for-web-developers-denwix/
+2027-01-01T09:28:59Z INFO    [scheduler] Articles to create this run: 0
+2027-01-01T09:28:59Z INFO    [main] Nothing to do this run
