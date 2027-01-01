@@ -1,0 +1,95 @@
+{
+  "title": "Unused CSS Finder Guide for Web Developers – Denwix",
+  "subtitle": "Discover how web developers can safely find and clean dead stylesheet rules right in the browser.",
+  "description": "Use this free unused CSS finder to scan site pages, protect script classes, and remove dead rules without breaking your site layout.",
+  "tags": [
+    "css",
+    "web development",
+    "clean code",
+    "stylesheets"
+  ],
+  "tool": "Unused CSS Finder",
+  "tool_url": "https://denwix.com/unused-css-finder/",
+  "angle": "practical use cases for a specific profession (choose one: web developer, blogger, student, small business owner, SEO specialist, designer, teacher)",
+  "focus_keyword": "unused CSS finder",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "unused CSS finder",
+    "density": 0.77,
+    "uses": 11,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 71.33303672316387,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 6.038297237915881,
+    "fog": 7.664825277254656,
+    "smog": 8.543581382742746,
+    "ari": 6.379511534839924,
+    "wps": 10.983050847457626,
+    "spw": 1.4699074074074074,
+    "words": 1296,
+    "sentences": 118,
+    "poly_pct": 8.179012345679013,
+    "long": []
+  },
+  "generated_at": "2027-01-01T09:28:23+00:00",
+  "words": 1516,
+  "platform": "netlify",
+  "variant_of": "articles/unused-css-finder/2027-01-01-how-to-use-an-unused-css-finder-step-by-step-tutorial",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "unused CSS finder",
+        "url": "https://denwix.com/unused-css-finder/"
+      },
+      {
+        "anchor": "unused CSS finder",
+        "url": "https://denwix.com/unused-css-finder/"
+      },
+      {
+        "anchor": "CSS Minifier",
+        "url": "https://denwix.com/css-minifier/"
+      },
+      {
+        "anchor": "CSS Validator",
+        "url": "https://denwix.com/css-validator/"
+      },
+      {
+        "anchor": "CSS Selector Tester",
+        "url": "https://denwix.com/css-selector-tester/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "Unused CSS Finder tool interface on Denwix with main tool area and the input box highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "Unused CSS Finder working area on Denwix with the input box highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "Unused CSS Finder guide section on Denwix with the \"The Unused CSS Finder in Action\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "Unused CSS Finder on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
