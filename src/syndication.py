@@ -1145,7 +1145,8 @@ class A1Articles(Platform):
     @staticmethod
     def last_article() -> dict:
         """The newest article sent there. The site shows it to visitors only after its own approval."""
-        sent = [d for a in read_json(HISTORY_PATH, {}).get("articles", []) if (d := (a.get("destinations") or {}).get("a1articles") or {}).get("url")]
+        sent = [{"url": d["url"], "at": d.get("at") or a.get("published_at") or a["created_at"]}  # both forms of the log
+                for a in read_json(HISTORY_PATH, {}).get("articles", []) if (d := (a.get("destinations") or {}).get("a1articles") or {}).get("url")]
         return max(sent, key=lambda d: d["at"], default={})
 
     def cover(self, src: str, token: str, kind: str) -> str:

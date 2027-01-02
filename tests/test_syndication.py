@@ -483,6 +483,7 @@ def test_a1articles_sends_what_the_create_page_sends(monkeypatch):
     monkeypatch.setenv("BOOKMARK_PASSWORD_2", "pw")
     monkeypatch.setattr(sy.requests, "get", lambda url, **kw: Resp('<a href="https://denwix.com/x/">x</a>'))
     post = {"title": "T", "description": "D", "tags": ["a", "b"], "html": '<p>Tool <a href="https://denwix.com/x/">x</a></p>', "cover_url": "https://x.test/c.webp"}
+    monkeypatch.setattr(sy, "read_json", lambda *a: {"articles": []})
     p = sy.A1Articles(Session())
     assert p.available() and p.can_post_today()
     res = p.publish(post)
@@ -493,7 +494,8 @@ def test_a1articles_sends_what_the_create_page_sends(monkeypatch):
     now = sy.datetime.now(sy.timezone.utc)
     for days, status, free in ((2, 404, False), (2, 200, True), (31, 404, True)):  # the next one waits for the approval
         at = (now - sy.timedelta(days=days)).isoformat()
-        monkeypatch.setattr(sy, "read_json", lambda *a, at=at: {"articles": [{"destinations": {"a1articles": {"url": res.url, "at": at}}}, {"destinations": {}}]})
+        monkeypatch.setattr(sy, "read_json", lambda *a, at=at: {"articles": [{"destinations": {"a1articles": {"url": res.url}}, "published_at": at}, {"destinations": {}},
+            {"destinations": {"a1articles": {"url": "https://old.test/", "at": "2026-01-01T00:00:00+00:00"}}}]})
         gone = Resp()
         gone.status_code = status
         monkeypatch.setattr(sy.requests, "get", lambda url, gone=gone, **kw: gone)
