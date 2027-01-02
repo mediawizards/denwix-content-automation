@@ -250,3 +250,90 @@ def test_weekly_site_gets_one_try_a_week(go, monkeypatch, capsys):
     assert go(closed) == 0 and go(closed) == 0 and closed.calls == 1  # a closed site: one try, no alert
     assert "tried again next week" in capsys.readouterr().out
     assert json.loads(bp.LOG_PATH.read_text(encoding="utf-8"))["sites"] == {}
+
+
+def test_second_group_has_its_own_password(monkeypatch):
+    conf = {"username": "me", "more_sites": [{"site": "a.example", "login": "in"}, {"site": "www.c.example", "user_secret": "C_MAIL"}]}
+    monkeypatch.setenv("BOOKMARK_PASSWORD_2", "two")
+    assert [(a["site"], a["user"], a["password"], a["login"]) for a in bp.all_accounts(conf)] == [("a.example", "me", "two", "in")]
+    monkeypatch.setenv("C_MAIL", "m@x.test")
+    assert bp.all_accounts(conf)[1]["user"] == "m@x.test" and bp.all_accounts(conf)[1]["base"] == "https://www.c.example/"
+
+
+class Steps:
+    """A small copy of a Plikli site: address, text, preview; stories wait in /new/ until the site publishes them."""
+
+    def __init__(self):
+        self.headers, self.ok, self.new, self.published, self.draft, self.trail = {}, False, [], [], {}, []
+
+    def request(self, method, url, data=None, **kw):
+        path = url.removeprefix("https://s.example")
+        step = lambda n, more="": f'<form action="/submit/" method="post"><input type="hidden" name="phase" value="{n}"><input type="hidden" name="id" value="7">{more}</form>'  # noqa: E731
+        text = ""
+        if path == "/login/":
+            if method == "POST":
+                self.ok = data["password"] == "pw" and data["processlogin"] == "1"
+            text = '<form method="post"><input name="username"><input type="password" name="password"><input type="hidden" name="processlogin" value="1"></form>'
+        elif path == "/submit/" and method == "GET":
+            text = step(1, '<input type="text" name="url">') if self.ok else '<form><input name="username"><input type="password" name="password"></form>'
+        elif path == "/submit/":
+            assert data["id"] == "7"
+            self.trail.append(data["phase"])
+            self.draft.update(data)
+            if data["phase"] == "1":
+                text = step(2, '<input type="text" name="title"><select name="category"><option value="0">-</option><option value="5">Technology</option></select>'
+                               '<input type="text" name="tags"><textarea name="bodytext"></textarea>')
+            elif data["phase"] == "2":
+                text = step(3)
+            else:
+                self.new.append(dict(self.draft))
+        elif path.startswith("/user/me/"):
+            rows = self.published if "published" in path else self.new
+            text = "".join(f'<div class="stories"><div class="title"><h2><a href="/tech/{n}/">{d["title"]}</a></h2></div></div>' for n, d in enumerate(rows))
+        return SimpleNamespace(status_code=200, text=text, url=url, headers={}, json=lambda: json.loads(text))
+
+
+def test_next_story_waits_for_the_approval(go, monkeypatch, capsys):
+    monkeypatch.delenv("BOOKMARK_ACCOUNTS")
+    monkeypatch.setenv("BOOKMARK_PASSWORD_2", "pw")
+    monkeypatch.setitem(CONF["publishing"]["bookmarks"], "username", "me")
+    monkeypatch.setitem(CONF["publishing"]["bookmarks"], "more_sites", [
+        {"site": "s.example", "login": "login/", "submit": "submit/", "kind": "steps", "approval": True, "per_day": 1}])
+    web = Steps()
+    run = lambda days: bp.run(CONF, ai=AI(), make_site=lambda a: bp.site_for(a, web), sleep=lambda s: None, now=NOON + bp.timedelta(days=days))  # noqa: E731
+    assert run(0) == 0 and len(web.new) == 1 and web.trail == ["1", "2", "3"]
+    sent = web.new[0]
+    assert sent["url"].startswith("https://denwix.com/") and sent["category"] == "5" and sent["bodytext"] and sent["tags"]
+    assert json.loads(bp.LOG_PATH.read_text(encoding="utf-8"))["posts"][0]["story"] == "https://s.example/tech/0/"
+    assert run(1) == 0 and run(20) == 0 and len(web.new) == 1 and "not approved yet" in capsys.readouterr().out
+    web.published = [web.new.pop()]
+    assert run(21) == 0 and len(web.new) == 1  # approved: the next story goes out
+
+
+def test_plain_form_and_front_page_check(go, monkeypatch):
+    monkeypatch.delenv("BOOKMARK_ACCOUNTS")
+    monkeypatch.setenv("BOOKMARK_PASSWORD_2", "pw")
+    monkeypatch.setitem(CONF["publishing"]["bookmarks"], "username", "me")
+    monkeypatch.setitem(CONF["publishing"]["bookmarks"], "more_sites", [
+        {"site": "h.example", "login": "in/login", "submit": "story/submit", "check": "home", "plain": True, "per_day": 1}])
+    sent, asked, inside = [], [], []
+
+    def request(method, url, data=None, files=None, **kw):
+        asked.append(url)
+        text = "<p>-</p>"
+        if url.endswith("/in/login"):
+            text = LOGIN.replace("https://b.example/login", "/in/login")
+            inside.extend([1] if method == "POST" else [])
+        elif url.endswith("/story/submit"):
+            text = SUBMIT.replace("/submit", "/story/submit") if inside else LOGIN
+            if method == "POST":
+                assert "X-Requested-With" not in kw["headers"]
+                sent.append({k: v[1] for k, v in files.items()})
+        elif url == "https://h.example/" and sent:
+            text = f'<a href="/story/x">{sent[-1]["title"]}</a><a href="{sent[-1]["url"]}">site</a>'
+        return SimpleNamespace(status_code=200, text=text, url=url, headers={}, json=lambda: json.loads(text))
+    web = SimpleNamespace(headers={}, request=request)
+    assert bp.run(CONF, ai=AI(), make_site=lambda a: bp.site_for(a, web), sleep=lambda s: None, now=NOON) == 0
+    assert len(sent) == 1 and sent[0]["tok"] == "t1" and sent[0]["submit"] == "Go"
+    post = json.loads(bp.LOG_PATH.read_text(encoding="utf-8"))["posts"][0]
+    assert post["story"] == "https://h.example/story/x" and "https://h.example/story/x" not in asked

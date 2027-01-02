@@ -117,7 +117,17 @@
     "same_day_tool_similarity_threshold": 0.6
   },
   "publishing": {
-    "bookmarks": {"enabled": true, "per_day": 3, "max_per_run": 4, "pause_seconds": 60, "username": "denwix", "weekly_sites": ["www.bookmarkingfree.com", "www.mbookmarking.com", "fastbookmarkings.com", "www.newsocialbookmarkingsite.com", "www.starbookmarking.com", "www.ubookmarking.com", "www.ybookmarking.com", "www.freebookmarkingsite.com", "www.free-socialbookmarking.com", "www.social-bookmarkingsites.com"], "weekly_note": "Owner 2027-01-02: these show a browser check at the login; one try for one post a week, never worked around.", "skipped_sites": "pbookmarking.com and abookmarking.com show a browser check to scripts", "sites": ["www.sbookmarking.com", "www.realbookmarking.com", "www.letsdobookmark.com", "www.freewebmarks.com", "www.socialbookmarkingwebsite.com"]},
+    "bookmarks": {"enabled": true, "per_day": 3, "max_per_run": 4, "pause_seconds": 60, "username": "denwix", "weekly_sites": ["www.bookmarkingfree.com", "www.mbookmarking.com", "fastbookmarkings.com", "www.newsocialbookmarkingsite.com", "www.starbookmarking.com", "www.ubookmarking.com", "www.ybookmarking.com", "www.freebookmarkingsite.com", "www.free-socialbookmarking.com", "www.social-bookmarkingsites.com"], "weekly_note": "Owner 2027-01-02: these show a browser check at the login; one try for one post a week, never worked around.", "skipped_sites": "pbookmarking.com and abookmarking.com show a browser check to scripts", "sites": ["www.sbookmarking.com", "www.realbookmarking.com", "www.letsdobookmark.com", "www.freewebmarks.com", "www.socialbookmarkingwebsite.com"],
+      "more_note": "Owner 2027-01-02: one post a day each, password in BOOKMARK_PASSWORD_2. fearsteve.com approves slowly: the next story waits until the last one is published.",
+      "more_sites": [
+      {"site": "urlsuggest.com", "login": "user/sign-in/login", "submit": "story/submit", "lists": ["story/all"], "plain": true, "per_day": 1},
+      {"site": "1look4.com", "login": "user/sign-in/login", "submit": "story/submit", "lists": ["story/all"], "plain": true, "per_day": 1},
+      {"site": "sharedais.com", "login": "user/sign-in/login", "submit": "story/submit", "lists": ["story/all"], "plain": true, "per_day": 1},
+      {"site": "justpep.com", "login": "user/sign-in/login", "submit": "story/submit", "lists": ["story/all"], "plain": true, "per_day": 1},
+      {"site": "coolpot.com", "login": "user/sign-in/login", "submit": "story/submit", "lists": ["story/all"], "plain": true, "per_day": 1},
+      {"site": "99bookmarking.com", "check": "home", "plain": true, "per_day": 1},
+      {"site": "fearsteve.com", "login": "login/", "submit": "submit/", "kind": "steps", "approval": true, "delay": 5, "per_day": 1},
+      {"site": "www.a1articles.com", "submit": "create", "user_secret": "A1ARTICLES_EMAIL", "off": true}]},
     "misskey": {
       "enabled": true,
       "instance": "https://misskey.io",

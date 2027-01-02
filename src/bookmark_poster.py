@@ -3,6 +3,8 @@
 Sites and username: publishing.bookmarks in config/settings.json. Password: the secret BOOKMARK_PASSWORD.
 A site with its own login goes into the optional secret BOOKMARK_ACCOUNTS, one per line: site | username | password
 Any site that runs the same script (login at /login, form at /submit) can be added.
+Sites with other addresses or steps are in "more_sites" (password: the secret BOOKMARK_PASSWORD_2, one post a day each).
+"approval": true = the next story is written only after the site has published the last one.
 It never ends: when a site has had every page, a new round starts with the page shared longest ago. Every title and
 description is new and targets the page's keyword (config/keywords.json); texts that repeat older ones are rejected.
 Self-repair: failed requests, logins and lost sessions are tried again, a page that fails is replaced by another one, Gemini
@@ -91,7 +93,12 @@ def all_accounts(conf: dict) -> list[dict]:
     own = accounts(os.environ.get("BOOKMARK_ACCOUNTS", ""))
     password = os.environ.get("BOOKMARK_PASSWORD", "").strip()
     shared = accounts("\n".join(f"{s} | {conf['username']} | {password}" for s in conf.get("sites", []) + conf.get("weekly_sites", []))) if password else []
-    return own + [a for a in shared if a["site"] not in {o["site"] for o in own}]
+    more, second = [], os.environ.get("BOOKMARK_PASSWORD_2", "").strip()
+    for extra in conf.get("more_sites", []) if second else []:
+        user = os.environ.get(extra["user_secret"], "").strip() if extra.get("user_secret") else conf["username"]
+        if user:
+            more += [{**extra, **a} for a in accounts(f"{extra['site']} | {user} | {second}")]
+    return own + [a for a in shared + more if a["site"] not in {o["site"] for o in own}]
 
 
 def pages(db: dict, keywords: dict) -> list[dict]:
@@ -318,6 +325,8 @@ def pick_category(select, page: dict) -> str:
 class Site:
     wait = 3
     inside = False
+    page = None  # the last submit page, for the dry run
+    needed = {"url", "title", "description"}
 
     def __init__(self, account: dict, session: requests.Session | None = None):
         self.a, self.s = account, session or requests.Session()
@@ -327,7 +336,9 @@ class Site:
         if urlparse(url).scheme != "https" or urlparse(url).netloc.removeprefix("www.") != self.a["site"]:
             raise SiteProblem("a form points to another address, nothing was sent")
         path, problem = urlparse(url).path, ""
-        for attempt in range(3 if method == "GET" or path.endswith("/login") else 1):  # a story is never sent twice
+        if self.a.get("delay"):  # the crawl delay its robots.txt asks for
+            time.sleep(self.a["delay"] if self.wait else 0)
+        for attempt in range(3 if method == "GET" or path.rstrip("/").endswith("/login") else 1):  # a story is never sent twice
             if attempt:
                 time.sleep(self.wait * 3 ** attempt)
             try:
@@ -353,10 +364,11 @@ class Site:
                      and not f.find("input", attrs={"name": "password_confirmation"})), None)
 
     def login(self) -> None:
-        r, soup = self.open("GET", urljoin(self.a["base"], "login"))
+        where = self.a.get("login", "login")
+        r, soup = self.open("GET", urljoin(self.a["base"], where))
         form = self.login_form(soup)
         if not form:
-            raise SiteProblem("no login form at /login")
+            raise SiteProblem(f"no login form at /{where}")
         if CAPTCHA.search(str(form)):
             raise Blocked("the login has a captcha, this site cannot be automated")
         user = form.find("input", attrs={"name": re.compile("user|email|login", re.I)})
@@ -366,10 +378,12 @@ class Site:
         self.open("POST", urljoin(r.url, form.get("action") or r.url), data=data, headers={"Referer": r.url})
 
     def submit_form(self) -> tuple[str, object, dict]:
-        r, soup = self.open("GET", urljoin(self.a["base"], "submit"))
+        where = urljoin(self.a["base"], self.a.get("submit", "submit"))
+        r, soup = self.open("GET", where)
         if self.login_form(soup) and self.inside:  # the session ran out in the middle of a run
             self.login()
-            r, soup = self.open("GET", urljoin(self.a["base"], "submit"))
+            r, soup = self.open("GET", where)
+        self.page = soup
         if self.login_form(soup):
             raise SiteProblem("login refused, check the username and password")
         best, fields = None, {}
@@ -379,7 +393,7 @@ class Site:
                 best, fields = form, found
         self.inside = True
         names = [f"{e.name}:{e['name']}" for f in soup.find_all("form") for e in form_fields(f)]
-        if best is None or not {"url", "title", "description"} <= set(fields):
+        if best is None or not self.needed <= set(fields):
             raise SiteProblem(f"the submit form is not understood, fields: {', '.join(names) or 'none'}")
         if CAPTCHA.search(str(best)):
             raise Blocked("the submit form has a captcha, this site cannot be automated")
@@ -390,13 +404,14 @@ class Site:
         at, form, fields = self.submit_form()
         values = {"url": page["url"], "title": text["title"], "description": text["description"], "tags": ", ".join(text["tags"])}
         data = defaults(form)
-        for b in form.find_all("input", type="submit"):
+        script = not self.a.get("plain")  # "plain": the browser sends the form itself, without a script
+        for b in form.find_all("input", type="submit") if script else []:
             data.pop(b.get("name"), None)  # the page sends the form by script, which leaves the button out
         for key, e in fields.items():
             data[e["name"]] = pick_category(e, page) if e.name == "select" else values.get(key, "")
         try:
             r, soup = self.open("POST", urljoin(at, form.get("action") or at), files={k: (None, v) for k, v in data.items()},
-                                headers={"Referer": at, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, */*"})
+                                headers={"Referer": at, **({"X-Requested-With": "XMLHttpRequest", "Accept": "application/json, */*"} if script else {})})
         except SiteProblem:  # these sites often save the story and then answer with an error 500: look for it
             found = self.live_story(page["url"], text["title"])
             if found:
@@ -414,11 +429,15 @@ class Site:
     def live_story(self, url: str, title: str) -> str:
         """The story's public address, only when that page really shows our link."""
         time.sleep(self.wait)
-        tries = [urljoin(self.a["base"], "story/" + slugify(title, 200))]
-        try:
-            tries.append(self.find_story(*self.open("GET", self.a["base"]), title))
-        except SiteProblem:
-            pass
+        if self.a.get("check") == "home":  # its robots.txt closes /story/: the front page shows the link too
+            r, soup = self.open("GET", self.a["base"])
+            return (self.find_story(r, soup, title) or r.url) if soup.find("a", href=url) else ""
+        tries = [] if self.a.get("lists") else [urljoin(self.a["base"], "story/" + slugify(title, 200))]
+        for where in ["", *self.a.get("lists", [])]:
+            try:
+                tries.append(self.find_story(*self.open("GET", urljoin(self.a["base"], where)), title))
+            except SiteProblem:
+                pass
         for address in dict.fromkeys(t for t in tries if t):
             try:
                 r, soup = self.open("GET", address)
@@ -432,12 +451,78 @@ class Site:
     def find_story(r, soup, title: str) -> str:
         def flat(t: str) -> str:
             return re.sub(r"[^a-z0-9]+", "", t.lower())
-        if "/story/" in r.url:
+        if re.search(r"/story/(?!submit|all\b)", r.url):
             return r.url
         for a in soup.find_all("a", href=re.compile("/story/")):
             if flat(title) in flat(a.get_text()) or flat(title)[:40] in flat(a["href"]):
                 return urljoin(r.url, a["href"])
         return ""
+
+
+class StepSite(Site):
+    """Pligg/Plikli sites: the address first, then the text, then a preview to confirm. Every step is a form with a
+    hidden "phase"; the public lists of the account tell which stories wait and which are published."""
+    needed = {"url"}
+
+    def own_list(self, name: str) -> dict[str, str]:
+        """Stories of this account in its public list "new" or "published": title -> address."""
+        r, soup = self.open("GET", urljoin(self.a["base"], f"user/{self.a['user']}/{name}/"))
+        links = [a for box in soup.select("div.stories .title h2") for a in box.find_all("a", href=True)]
+        return {flat(a.get_text()): urljoin(r.url, a["href"]) for a in links}
+
+    def approved(self, title: str) -> bool:
+        return flat(title) in self.own_list("published")
+
+    @staticmethod
+    def step(soup):
+        return next((f for f in soup.find_all("form") if f.find("input", attrs={"name": "phase"})), None)
+
+    def post(self, page: dict, text: dict) -> str:
+        at, form, _ = self.submit_form()
+        values = {"url": page["url"], "title": text["title"], "description": text["description"], "tags": ", ".join(text["tags"])}
+        titled, seen = False, set()
+        for _ in range(4):
+            phase = form.find("input", attrs={"name": "phase"}).get("value")
+            if phase in seen:
+                raise SiteProblem(f"the site stayed at step {phase}: {self.complaint(soup)}")
+            seen.add(phase)
+            if CAPTCHA.search(str(form)):
+                raise Blocked("the submit form has a captcha, this site cannot be automated")
+            fields, data = map_form(form), defaults(form)
+            for key, e in fields.items():
+                if phase != "1" and key == "url":
+                    continue
+                data[e["name"]] = pick_category(e, page) if e.name == "select" else values.get(key, "")
+            titled = titled or "title" in fields
+            r, soup = self.open("POST", urljoin(at, form.get("action") or at), data=data, headers={"Referer": at})
+            at, form = r.url, self.step(soup)
+            if form is None:
+                break
+        if not titled:
+            raise SiteProblem(f"the site did not ask for the text: {self.complaint(soup)}")
+        time.sleep(self.wait)
+        for name in ("new", "published"):
+            found = self.own_list(name).get(flat(text["title"]))
+            if found:
+                return found
+        return ""
+
+    @staticmethod
+    def complaint(soup) -> str:
+        box = soup.select_one(".alert, .error, .submit_error, .text-danger")
+        return " ".join((box or soup).get_text(" ").split())[:200]
+
+
+def site_for(account: dict, session: requests.Session | None = None) -> Site:
+    return (StepSite if account.get("kind") == "steps" else Site)(account, session)
+
+
+def waits(site, name: str, history: list[dict], now: datetime) -> str:
+    """Why this site gets no story now: the last one is not published yet. After 30 days without an answer it is free again."""
+    last = max((p for p in history if p["site"] == name and not p.get("refused")), key=lambda p: p["at"], default=None)
+    if not last or now - parse_iso(last["at"]) >= timedelta(days=30) or site.approved(last["title"]):
+        return ""
+    return f"waiting: the story of {last['at'][:10]} is not approved yet"
 
 
 # ---------------------------------------------------------------- memory
@@ -482,7 +567,7 @@ def queue(all_pages: list[dict], history: list[dict], site: str) -> list[dict]:
 def enter(accs: list[dict], make_site, show: bool = False, sleep=time.sleep) -> list[tuple]:
     """Logs in to all sites at the same time: (account, site, form fields, problem) for each. A failed one gets a second try."""
     def one(a: dict) -> tuple:
-        problem = ""
+        problem, site = "", None
         for attempt in range(2):
             if attempt:
                 sleep(45)
@@ -497,6 +582,10 @@ def enter(accs: list[dict], make_site, show: bool = False, sleep=time.sleep) -> 
                 return a, None, {}, str(exc)
             except SiteProblem as exc:
                 problem = str(exc)
+        if show and len(accs) == 1 and site is not None and site.page is not None:  # a form we do not know yet
+            for form in site.page.find_all("form"):
+                print(f"{a['site']}: {outline(form)}")
+            print("LINKS", sorted({x["href"].split("?_")[0] for x in site.page.find_all("a", href=True) if re.search("create|submit|new", x["href"])})[:40])
         return a, None, {}, problem
     with ThreadPoolExecutor(15) as pool:
         return list(pool.map(one, accs))
@@ -521,12 +610,16 @@ def report(state: dict, history: list[dict], problems: dict[str, str], ok: set[s
     return code
 
 
-def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=time.sleep, now: datetime | None = None,
+def run(settings: dict, dry_run: bool = False, ai=None, make_site=site_for, sleep=time.sleep, now: datetime | None = None,
         only: str = "") -> int:
     conf = settings["publishing"]["bookmarks"]
     accs = [a for a in all_accounts(conf) if only in ("", "all") or a["site"] in re.split(r"[\s,]+", only)]
     for a in accs:
         print(f"::add-mask::{a['password']}")
+        if "@" in a["user"]:
+            print(f"::add-mask::{a['user']}")
+    if not dry_run:
+        accs = [a for a in accs if not a.get("off")]  # "off": only its login and form are looked at, in a dry run
     state, archive = load_state()
     posts = state["posts"]
     all_pages = pages(read_json(TOOLS_PATH, {}), read_json(KEYWORDS_PATH, {}))
@@ -559,16 +652,26 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
     tz = ZoneInfo(settings["schedule"].get("timezone", "UTC"))
     weekly = {s.replace("www.", "") for s in conf.get("weekly_sites", [])}
     left = {a["site"]: 1 if only else int(week_over(state, a["site"], clock)) if a["site"] in weekly
-            else allowance(posts, a["site"], conf, tz, clock) for a in accs}
+            else allowance(posts, a["site"], {**conf, "per_day": a.get("per_day", conf["per_day"])}, tz, clock) for a in accs}
     for name in weekly & {s for s, n in left.items() if n}:
         state.setdefault("weekly", {})[name] = clock.isoformat(timespec="seconds")
     problems, ok, live = {}, set(), []
     for a, site, _, problem in enter([a for a in accs if left[a["site"]]], make_site, sleep=sleep):
         if problem:
             problems[a["site"]] = problem
-        else:
-            live.append({"name": a["site"], "site": site, "left": left[a["site"]], "bad": 2 if a["site"] in weekly else 0,
-                         "todo": queue(all_pages, archive + posts, a["site"])})
+            continue
+        if a.get("approval"):
+            try:
+                reason = waits(site, a["site"], archive + posts, clock)
+            except SiteProblem as exc:
+                problems[a["site"]] = str(exc)
+                continue
+            if reason:
+                print(f"::notice::{a['site']}: {reason}")
+                ok.add(a["site"])
+                continue
+        live.append({"name": a["site"], "site": site, "left": left[a["site"]], "bad": 2 if a["site"] in weekly or a.get("approval") else 0,
+                     "todo": queue(all_pages, archive + posts, a["site"])})
 
     ai_down = ""
     while live and not ai_down:  # one post per site, a pause, then the next round
@@ -587,14 +690,14 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
                 ai_down = str(exc)
                 break
             else:
-                story, problem = "", ""
+                story, problem, refused = "", "", False
                 try:
                     story = item["site"].post(page, text)
                     problem = "" if story else f"sent {page['url']} but the story was not found on the site"
                 except SiteProblem as exc:
-                    problem = str(exc)
+                    problem, refused = str(exc), True
                 posts.append({"site": name, "url": page["url"], **text, "story": story, "at": utc_now_iso(),
-                              **({"problem": problem} if problem else {})})
+                              **({"problem": problem} if problem else {}), **({"refused": True} if refused else {})})
                 write_json(LOG_PATH, state)
                 if story:
                     log.info("%s: %s -> %s", name, page["url"], story)
