@@ -3,7 +3,7 @@
 Sites and username: publishing.bookmarks in config/settings.json. Password: the secret BOOKMARK_PASSWORD.
 A site with its own login goes into the optional secret BOOKMARK_ACCOUNTS, one per line: site | username | password
 Any site that runs the same script (login at /login, form at /submit) can be added.
-Sites with other addresses or steps are in "more_sites" (password: the secret BOOKMARK_PASSWORD_2, one post a day each).
+Sites with other addresses or steps are in "more_sites" (password: the secret BOOKMARK_PASSWORD_2, one post every "every_days" days each).
 "approval": true = the next story is written only after the site has published the last one.
 It never ends: when a site has had every page, a new round starts with the page shared longest ago. Every title and
 description is new and targets the page's keyword (config/keywords.json); texts that repeat older ones are rejected.
@@ -135,6 +135,12 @@ def week_over(state: dict, site: str, now: datetime) -> bool:
     """Weekly sites get one try for one post every 7 days, whether it worked or not."""
     last = state.get("weekly", {}).get(site)
     return not last or now - parse_iso(last) >= timedelta(days=7)
+
+
+def rested(posts: list[dict], account: dict, tz: ZoneInfo, now: datetime) -> bool:
+    """True when "every_days" days have passed since the last story. One that was sent but is not public yet counts too."""
+    sent = [parse_iso(p["at"]) for p in posts if p["site"] == account["site"] and not p.get("refused")]
+    return not sent or (now.astimezone(tz).date() - max(sent).astimezone(tz).date()).days >= account.get("every_days", 0)
 
 
 def shingles(text: str, n: int = 6) -> set[tuple]:
@@ -652,6 +658,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=site_for, slee
     tz = ZoneInfo(settings["schedule"].get("timezone", "UTC"))
     weekly = {s.replace("www.", "") for s in conf.get("weekly_sites", [])}
     left = {a["site"]: 1 if only else int(week_over(state, a["site"], clock)) if a["site"] in weekly
+            else 0 if not rested(posts, a, tz, clock)
             else allowance(posts, a["site"], {**conf, "per_day": a.get("per_day", conf["per_day"])}, tz, clock) for a in accs}
     for name in weekly & {s for s, n in left.items() if n}:
         state.setdefault("weekly", {})[name] = clock.isoformat(timespec="seconds")
@@ -670,7 +677,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=site_for, slee
                 print(f"::notice::{a['site']}: {reason}")
                 ok.add(a["site"])
                 continue
-        live.append({"name": a["site"], "site": site, "left": left[a["site"]], "bad": 2 if a["site"] in weekly or a.get("approval") else 0,
+        live.append({"name": a["site"], "site": site, "left": left[a["site"]], "bad": 2 if a["site"] in weekly or a.get("every_days") else 0,
                      "todo": queue(all_pages, archive + posts, a["site"])})
 
     ai_down = ""

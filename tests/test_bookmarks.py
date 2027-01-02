@@ -298,7 +298,7 @@ def test_next_story_waits_for_the_approval(go, monkeypatch, capsys):
     monkeypatch.setenv("BOOKMARK_PASSWORD_2", "pw")
     monkeypatch.setitem(CONF["publishing"]["bookmarks"], "username", "me")
     monkeypatch.setitem(CONF["publishing"]["bookmarks"], "more_sites", [
-        {"site": "s.example", "login": "login/", "submit": "submit/", "kind": "steps", "approval": True, "per_day": 1}])
+        {"site": "s.example", "login": "login/", "submit": "submit/", "kind": "steps", "approval": True, "per_day": 1, "every_days": 2}])
     web = Steps()
     run = lambda days: bp.run(CONF, ai=AI(), make_site=lambda a: bp.site_for(a, web), sleep=lambda s: None, now=NOON + bp.timedelta(days=days))  # noqa: E731
     assert run(0) == 0 and len(web.new) == 1 and web.trail == ["1", "2", "3"]
@@ -337,3 +337,13 @@ def test_plain_form_and_front_page_check(go, monkeypatch):
     assert len(sent) == 1 and sent[0]["tok"] == "t1" and sent[0]["submit"] == "Go"
     post = json.loads(bp.LOG_PATH.read_text(encoding="utf-8"))["posts"][0]
     assert post["story"] == "https://h.example/story/x" and "https://h.example/story/x" not in asked
+
+
+def test_one_story_every_two_days():
+    tz, a = ZoneInfo("Asia/Karachi"), {"site": "b", "every_days": 2}
+    day = lambda n: NOON + bp.timedelta(days=n)  # noqa: E731
+    sent = {"site": "b", "at": NOON.isoformat(), "story": ""}  # sent, not public yet: counts
+    assert bp.rested([], a, tz, day(0))
+    assert [bp.rested([sent], a, tz, day(n)) for n in (0, 1, 2)] == [False, False, True]
+    assert bp.rested([{**sent, "refused": True}], a, tz, day(0))  # never saved by the site: the next run tries again
+    assert bp.rested([sent], {"site": "b"}, tz, day(0))  # the old sites keep their own pace
