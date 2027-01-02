@@ -1843,5 +1843,17 @@
       "at": "2027-01-02T08:06:55+00:00"
     }
   ],
-  "sites": {}
+  "sites": {},
+  "weekly": {
+    "freebookmarkingsite.com": "2027-01-02T09:21:20+00:00",
+    "newsocialbookmarkingsite.com": "2027-01-02T09:21:20+00:00",
+    "bookmarkingfree.com": "2027-01-02T09:21:20+00:00",
+    "starbookmarking.com": "2027-01-02T09:21:20+00:00",
+    "ybookmarking.com": "2027-01-02T09:21:20+00:00",
+    "fastbookmarkings.com": "2027-01-02T09:21:20+00:00",
+    "ubookmarking.com": "2027-01-02T09:21:20+00:00",
+    "social-bookmarkingsites.com": "2027-01-02T09:21:20+00:00",
+    "mbookmarking.com": "2027-01-02T09:21:20+00:00",
+    "free-socialbookmarking.com": "2027-01-02T09:21:20+00:00"
+  }
 }
