@@ -1,0 +1,91 @@
+{
+  "title": "How to Format XML: Clean Indents and Quick Error Checks",
+  "subtitle": "A step-by-step checklist to clean messy tags, spot broken lines, and keep your data intact.",
+  "description": "Learn how to format XML cleanly, check broken tags by line and column, and keep comments intact without exposing your data.",
+  "tags": [
+    "XML",
+    "Developer Tools",
+    "Data Formatting",
+    "Web Development"
+  ],
+  "tool": "XML Formatter",
+  "tool_url": "https://denwix.com/xml-formatter/",
+  "angle": "quick checklist for getting good results",
+  "focus_keyword": "format XML",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "format XML",
+    "density": 0.84,
+    "uses": 10,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 75.949543804176,
+    "band": "Fairly easy",
+    "kind": "ok",
+    "fk": 5.819463991713462,
+    "fog": 7.524356975412964,
+    "smog": 8.163033113206343,
+    "ari": 6.376150575151282,
+    "wps": 12.694117647058823,
+    "spw": 1.3948100092678406,
+    "words": 1079,
+    "sentences": 85,
+    "poly_pct": 6.116774791473587,
+    "long": []
+  },
+  "generated_at": "2027-01-02T10:54:09+00:00",
+  "words": 1271,
+  "platform": "a1articles",
+  "variant_of": "articles/xml-formatter/2027-01-02-how-to-format-xml-files-in-a-clean-data-workflow",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "XML Formatter",
+        "url": "https://denwix.com/xml-formatter/"
+      },
+      {
+        "anchor": "JSON Formatter",
+        "url": "https://denwix.com/json-formatter/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "SQL Formatter",
+        "url": "https://denwix.com/sql-formatter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "XML Formatter tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "XML Formatter working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "XML Formatter guide section on Denwix with the \"See the XML Formatter at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "XML Formatter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
