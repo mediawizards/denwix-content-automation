@@ -649,7 +649,7 @@ class ArticlesHubb(Platform):
             js = self.s.get(f"{self.SITE}/{re.search(r'main-[A-Za-z0-9]+[.]js', page)[0]}", timeout=TIMEOUT, headers=UA).text
             part = js[js.index("firebaseConfig:{"):][:1500]
             self.conf = {k: re.search(k + r':"([^"]+)"', part)[1]
-                         for k in ("apiKey", "projectId", "appwriteEndpoint", "appwriteProjectId", "storageBucketId")}
+                         for k in ("apiKey", "projectId")}
         return self.conf
 
     def login(self) -> str:
@@ -685,22 +685,6 @@ class ArticlesHubb(Platform):
         resp.raise_for_status()
         return any("document" in r for r in resp.json())
 
-    def upload(self, cover_url: str) -> tuple[str, str]:
-        """The cover as the post's own picture (the site takes up to 1 MB): (file id, address), empty when it did not work."""
-        try:
-            data, c = fetch_image(self.s, cover_url) if cover_url else None, self.config()
-            if not data or len(data) > 1024 * 1024:
-                return "", ""
-            resp = self.s.post(f"{c['appwriteEndpoint']}/storage/buckets/{c['storageBucketId']}/files", timeout=TIMEOUT,
-                               headers={"X-Appwrite-Project": c["appwriteProjectId"]}, data={"fileId": "unique()"},
-                               files={"file": (cover_url.rsplit("/", 1)[-1], data)})
-            resp.raise_for_status()
-            fid = resp.json()["$id"]
-            return fid, f"{c['appwriteEndpoint']}/storage/buckets/{c['storageBucketId']}/files/{fid}/view?project={c['appwriteProjectId']}"
-        except (requests.RequestException, ValueError, KeyError) as exc:
-            log.warning("articleshubb: cover not uploaded (%s), it goes into the text", exc.__class__.__name__)
-            return "", ""
-
     def publish(self, post: dict) -> PublishResult:
         problem = self.login()
         if problem:
@@ -708,16 +692,18 @@ class ArticlesHubb(Platform):
         slug = slugify(post["title"])[:80].strip("-")
         if self.find(slug):
             slug = f"{slug}-{datetime.now(timezone.utc):%Y%m%d}"
-        fid, image = self.upload(post.get("cover_url", ""))
         content = post["html"]
         if post.get("tool_url"):  # owner 2027-01-02: 3 backlinks to the tool in every article
             content = set_tool_links(content, post.get("tool", ""), post["tool_url"])
-        if not fid and post.get("cover_url", "").startswith("https://"):
+        # The site's styles show h2/h3 like normal text and drop style attributes: bold keeps them visible as headings.
+        content = re.sub(r"<(h[23])>(.*?)</\1>", r"<\1><strong>\2</strong></\1>", content, flags=re.S)
+        image = post.get("cover_url", "") if post.get("cover_url", "").startswith("https://") else ""
+        if image:  # the site's own picture store refuses scripts, so the cover stays on the Denwix repo
             content = to_html(f"![{re.sub(r'[][]', '', post['title'])}]({post['cover_url']})") + content
         text = {"title": post["title"], "slug": slug, "content": content, "authorId": self.auth["uid"],
                 "categoryName": "Technology", "categorySlug": "technology"}
         fields = {k: {"stringValue": v} for k, v in text.items()}
-        fields |= {k: {"stringValue": v} if v else {"nullValue": None} for k, v in (("imageFileId", fid), ("imageUrl", image))}
+        fields |= {k: {"stringValue": v} if v else {"nullValue": None} for k, v in (("imageFileId", ""), ("imageUrl", image))}
         doc = f"{self.docs()}/posts/{secrets.token_hex(10)}"
         resp = self.s.post(f"https://firestore.googleapis.com/v1/{self.docs()}:commit", timeout=TIMEOUT,
                            headers={"Authorization": f"Bearer {self.auth['token']}"},
