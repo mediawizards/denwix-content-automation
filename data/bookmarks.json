@@ -1887,6 +1887,21 @@
       "at": "2027-01-02T10:47:38+00:00",
       "problem": "the text form was not taken (empty text field, tags over 40 characters)",
       "refused": true
+    },
+    {
+      "site": "fearsteve.com",
+      "url": "https://denwix.com/blog/css-minifier-benchmark/",
+      "title": "Best CSS Minifier Test: 18 Tools Ranked by File Size",
+      "description": "The best CSS minifier helps developers choose a fast, size-efficient tool for daily stylesheet optimization. This benchmark ran 18 minifiers on eight real-world CSS files, measuring raw and GZIP sizes and visual fidelity in Chrome. The top performer reduced total bytes to 1,304,589, beating the next option by 10.9%. Use these results to streamline your build pipeline and keep page loads minimal.",
+      "tags": [
+        "best css minifier",
+        "css optimization",
+        "minification benchmark",
+        "web performance"
+      ],
+      "story": "",
+      "at": "2027-01-02T11:39:24+00:00",
+      "problem": "sent https://denwix.com/blog/css-minifier-benchmark/ but the story was not found on the site"
     }
   ],
   "sites": {
@@ -1896,7 +1911,7 @@
     },
     "fearsteve.com": {
       "since": "2027-01-02T10:46:45+00:00",
-      "problem": "sent https://denwix.com/blog/js-minifier-benchmark/ but the story was not found on the site"
+      "problem": "sent https://denwix.com/blog/css-minifier-benchmark/ but the story was not found on the site"
     },
     "1look4.com": {
       "since": "2027-01-02T10:56:27+00:00",
