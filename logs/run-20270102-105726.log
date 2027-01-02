@@ -1,0 +1,43 @@
+2027-01-02T10:57:26Z INFO    [main] Run started (dry_run=False) log=run-20270102-105726.log
+2027-01-02T10:57:43Z INFO    [scanner] Discovered 235 relevant URLs
+2027-01-02T10:57:43Z INFO    [scanner] Scan done: 0 pages fetched, 179 tools, 56 site articles
+2027-01-02T10:57:43Z INFO    [main] Platform articles waiting: 11, this run writes up to 1
+2027-01-02T10:57:45Z INFO    [main] === Own a1articles article for XML Formatter | angle: explain the underlying concept, then show how the tool applies it
+2027-01-02T10:57:48Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2027-01-02T10:58:27Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 21s
+2027-01-02T11:04:14Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 3)
+2027-01-02T11:04:14Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase (or all its words) in at least two '## ' headings; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.32%, 4 uses); readability: Flesch Reading Ease 44 (Hard), needs 60+; 18% of words have 3+ syllables
+2027-01-02T11:04:24Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 13s
+2027-01-02T11:08:01Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 2)
+2027-01-02T11:08:01Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.43%, 5 uses); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-02T11:11:07Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:11:07Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.26%, 3 uses); readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-02T11:13:07Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:13:07Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-02T11:13:07Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 52 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-02T11:13:23Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:13:23Z WARNING [main] Draft 'How to Format XML Files and Fix Parser Errors – Denwix' too similar to 'How to Fix Redirect Chains and Route Errors – Denwix' (attempt 1)
+2027-01-02T11:18:50Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:18:50Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 47 (Hard), needs 60+; 17% of words have 3+ syllables
+2027-01-02T11:18:53Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 1/5 in 11s
+2027-01-02T11:19:11Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 2/5 in 20s
+2027-01-02T11:19:33Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 3/5 in 42s
+2027-01-02T11:23:38Z WARNING [gemini] Gemini gemini-3.8-flash transient error 503 (ServerError); retry 4/5 in 81s
+2027-01-02T11:26:24Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 5)
+2027-01-02T11:26:24Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.17%, 3 uses); readability: Flesch Reading Ease 51 (Fairly hard), needs 60+; 16% of words have 3+ syllables; readability: 5 sentences run past 25 words (max 3)
+2027-01-02T11:26:46Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:26:46Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-02T11:27:30Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:27:30Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-02T11:27:30Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 15% of words have 3+ syllables
+2027-01-02T11:28:45Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:28:45Z INFO    [gemini] Readability pass 2/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-02T11:29:03Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T11:29:03Z WARNING [gemini] Readability still short after 2 passes, publishing best version: readability: Flesch Reading Ease 57 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2027-01-02T11:29:09Z INFO    [backlinks] Removed link https://denwix.com/xml-formatter/ (link limit reached)
+2027-01-02T11:29:10Z INFO    [cover] Cover image saved (55 KB)
+2027-01-02T11:29:18Z INFO    [checker] Check note: readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 13% of words have 3+ syllables
+2027-01-02T11:29:18Z INFO    [checker] Pre-publish check PASSED (0 errors, 1 warnings)
+2027-01-02T11:29:29Z INFO    [main] Own article on a1articles: https://www.a1articles.com/news/xml-formatter-how-to-format-and-validate-xml
+2027-01-02T11:29:49Z INFO    [scheduler] Articles to create this run: 0
+2027-01-02T11:29:49Z INFO    [main] Nothing to do this run
