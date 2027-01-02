@@ -1841,9 +1841,63 @@
       ],
       "story": "https://www.socialbookmarkingwebsite.com/story/decibel-meter-browser-tool-for-quick-noise-level-checks",
       "at": "2027-01-02T08:06:55+00:00"
+    },
+    {
+      "site": "urlsuggest.com",
+      "url": "https://denwix.com/ascii-art-generator/",
+      "title": "ASCII Art Generator: Simple tool to turn images or text into ASCII art",
+      "description": "The ascii art generator is ideal for beginners who want to create text-based pictures without any coding. This web app lets you upload an image or type text, select a character set and width, then instantly produces ASCII art you can copy, download as PNG or view as a TXT file. It supports multiple export formats and works directly in the browser.",
+      "tags": [
+        "ascii art generator",
+        "ASCII",
+        "image to text",
+        "online tool"
+      ],
+      "story": "",
+      "at": "2027-01-02T10:47:03+00:00",
+      "problem": "the second form is not understood: action=/story/create method=post enctype=None\n  input hidden name=_csrf\n  textarea  name=Story[link_title] value=None  maxlength=None\n  select  name=Story[link_category] options=0=all; 1=News; 2=Health; 3=Design; 4=Tech; 5=Gadgets; 6=Business; 7=Travel; 8=Web; 9=SEO; 10=Events; 11=Blogging; 12=Wordpress; 13=How to; 14=Shopping; 15=Online; 16=Software\n  textarea  name=Story[link_content] value=None  maxlength=None\n  input text name=Story[verifyCode] value=None  maxlength=None\n  input hidden name=Story[link_url]\n  button submit name=None value=None  maxlength=None\n  script https://www.googletagmanager.com/gtag/js?id=UA-11564248-8\n  script https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3276032096694854\n  script /assets/f77fe0d0/jquery.js\n  script /assets/7e50d485/yii.js\n  script /assets/7e50d485/yii.validation.js\n  script /assets/7e50d485/yii.captcha.js\n  scrip",
+      "refused": true
+    },
+    {
+      "site": "99bookmarking.com",
+      "url": "https://denwix.com/password-generator/",
+      "title": "Password Generator for Students: Free Strong Random Passwords",
+      "description": "A password generator that lets students create secure, random passwords directly in the browser. It offers up to 64 characters, requires no account, and ensures nothing is transmitted online. Ideal for protecting school accounts, the tool also includes a checker to evaluate password strength instantly.",
+      "tags": [
+        "password generator",
+        "random passwords",
+        "online security",
+        "student tools"
+      ],
+      "story": "https://99bookmarking.com/story/password-generator-for-students-free-strong-random-passwords",
+      "at": "2027-01-02T10:47:08+00:00"
+    },
+    {
+      "site": "fearsteve.com",
+      "url": "https://denwix.com/blog/js-minifier-benchmark/",
+      "title": "JS Minifier Comparison: Denwix yields smallest total output",
+      "description": "This JS minifier comparison helps developers choose a tool that keeps bundle size low while preserving functionality. The benchmark tests eight JavaScript libraries across 15 minifiers, showing Denwix produces the smallest combined file size of 657,126 bytes and the lowest GZIP size of 227,355 bytes. It also maintains correct execution for all libraries, making it a reliable choice for projects where performance and correctness matter.",
+      "tags": [
+        "js minifier comparison",
+        "javascript minification",
+        "bundle size",
+        "benchmark"
+      ],
+      "story": "",
+      "at": "2027-01-02T10:47:38+00:00",
+      "problem": "sent https://denwix.com/blog/js-minifier-benchmark/ but the story was not found on the site"
     }
   ],
-  "sites": {},
+  "sites": {
+    "urlsuggest.com": {
+      "since": "2027-01-02T10:46:45+00:00",
+      "problem": "the second form is not understood: action=/story/create method=post enctype=None\n  input hidden name=_csrf\n  textarea  name=Story[link_title] value=None  maxlength=None\n  select  name=Story[link_category] options=0=all; 1=News; 2=Health; 3=Design; 4=Tech; 5=Gadgets; 6=Business; 7=Travel; 8=Web; 9=SE"
+    },
+    "fearsteve.com": {
+      "since": "2027-01-02T10:46:45+00:00",
+      "problem": "sent https://denwix.com/blog/js-minifier-benchmark/ but the story was not found on the site"
+    }
+  },
   "weekly": {
     "freebookmarkingsite.com": "2027-01-02T09:21:20+00:00",
     "newsocialbookmarkingsite.com": "2027-01-02T09:21:20+00:00",
