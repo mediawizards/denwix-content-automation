@@ -97,5 +97,43 @@
       "file": "full-page.png",
       "alt": "XML Formatter on Denwix: full page view including the tool and its guide"
     }
-  ]
+  ],
+  "prepublish_check": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "readability: Flesch Reading Ease 58 (Fairly hard), needs 60+; 13% of words have 3+ syllables"
+    ],
+    "checked": [
+      "title/description/tags",
+      "length/structure",
+      "readability 58",
+      "originality",
+      "images",
+      "links",
+      "Yoast SEO for 'format and validate XML': density 0.57%, 7 uses"
+    ],
+    "originality": {
+      "max_overlap_with_own_articles": 0.004,
+      "closest": "2027-01-02-how-web-developers-format-xml-files-and-fix-parser-errors",
+      "longest_run_copied_from_site": 0,
+      "overlap_with_site": 0.0
+    },
+    "yoast": {
+      "ok": true,
+      "focus_keyphrase": "format and validate XML",
+      "density": 0.57,
+      "uses": 7,
+      "checks": {
+        "keyphrase_in_title": true,
+        "keyphrase_in_meta": true,
+        "keyphrase_in_first_paragraph": true,
+        "keyphrase_in_2plus_subheadings": true,
+        "density_ok": true,
+        "meta_length_ok": true
+      },
+      "gaps": [],
+      "warnings": []
+    }
+  }
 }
