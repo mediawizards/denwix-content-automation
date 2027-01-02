@@ -1896,6 +1896,22 @@
     "fearsteve.com": {
       "since": "2027-01-02T10:46:45+00:00",
       "problem": "sent https://denwix.com/blog/js-minifier-benchmark/ but the story was not found on the site"
+    },
+    "1look4.com": {
+      "since": "2027-01-02T10:56:27+00:00",
+      "problem": "no answer on GET /user/sign-in/login (ConnectTimeout)"
+    },
+    "sharedais.com": {
+      "since": "2027-01-02T10:56:27+00:00",
+      "problem": "no answer on GET /user/sign-in/login (ConnectTimeout)"
+    },
+    "justpep.com": {
+      "since": "2027-01-02T10:56:27+00:00",
+      "problem": "no answer on GET /user/sign-in/login (ConnectTimeout)"
+    },
+    "coolpot.com": {
+      "since": "2027-01-02T10:56:27+00:00",
+      "problem": "no answer on GET /user/sign-in/login (ConnectTimeout)"
     }
   },
   "weekly": {
