@@ -1,0 +1,91 @@
+{
+  "title": "Format XML Files Without Losing Data: 5 Common Myths",
+  "subtitle": "Learn how to format XML files safely without losing comments, altering CDATA sections, or exposing sensitive data online.",
+  "description": "Need to format XML files without errors? Discover how indentation works, why files break, and how to keep comments and CDATA safe.",
+  "tags": [
+    "XML",
+    "XML Formatter",
+    "Data Formatting",
+    "Web Development"
+  ],
+  "tool": "XML Formatter",
+  "tool_url": "https://denwix.com/xml-formatter/",
+  "angle": "frequently misunderstood points, clarified",
+  "focus_keyword": "format XML files",
+  "yoast": {
+    "ok": true,
+    "focus_keyphrase": "format XML files",
+    "density": 0.94,
+    "uses": 13,
+    "checks": {
+      "keyphrase_in_title": true,
+      "keyphrase_in_meta": true,
+      "keyphrase_in_first_paragraph": true,
+      "keyphrase_in_2plus_subheadings": true,
+      "density_ok": true,
+      "meta_length_ok": true
+    },
+    "gaps": [],
+    "warnings": []
+  },
+  "readability": {
+    "ok": true,
+    "ease": 66.47784313725492,
+    "band": "Plain English",
+    "kind": "ok",
+    "fk": 6.636204647343572,
+    "fog": 7.92196859831403,
+    "smog": 8.769377214714144,
+    "ari": 6.928599439775912,
+    "wps": 10.663865546218487,
+    "spw": 1.5311268715524036,
+    "words": 1269,
+    "sentences": 119,
+    "poly_pct": 9.141055949566589,
+    "long": []
+  },
+  "generated_at": "2027-01-02T09:05:56+00:00",
+  "words": 1461,
+  "platform": "articleshubb",
+  "variant_of": "articles/xml-formatter/2027-01-02-how-to-format-xml-files-in-a-clean-data-workflow",
+  "model": "gemini-3.8-flash",
+  "links": {
+    "kept": [
+      {
+        "anchor": "XML Formatter",
+        "url": "https://denwix.com/xml-formatter/"
+      },
+      {
+        "anchor": "JSON Formatter",
+        "url": "https://denwix.com/json-formatter/"
+      },
+      {
+        "anchor": "HTML Formatter",
+        "url": "https://denwix.com/html-formatter/"
+      },
+      {
+        "anchor": "SQL Formatter",
+        "url": "https://denwix.com/sql-formatter/"
+      }
+    ],
+    "removed": []
+  },
+  "screenshots": [
+    {
+      "file": "tool-interface.png",
+      "alt": "XML Formatter tool interface on Denwix with main tool area and the Format button highlighted"
+    },
+    {
+      "file": "tool-panel.png",
+      "alt": "XML Formatter working area on Denwix with the Format button highlighted"
+    },
+    {
+      "file": "page-guide.png",
+      "alt": "XML Formatter guide section on Denwix with the \"See the XML Formatter at Work, Start to Finish\" heading highlighted"
+    },
+    {
+      "file": "full-page.png",
+      "alt": "XML Formatter on Denwix: full page view including the tool and its guide"
+    }
+  ]
+}
