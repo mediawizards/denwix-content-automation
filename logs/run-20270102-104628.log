@@ -1,0 +1,20 @@
+2027-01-02T10:46:28Z INFO    [main] Run started (dry_run=False) log=run-20270102-104628.log
+2027-01-02T10:46:44Z INFO    [scanner] Discovered 235 relevant URLs
+2027-01-02T10:46:44Z INFO    [scanner] Scan done: 0 pages fetched, 179 tools, 56 site articles
+2027-01-02T10:46:44Z INFO    [main] Platform articles waiting: 11, this run writes up to 1
+2027-01-02T10:46:47Z INFO    [main] === Own a1articles article for XML Formatter | angle: quick checklist for getting good results
+2027-01-02T10:50:03Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T10:50:03Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.39%, 5 uses); readability: Flesch Reading Ease 48 (Hard), needs 60+; 16% of words have 3+ syllables
+2027-01-02T10:51:14Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T10:51:14Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 5 uses); readability: Flesch Reading Ease 55 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-02T10:51:54Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T10:51:54Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-02T10:52:58Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T10:52:58Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-02T10:52:58Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 56 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-02T10:54:02Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T10:54:09Z INFO    [cover] Cover image saved (59 KB)
+2027-01-02T10:54:19Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2027-01-02T10:54:27Z WARNING [main] Own article for a1articles not published: a1articles: The slug field is required.
+2027-01-02T10:54:47Z INFO    [scheduler] Articles to create this run: 0
+2027-01-02T10:54:47Z INFO    [main] Nothing to do this run
