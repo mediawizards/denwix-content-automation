@@ -120,7 +120,7 @@ def allowance(posts: list[dict], site: str, conf: dict, tz: ZoneInfo, now: datet
     local = (now or utc_now()).astimezone(tz)
     today = sum(p["site"] == site and bool(p.get("story", "x")) and parse_iso(p["at"]).astimezone(tz).date() == local.date() for p in posts)
     share = min(1.0, max(0.0, (local.hour - 5) / 15))
-    return max(0, min(math.ceil(conf.get("site_per_day", {}).get(site, conf["per_day"]) * share) - today, conf["max_per_run"]))
+    return max(0, min(math.ceil(conf["per_day"] * share) - today, conf["max_per_run"]))
 
 
 # ---------------------------------------------------------------- text

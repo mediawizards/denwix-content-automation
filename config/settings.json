@@ -117,7 +117,7 @@
     "same_day_tool_similarity_threshold": 0.6
   },
   "publishing": {
-    "bookmarks": {"enabled": true, "per_day": 3, "site_per_day": {"bookmarkingfree.com": 1, "mbookmarking.com": 1, "fastbookmarkings.com": 1, "newsocialbookmarkingsite.com": 1, "starbookmarking.com": 1, "ubookmarking.com": 1, "ybookmarking.com": 1, "freebookmarkingsite.com": 1, "free-socialbookmarking.com": 1, "social-bookmarkingsites.com": 1}, "max_per_run": 4, "pause_seconds": 60, "username": "denwix", "skipped_sites": "pbookmarking.com and abookmarking.com show a browser check to scripts", "sites": ["www.bookmarkingfree.com", "www.mbookmarking.com", "fastbookmarkings.com", "www.sbookmarking.com", "www.newsocialbookmarkingsite.com", "www.starbookmarking.com", "www.realbookmarking.com", "www.letsdobookmark.com", "www.ubookmarking.com", "www.ybookmarking.com", "www.freewebmarks.com", "www.freebookmarkingsite.com", "www.free-socialbookmarking.com", "www.socialbookmarkingwebsite.com", "www.social-bookmarkingsites.com"]},
+    "bookmarks": {"enabled": true, "per_day": 3, "max_per_run": 4, "pause_seconds": 60, "username": "denwix", "skipped_sites": "pbookmarking.com and abookmarking.com show a browser check to scripts", "sites": ["www.sbookmarking.com", "www.realbookmarking.com", "www.letsdobookmark.com", "www.freewebmarks.com", "www.socialbookmarkingwebsite.com"]},
     "misskey": {
       "enabled": true,
       "instance": "https://misskey.io",

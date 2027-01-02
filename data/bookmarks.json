@@ -1703,56 +1703,5 @@
       "at": "2027-01-01T11:49:11+00:00"
     }
   ],
-  "sites": {
-    "bookmarkingfree.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "mbookmarking.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "fastbookmarkings.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "newsocialbookmarkingsite.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "starbookmarking.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "ubookmarking.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "ybookmarking.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "freebookmarkingsite.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "free-socialbookmarking.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    },
-    "social-bookmarkingsites.com": {
-      "since": "2026-12-28T12:16:12+00:00",
-      "problem": "HTTP 401 on GET /login, server nginx: Security Verification Please enable JavaScript and cookies to continue. To access this website, please wait while we complete a security check. Loading... I'm n",
-      "alerted": "2026-12-30T11:10:34+00:00"
-    }
-  }
+  "sites": {}
 }
