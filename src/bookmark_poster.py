@@ -581,14 +581,14 @@ def enter(accs: list[dict], make_site, show: bool = False, sleep=time.sleep) -> 
                 site = make_site(a)
                 site.login()
                 _, form, fields = site.submit_form()
-                if show and len(accs) == 1:
+                if show:
                     print(f"{a['site']}: {outline(form)}")
                 return a, site, fields, ""
             except Blocked as exc:
                 return a, None, {}, str(exc)
             except SiteProblem as exc:
                 problem = str(exc)
-        if show and len(accs) == 1 and site is not None and site.page is not None:  # a form we do not know yet
+        if show and site is not None and site.page is not None:  # a form we do not know yet
             for form in site.page.find_all("form"):
                 print(f"{a['site']}: {outline(form)}")
             print("LINKS", sorted({x["href"].split("?_")[0] for x in site.page.find_all("a", href=True) if re.search("create|submit|new", x["href"])})[:40])
@@ -646,7 +646,7 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=site_for, slee
                 print(f"{a['site']}: login OK, form fields {({k: e['name'] for k, e in fields.items()})}")
         if not accs:
             print("::notice::No logins yet: add the secret BOOKMARK_PASSWORD")
-        for page in all_pages[::29][:8]:
+        for page in [] if only else all_pages[::29][:8]:  # a check of named sites needs no AI texts
             print("SAMPLE", page["url"], "|", page["keyword"], "|", json.dumps(write_text(ai, page, archive + posts)))
         return code
 
