@@ -117,7 +117,7 @@
     "same_day_tool_similarity_threshold": 0.6
   },
   "publishing": {
-    "bookmarks": {"enabled": true, "per_day": 3, "max_per_run": 4, "pause_seconds": 60, "username": "denwix", "skipped_sites": "pbookmarking.com and abookmarking.com show a browser check to scripts", "sites": ["www.sbookmarking.com", "www.realbookmarking.com", "www.letsdobookmark.com", "www.freewebmarks.com", "www.socialbookmarkingwebsite.com"]},
+    "bookmarks": {"enabled": true, "per_day": 3, "max_per_run": 4, "pause_seconds": 60, "username": "denwix", "weekly_sites": ["www.bookmarkingfree.com", "www.mbookmarking.com", "fastbookmarkings.com", "www.newsocialbookmarkingsite.com", "www.starbookmarking.com", "www.ubookmarking.com", "www.ybookmarking.com", "www.freebookmarkingsite.com", "www.free-socialbookmarking.com", "www.social-bookmarkingsites.com"], "weekly_note": "Owner 2027-01-02: these show a browser check at the login; one try for one post a week, never worked around.", "skipped_sites": "pbookmarking.com and abookmarking.com show a browser check to scripts", "sites": ["www.sbookmarking.com", "www.realbookmarking.com", "www.letsdobookmark.com", "www.freewebmarks.com", "www.socialbookmarkingwebsite.com"]},
     "misskey": {
       "enabled": true,
       "instance": "https://misskey.io",

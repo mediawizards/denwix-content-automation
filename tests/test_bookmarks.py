@@ -236,3 +236,17 @@ def test_text_rules():
     assert "number" in bp.text_problem({**ok, "title": "Robots.txt test for 5000 companies"}, page, [])
     assert "repeats" in bp.text_problem({**ok, "description": "Robots.txt test " + page["about"]}, page, [])
     assert "repeats" in bp.text_problem(ok, page, [ok["description"]])
+
+
+def test_weekly_site_gets_one_try_a_week(go, monkeypatch, capsys):
+    monkeypatch.setitem(CONF["publishing"]["bookmarks"], "weekly_sites", ["www.b.example"])
+    web = Web()
+    assert go(web) == 0 and go(web) == 0 and len(web.sent) == 1  # one post, the second run leaves it alone
+    state = json.loads(bp.LOG_PATH.read_text(encoding="utf-8"))
+    state["weekly"]["b.example"] = (NOON - bp.timedelta(days=7)).isoformat()
+    write_json(bp.LOG_PATH, state)
+    closed = Web()
+    closed.wall = True
+    assert go(closed) == 0 and go(closed) == 0 and closed.calls == 1  # a closed site: one try, no alert
+    assert "tried again next week" in capsys.readouterr().out
+    assert json.loads(bp.LOG_PATH.read_text(encoding="utf-8"))["sites"] == {}

@@ -1,6 +1,6 @@
 name: Bookmarking sites
 
-# 3 posts a day per site (publishing.bookmarks.per_day), spread out; runs at 08:37, 11:37, 14:37, 17:37, 20:37 and 22:37 Asia/Karachi, late ones catch up.
+# 3 posts a day per site (publishing.bookmarks.per_day), weekly_sites one try a week, spread out; runs at 08:37, 11:37, 14:37, 17:37, 20:37 and 22:37 Asia/Karachi, late ones catch up.
 on:
   schedule:
     - cron: "37 3,6,9,12,15,17 * * *"

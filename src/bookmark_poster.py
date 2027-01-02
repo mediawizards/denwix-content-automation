@@ -90,7 +90,7 @@ def accounts(raw: str) -> list[dict]:
 def all_accounts(conf: dict) -> list[dict]:
     own = accounts(os.environ.get("BOOKMARK_ACCOUNTS", ""))
     password = os.environ.get("BOOKMARK_PASSWORD", "").strip()
-    shared = accounts("\n".join(f"{s} | {conf['username']} | {password}" for s in conf.get("sites", []))) if password else []
+    shared = accounts("\n".join(f"{s} | {conf['username']} | {password}" for s in conf.get("sites", []) + conf.get("weekly_sites", []))) if password else []
     return own + [a for a in shared if a["site"] not in {o["site"] for o in own}]
 
 
@@ -124,6 +124,12 @@ def allowance(posts: list[dict], site: str, conf: dict, tz: ZoneInfo, now: datet
 
 
 # ---------------------------------------------------------------- text
+def week_over(state: dict, site: str, now: datetime) -> bool:
+    """Weekly sites get one try for one post every 7 days, whether it worked or not."""
+    last = state.get("weekly", {}).get(site)
+    return not last or now - parse_iso(last) >= timedelta(days=7)
+
+
 def shingles(text: str, n: int = 6) -> set[tuple]:
     words = re.findall(r"[a-z0-9']+", text.lower())
     return {tuple(words[i:i + n]) for i in range(len(words) - n + 1)}
@@ -551,13 +557,17 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
         print("::notice::Bookmarks are waiting for the secret BOOKMARK_PASSWORD")
         return 0
     tz = ZoneInfo(settings["schedule"].get("timezone", "UTC"))
-    left = {a["site"]: 1 if only else allowance(posts, a["site"], conf, tz, clock) for a in accs}
+    weekly = {s.replace("www.", "") for s in conf.get("weekly_sites", [])}
+    left = {a["site"]: 1 if only else int(week_over(state, a["site"], clock)) if a["site"] in weekly
+            else allowance(posts, a["site"], conf, tz, clock) for a in accs}
+    for name in weekly & {s for s, n in left.items() if n}:
+        state.setdefault("weekly", {})[name] = clock.isoformat(timespec="seconds")
     problems, ok, live = {}, set(), []
     for a, site, _, problem in enter([a for a in accs if left[a["site"]]], make_site, sleep=sleep):
         if problem:
             problems[a["site"]] = problem
         else:
-            live.append({"name": a["site"], "site": site, "left": left[a["site"]], "bad": 0,
+            live.append({"name": a["site"], "site": site, "left": left[a["site"]], "bad": 2 if a["site"] in weekly else 0,
                          "todo": queue(all_pages, archive + posts, a["site"])})
 
     ai_down = ""
@@ -605,6 +615,8 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=Site, sleep=ti
         problems["AI texts"] = ai_down
     elif ok:
         ok.add("AI texts")
+    for name in weekly & set(problems):  # a closed weekly site is expected: no alert
+        print(f"::notice::{name}: {problems.pop(name)} (tried again next week)")
     code = report(state, archive + posts, problems, ok, clock)
     write_json(LOG_PATH, state)
     return code
