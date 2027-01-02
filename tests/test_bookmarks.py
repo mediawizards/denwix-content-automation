@@ -224,6 +224,9 @@ def test_allowance_grows_over_the_day():
         posts += [{"site": "b", "at": at(h).astimezone(timezone.utc).isoformat()}] * n
         total.append(n)
     assert total == [2, 2, 2, 2, 2, 0]
+    one = {**conf, "site_per_day": {"c": 1}}
+    assert bp.allowance([], "c", one, tz, at(8)) == 1 and bp.allowance([], "b", one, tz, at(8)) == 2
+    assert bp.allowance([{"site": "c", "at": at(8).astimezone(timezone.utc).isoformat()}], "c", one, tz, at(22)) == 0
 
 
 def test_text_rules():
