@@ -1,0 +1,26 @@
+2027-01-02T05:08:20Z INFO    [main] Run started (dry_run=False) log=run-20270102-050820.log
+2027-01-02T05:08:37Z INFO    [scanner] Discovered 234 relevant URLs
+2027-01-02T05:08:37Z INFO    [scanner] Scan done: 0 pages fetched, 178 tools, 56 site articles
+2027-01-02T05:08:37Z INFO    [main] Platform articles waiting: 8, this run writes up to 1
+2027-01-02T05:08:37Z INFO    [main] === Own wix article for XML Formatter | angle: troubleshooting guide for typical problems
+2027-01-02T05:09:09Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:09:09Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.33%, 4 uses); readability: Flesch Reading Ease 40 (Hard), needs 60+; 20% of words have 3+ syllables
+2027-01-02T05:09:43Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:09:43Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.45%, 6 uses); readability: Flesch Reading Ease 54 (Fairly hard), needs 60+; 14% of words have 3+ syllables
+2027-01-02T05:10:19Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:10:19Z WARNING [gemini] Draft 3 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.44%, 6 uses)
+2027-01-02T05:10:44Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:10:44Z INFO    [gemini] Yoast fix pass 1 worked
+2027-01-02T05:10:44Z WARNING [main] Draft 'How to Fix XML Errors and Format Broken Files – Denwix' too similar to '2026-12-21-keyword-density-checker-guide-where-it-fits-in-editing (a long passage repeated word for word)' (attempt 1)
+2027-01-02T05:11:25Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:11:25Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.23%, 3 uses); readability: Flesch Reading Ease 47 (Hard), needs 60+; 17% of words have 3+ syllables
+2027-01-02T05:11:48Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:11:48Z WARNING [gemini] Draft 2 needs work: Yoast SEO: use the focus keyphrase in the first paragraph; use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.49%, 6 uses)
+2027-01-02T05:12:28Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:12:28Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 46 (Hard), needs 60+; 18% of words have 3+ syllables
+2027-01-02T05:13:01Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T05:13:08Z INFO    [cover] Cover image saved (56 KB)
+2027-01-02T05:13:16Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2027-01-02T05:13:27Z INFO    [main] Own article on wix: https://headless-slfunsakgoo-subhanidaniyal02-1410.wix-site-host.com/how-to-fix-xml-errors-a-practical-guide-denwix.html
+2027-01-02T05:13:47Z INFO    [scheduler] Articles to create this run: 0
+2027-01-02T05:13:47Z INFO    [main] Nothing to do this run
