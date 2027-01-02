@@ -488,7 +488,7 @@ def test_a1articles_sends_what_the_create_page_sends(monkeypatch):
     res = p.publish(post)
     assert res.success and res.url.endswith("/news/a")
     d = sent[0]
-    assert d["_token"] == "t2" and d["post_status"] == "now" and d["type"] == "news" and d["category"] == "1" and d["thumb"] == "/upload/c.jpg"
+    assert d["slug"] == "t" and d["_token"] == "t2" and d["post_status"] == "now" and d["type"] == "news" and d["category"] == "1" and d["thumb"] == "/upload/c.jpg"
     assert d["entries[0][body]"] == '%#p>Tool <a href##"https://denwix.com/x/">x</a></p>'
     monkeypatch.setenv("BOOKMARK_PASSWORD_2", "other")
     bad = sy.A1Articles(Session())

@@ -40,7 +40,7 @@ log = logging.getLogger("bookmarks")
 LOG_PATH = DATA_DIR / "bookmarks.json"
 KEYWORDS_PATH = ROOT / "config" / "keywords.json"  # page path -> the search term that page is written for (Ubersuggest)
 UA = {"User-Agent": "denwix-content-automation/1.0 (+https://denwix.com/)"}
-CAPTCHA = re.compile(r"g-recaptcha|h-captcha|hcaptcha|cf-turnstile|recaptcha/api\.js", re.I)
+CAPTCHA = re.compile(r"verify_?code|g-recaptcha|h-captcha|hcaptcha|cf-turnstile|recaptcha/api\.js", re.I)
 FIELDS = {  # which form field is which, matched on name, id, placeholder and label; the order matters
     "url": r"url|link|website",
     "tags": r"tag|keyword",
@@ -512,6 +512,7 @@ class StepSite(Site):
             found = self.own_list(name).get(flat(text["title"]))
             if found:
                 return found
+        log.info("%s answered at %s: %s", self.a["site"], r.url, self.complaint(soup))
         return ""
 
     @staticmethod
@@ -677,11 +678,15 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=site_for, slee
 
     if dry_run:
         code = 0
-        for a, _, fields, problem in enter(accs, make_site, show=bool(only), sleep=sleep):
+        for a, site, fields, problem in enter(accs, make_site, show=bool(only), sleep=sleep):
             if problem:
                 print(f"::error::{a['site']}: {problem}")
                 code = 1
             else:
+                if a.get("approval"):  # where are the stories of this account?
+                    for name in ("new", "published", "history"):
+                        r, soup = site.open("GET", urljoin(a["base"], f"user/{a['user']}/{name}/"))
+                        print(f"{a['site']} {name}: {r.url} {len(r.text)} {' '.join((soup.title or soup).get_text(' ').split())[:80]} | {list(site.own_list(name))[:5]}")
                 print(f"{a['site']}: login OK, form fields {({k: e['name'] for k, e in fields.items()})}")
         if not accs:
             print("::notice::No logins yet: add the secret BOOKMARK_PASSWORD")

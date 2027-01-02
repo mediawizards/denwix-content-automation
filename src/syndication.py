@@ -1168,7 +1168,7 @@ class A1Articles(Platform):
             return PublishResult(False, "failed", f"a1articles: nothing sent, {exc.__class__.__name__}: {str(exc)[:200]}")
         # the site's script sends the text with its first "=" and "<" written like this, and the server turns them back
         body = html.replace("=", "##", 1).replace("<", "%#", 1)
-        data = {"post_status": (button.get("data-post-t") if button else "") or "", "published_at": "", "language": "", "slug": "",
+        data = {"post_status": (button.get("data-post-t") if button else "") or "", "published_at": "", "language": "", "slug": slugify(post["title"])[:80].strip("-"),
                 "title": post["title"], "description": post["description"], "tags": ",".join(post["tags"]), "category": category,
                 "pagination": "0", "type": (box.get("data-type") if box else "") or "news", "ordertype": "", "thumb": thumb, "_token": token,
                 "entries[0][id]": "", "entries[0][type]": "text", "entries[0][title]": "", "entries[0][body]": body, "entries[0][source]": ""}
