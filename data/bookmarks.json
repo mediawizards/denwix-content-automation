@@ -1701,6 +1701,146 @@
       ],
       "story": "https://www.socialbookmarkingwebsite.com/story/online-voice-recorder-capture-audio-directly-in-your-browser",
       "at": "2027-01-01T11:49:11+00:00"
+    },
+    {
+      "site": "sbookmarking.com",
+      "url": "https://denwix.com/broken-link-checker/",
+      "title": "Broken Link Checker for designers delegating site reviews",
+      "description": "The broken link checker helps designers who hand projects to others by quickly identifying dead internal and external links and missing images on a live page. It scans up to 400 URLs per run, follows redirects, and reports real 404 results without any sign-up, making it easy to ensure hand-offs are error-free.",
+      "tags": [
+        "broken link checker",
+        "link audit",
+        "dead links",
+        "site testing"
+      ],
+      "story": "https://www.sbookmarking.com/story/broken-link-checker-for-designers-delegating-site-reviews",
+      "at": "2027-01-02T08:04:57+00:00"
+    },
+    {
+      "site": "realbookmarking.com",
+      "url": "https://denwix.com/duplicate-line-remover/",
+      "title": "Remove Duplicate Lines quickly: free online list cleaner",
+      "description": "If you need to remove duplicate lines from a text list, this free web tool handles it instantly. It preserves the original order, can sort results, trim spaces, and ignore case, all without uploading files or creating an account. The process runs in the browser, so your data never leaves your computer, making it ideal for quick cleanup of spreadsheets, code snippets, or any repeated entries.",
+      "tags": [
+        "remove duplicate lines",
+        "duplicate remover",
+        "list cleanup",
+        "online tool"
+      ],
+      "story": "https://www.realbookmarking.com/story/remove-duplicate-lines-quickly-free-online-list-cleaner",
+      "at": "2027-01-02T08:05:02+00:00"
+    },
+    {
+      "site": "letsdobookmark.com",
+      "url": "https://denwix.com/ip-address-converter/",
+      "title": "Avoid Conversion Errors with IP Address Converter: IPv4, IPv6, Decimal, Hex",
+      "description": "The IP address converter helps network professionals and developers prevent common formatting mistakes by instantly transforming IPv4 and IPv6 addresses into decimal, hexadecimal, binary, short and full forms. It works on individual entries or entire lists, and includes binary output for precise analysis, all without requiring sign-up or file uploads.",
+      "tags": [
+        "ip address converter",
+        "ipv4",
+        "ipv6",
+        "network tools"
+      ],
+      "story": "https://www.letsdobookmark.com/story/avoid-conversion-errors-with-ip-address-converter-ipv4-ipv6-decimal-hex",
+      "at": "2027-01-02T08:05:08+00:00"
+    },
+    {
+      "site": "freewebmarks.com",
+      "url": "https://denwix.com/heading-tag-analyzer/",
+      "title": "H1 Checker: Visualize Heading Structure and Spot Missing Tags",
+      "description": "The H1 checker helps web creators and SEO reviewers quickly see the full heading hierarchy of any URL or pasted markup. It displays an outline from H1 to H6, highlights missing H1 tags, skipped levels, and empty headings, so you can tidy up page structure without signing up or storing data. A concrete feature is the real-time outline view that updates as you edit the source.",
+      "tags": [
+        "h1 checker",
+        "heading analysis",
+        "SEO tool",
+        "markup validator"
+      ],
+      "story": "https://www.freewebmarks.com/story/h1-checker-visualize-heading-structure-and-spot-missing-tags",
+      "at": "2027-01-02T08:05:16+00:00"
+    },
+    {
+      "site": "socialbookmarkingwebsite.com",
+      "url": "https://denwix.com/speaker-test/",
+      "title": "Speaker Test: Quickly check speakers and headphones in your browser",
+      "description": "The speaker test lets you verify the sound from your speakers or headphones without installing anything. It plays a tone on the left, right or both channels so you can identify channel balance, and includes a sweep option to confirm full-range output. Ideal for troubleshooting audio issues, confirming device selection, or simply ensuring your setup works before a call or media session, all within a few clicks and no sign-up required.",
+      "tags": [
+        "speaker test",
+        "audio test",
+        "browser tool",
+        "headphone check"
+      ],
+      "story": "https://www.socialbookmarkingwebsite.com/story/speaker-test-quickly-check-speakers-and-headphones-in-your-browser",
+      "at": "2027-01-02T08:05:21+00:00"
+    },
+    {
+      "site": "sbookmarking.com",
+      "url": "https://denwix.com/proxy-checker/",
+      "title": "Proxy Checker for Freelancers: Validate HTTP, HTTPS & SOCKS Quickly",
+      "description": "The proxy checker lets freelancers who manage multiple client projects quickly confirm which proxies are live and how fast they respond. It handles HTTP, HTTPS, SOCKS4 and SOCKS5 formats, supports up to 10,000 entries per list and requires no sign-up, showing country and risk details for each working proxy.",
+      "tags": [
+        "proxy checker",
+        "proxy test",
+        "proxy list",
+        "free tool"
+      ],
+      "story": "https://www.sbookmarking.com/story/proxy-checker-for-freelancers-validate-http-https-socks-quickly",
+      "at": "2027-01-02T08:06:30+00:00"
+    },
+    {
+      "site": "realbookmarking.com",
+      "url": "https://denwix.com/html-tag-stripper/",
+      "title": "Strip HTML Tags Quickly: Simple Tool for Daily Text Cleanup",
+      "description": "Use this free online tool to strip HTML from any copied text, preserving words, links and paragraph breaks without uploading files. It works in four easy steps and lets you decide whether to keep or drop links. No account is required, making it ideal for quick content preparation before publishing or analysis.",
+      "tags": [
+        "strip html",
+        "html cleaner",
+        "text processing",
+        "online tool"
+      ],
+      "story": "https://www.realbookmarking.com/story/strip-html-tags-quickly-simple-tool-for-daily-text-cleanup",
+      "at": "2027-01-02T08:06:35+00:00"
+    },
+    {
+      "site": "letsdobookmark.com",
+      "url": "https://denwix.com/regex-tester/",
+      "title": "Regex Tester: Quickly match, replace and explain patterns online",
+      "description": "The regex tester lets developers and writers verify regular expressions without installing software. It highlights each match, lets you replace text instantly, and provides plain-language explanations of your pattern. A single page shows results as you type, making debugging fast and reliable for any text-processing task.",
+      "tags": [
+        "regex tester",
+        "regex",
+        "online tool",
+        "pattern matching"
+      ],
+      "story": "https://www.letsdobookmark.com/story/regex-tester-quickly-match-replace-and-explain-patterns-online",
+      "at": "2027-01-02T08:06:40+00:00"
+    },
+    {
+      "site": "freewebmarks.com",
+      "url": "https://denwix.com/canonical-tag-generator/",
+      "title": "Canonical Tag Generator for Freelancers: Free Tool by Denwix",
+      "description": "The canonical tag generator helps freelancers manage multiple client sites by automatically creating proper canonical tags. It processes a list of URLs, enforces HTTPS, removes fragments, and offers five cleaning rules with three output formats. This free utility streamlines SEO maintenance without manual coding.",
+      "tags": [
+        "canonical tag generator",
+        "SEO tool",
+        "URL cleanup",
+        "canonical tags"
+      ],
+      "story": "https://www.freewebmarks.com/story/canonical-tag-generator-for-freelancers-free-tool-by-denwix",
+      "at": "2027-01-02T08:06:49+00:00"
+    },
+    {
+      "site": "socialbookmarkingwebsite.com",
+      "url": "https://denwix.com/decibel-meter/",
+      "title": "Decibel Meter: Browser Tool for Quick Noise Level Checks",
+      "description": "The decibel meter lets content creators and marketers gauge ambient sound directly in their browser, showing live dB values, average and peak levels from the microphone. It requires no uploads or sign-up, so you can test audio for videos, podcasts, or on-site recordings instantly. A simple interface displays the current reading and keeps a short history for quick reference.",
+      "tags": [
+        "decibel meter",
+        "noise level",
+        "browser tool",
+        "sound test"
+      ],
+      "story": "https://www.socialbookmarkingwebsite.com/story/decibel-meter-browser-tool-for-quick-noise-level-checks",
+      "at": "2027-01-02T08:06:55+00:00"
     }
   ],
   "sites": {}
