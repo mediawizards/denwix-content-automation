@@ -156,8 +156,8 @@
     "syndication": {
       "disabled": ["paragraph", "hashnode"],
       "disabled_note": "paragraph: free plan returns 403 on publish (needs paid Launch plan). hashnode: API answers 'Publication does not have an active Pro plan' and gql.hashnode.com returns non-JSON.",
-      "pace_days": {"articles": 3, "social": 2},
-      "pace_note": "Owner 2026-12-26 (after dev.to suspended the account): each site gets one article every 3 days, Bluesky one article link every 2 days. Higher = slower.",
+      "pace_days": {"articles": 3, "social": 2, "articleshubb": 1},
+      "pace_note": "Owner 2026-12-26 (after dev.to suspended the account): each site gets one article every 3 days, Bluesky one article link every 2 days. Higher = slower. A platform name = its own pace: articleshubb 1 = one article a day (owner 2027-01-02).",
       "max_new_articles_per_run": 1,
       "budget_note": "auto = (keys x gemini.requests_per_key_per_day / requests_per_article - main articles) / schedule.runs_per_day, capped at what the platforms need. A number fixes it.",
       "zyvop_status": "PUBLISHED",

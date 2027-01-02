@@ -14,6 +14,7 @@ import json
 import logging
 import os
 import re
+import secrets
 import time
 from datetime import datetime, timezone
 
@@ -602,6 +603,101 @@ class Mataroa(Platform):
 WIX_API = "https://www.wixapis.com"
 
 
+class ArticlesHubb(Platform):
+    """articleshubb.web.app: an open guest-post site on Firebase. Signs in with the owner's own account and saves the
+    post exactly as the site's "Create Post" form does. Links stay normal (dofollow) links there."""
+    name, needs = "articleshubb", ("ARTICLESHUBB_EMAIL", "ARTICLESHUBB_PASSWORD")
+    SITE = "https://articleshubb.web.app"
+    conf: dict | None = None
+    auth: dict | None = None
+
+    def config(self) -> dict:
+        """Public settings of the web app, read from its own script, so a new build of the site needs no change here."""
+        if not self.conf:
+            page = self.s.get(self.SITE + "/", timeout=TIMEOUT, headers=UA).text
+            js = self.s.get(f"{self.SITE}/{re.search(r'main-[A-Za-z0-9]+[.]js', page)[0]}", timeout=TIMEOUT, headers=UA).text
+            part = js[js.index("firebaseConfig:{"):][:1500]
+            self.conf = {k: re.search(k + r':"([^"]+)"', part)[1]
+                         for k in ("apiKey", "projectId", "appwriteEndpoint", "appwriteProjectId", "storageBucketId")}
+        return self.conf
+
+    def login(self) -> str:
+        """Empty when signed in, otherwise the reason."""
+        if self.auth:
+            return ""
+        try:
+            resp = self.s.post("https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword", timeout=TIMEOUT,
+                               params={"key": self.config()["apiKey"]},
+                               json={"email": env("ARTICLESHUBB_EMAIL"), "password": env("ARTICLESHUBB_PASSWORD"), "returnSecureToken": True})
+            data = resp.json()
+        except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+            return f"site not reachable or changed ({exc.__class__.__name__})"
+        if not resp.ok:
+            return f"login failed: {(data.get('error') or {}).get('message', resp.status_code)}"
+        self.auth = {"uid": data["localId"], "token": data["idToken"]}
+        return ""
+
+    def can_post_today(self) -> bool:  # checked before the article is written: a dead login costs no Gemini quota
+        problem = self.login()
+        if problem:
+            print(f"::warning::articleshubb: {problem} (tried again in the next run)")
+        return not problem
+
+    def docs(self) -> str:
+        return f"projects/{self.config()['projectId']}/databases/(default)/documents"
+
+    def find(self, slug: str) -> bool:
+        """Is there a public post with this address?"""
+        resp = self.s.post(f"https://firestore.googleapis.com/v1/{self.docs()}:runQuery", timeout=TIMEOUT, json={"structuredQuery": {
+            "from": [{"collectionId": "posts"}], "limit": 1,
+            "where": {"fieldFilter": {"field": {"fieldPath": "slug"}, "op": "EQUAL", "value": {"stringValue": slug}}}}})
+        resp.raise_for_status()
+        return any("document" in r for r in resp.json())
+
+    def upload(self, cover_url: str) -> tuple[str, str]:
+        """The cover as the post's own picture (the site takes up to 1 MB): (file id, address), empty when it did not work."""
+        try:
+            data, c = fetch_image(self.s, cover_url) if cover_url else None, self.config()
+            if not data or len(data) > 1024 * 1024:
+                return "", ""
+            resp = self.s.post(f"{c['appwriteEndpoint']}/storage/buckets/{c['storageBucketId']}/files", timeout=TIMEOUT,
+                               headers={"X-Appwrite-Project": c["appwriteProjectId"]}, data={"fileId": "unique()"},
+                               files={"file": (cover_url.rsplit("/", 1)[-1], data)})
+            resp.raise_for_status()
+            fid = resp.json()["$id"]
+            return fid, f"{c['appwriteEndpoint']}/storage/buckets/{c['storageBucketId']}/files/{fid}/view?project={c['appwriteProjectId']}"
+        except (requests.RequestException, ValueError, KeyError) as exc:
+            log.warning("articleshubb: cover not uploaded (%s), it goes into the text", exc.__class__.__name__)
+            return "", ""
+
+    def publish(self, post: dict) -> PublishResult:
+        problem = self.login()
+        if problem:
+            return PublishResult(False, "failed", f"articleshubb: {problem}")
+        slug = slugify(post["title"])[:80].strip("-")
+        if self.find(slug):
+            slug = f"{slug}-{datetime.now(timezone.utc):%Y%m%d}"
+        fid, image = self.upload(post.get("cover_url", ""))
+        content = post["html"]
+        if not fid and post.get("cover_url", "").startswith("https://"):
+            content = to_html(f"![{re.sub(r'[][]', '', post['title'])}]({post['cover_url']})") + content
+        text = {"title": post["title"], "slug": slug, "content": content, "authorId": self.auth["uid"],
+                "categoryName": "Technology", "categorySlug": "technology"}
+        fields = {k: {"stringValue": v} for k, v in text.items()}
+        fields |= {k: {"stringValue": v} if v else {"nullValue": None} for k, v in (("imageFileId", fid), ("imageUrl", image))}
+        doc = f"{self.docs()}/posts/{secrets.token_hex(10)}"
+        resp = self.s.post(f"https://firestore.googleapis.com/v1/{self.docs()}:commit", timeout=TIMEOUT,
+                           headers={"Authorization": f"Bearer {self.auth['token']}"},
+                           json={"writes": [{"update": {"name": doc, "fields": fields}, "currentDocument": {"exists": False},
+                                             "updateTransforms": [{"fieldPath": f, "setToServerValue": "REQUEST_TIME"}
+                                                                  for f in ("createdAt", "updatedAt")]}]})
+        if not resp.ok:
+            return fail(resp, "articleshubb")
+        if not self.find(slug):
+            return PublishResult(False, "failed", "articleshubb: saved, but the post is not public")
+        return PublishResult(True, "published", url=f"{self.SITE}/post/{slug}", post_id=doc.rsplit("/", 1)[-1])
+
+
 class Wix(Platform):
     """Denwix Guides: our own pages (src/wix_site.py) on a Wix headless site. Posts live in data/wix/posts; every
     publish rebuilds the whole site and uploads it as one ZIP (Wix replaces all files on each upload)."""
@@ -968,7 +1064,7 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, Wix, Netlify, Bluesky]
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, ArticlesHubb, Wix, Netlify, Bluesky]
 SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})

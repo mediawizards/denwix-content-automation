@@ -30,7 +30,7 @@ def rested(settings: dict, history: dict, platform, today: date) -> bool:
     from zoneinfo import ZoneInfo
 
     pace = settings["publishing"].get("syndication", {}).get("pace_days", {})
-    gap = int(pace.get("articles" if platform.full_article else "social", 0))
+    gap = int(pace.get(platform.name, pace.get("articles" if platform.full_article else "social", 0)))
     last = last_post_day(history, platform.name, ZoneInfo(settings["schedule"].get("timezone", "UTC")))
     return last is None or (today - last).days >= gap
 

@@ -427,14 +427,26 @@ def cross_post_recent(settings: dict, history: dict, tools_db: dict | None = Non
     tz = now.tzinfo
     jobs = [j for j in jobs if rested(settings, history, j[2], now.date())]
     jobs.sort(key=lambda j: last_post_day(history, j[2].name, tz) or date.min)
+    # A site with its own daily pace goes first, with its own place in the run: the others keep theirs.
+    pace = settings["publishing"].get("syndication", {}).get("pace_days", {})
+    daily = {j[2].name for j in jobs if pace.get(j[2].name) == 1}
+    jobs.sort(key=lambda j: j[2].name not in daily)
+    tried: set[str] = set()
     if jobs:
         log.info("Platform articles waiting: %d, this run writes up to %d", len(jobs), budget)
     for entry, meta, platform in jobs:
-        if budget <= 0:
+        if platform.name in tried:
+            continue
+        if budget <= 0 and platform.name not in daily:
             return
         if not getattr(platform, "can_post_today", lambda: True)() or not rested(settings, history, platform, now.date()):
+            if platform.name in daily:
+                tried.add(platform.name)
             continue  # daily limit of that platform reached: waits for tomorrow, costs no Gemini quota
-        budget -= 1
+        if platform.name in daily:
+            tried.add(platform.name)
+        else:
+            budget -= 1
         done = entry.setdefault("syndication", {})
         rec = done.get(platform.name, {})
         try:

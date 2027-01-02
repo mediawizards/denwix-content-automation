@@ -183,6 +183,8 @@ def test_sites_rest_between_articles(settings):
     assert not rested(settings, history, full, date(2026, 12, 22)) and rested(settings, history, full, date(2026, 12, 23))
     assert not rested(settings, history, link, date(2026, 12, 21)) and rested(settings, history, link, date(2026, 12, 22))
     assert rested(settings, history, new, date(2026, 12, 20))
+    settings["publishing"]["syndication"]["pace_days"][full.name] = 1  # its own pace
+    assert not rested(settings, history, full, date(2026, 12, 20)) and rested(settings, history, full, date(2026, 12, 21))
 
 
 def test_only_one_article_per_site_and_run(settings, tmp_path, monkeypatch):

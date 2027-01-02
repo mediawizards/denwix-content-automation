@@ -319,3 +319,56 @@ def test_mataroa_publish_update_and_spacing(monkeypatch, tmp_path):
     log.write_text(json.dumps([(datetime.now(timezone.utc) - timedelta(days=3)).isoformat()]), encoding="utf-8")
     assert m.can_post_today()
     assert m.update("a-title", post).success and Session.calls[1][:2] == ("PATCH", "https://mataroa.blog/api/posts/a-title/")
+
+
+def test_articleshubb_posts_like_the_site_form(monkeypatch):
+    js = ('x={firebaseConfig:{apiKey:"k1",authDomain:"a",projectId:"p1"},appwrite:{appwriteEndpoint:"https://aw.test/v1",'
+          'appwriteProjectId:"ap",storageBucketId:"b1"}}')
+
+    class Resp:
+        def __init__(self, data=None, text="", ok=True):
+            self.data, self.text, self.ok, self.status_code = data, text, ok, 200 if ok else 400
+
+        def json(self):
+            return self.data
+
+        def raise_for_status(self):
+            assert self.ok
+
+    class Session:
+        def __init__(self, password="pw"):
+            self.password, self.saved = password, []
+
+        def get(self, url, **kw):
+            return Resp(text=js if url.endswith("main-AB12.js") else '<script src="main-AB12.js">')
+
+        def post(self, url, **kw):
+            if "signInWithPassword" in url:
+                good = kw["json"]["password"] == self.password and kw["params"]["key"] == "k1"
+                return Resp({"localId": "u1", "idToken": "t1"} if good else {"error": {"message": "INVALID_LOGIN_CREDENTIALS"}}, ok=good)
+            if url.endswith(":runQuery"):
+                slug = kw["json"]["structuredQuery"]["where"]["fieldFilter"]["value"]["stringValue"]
+                return Resp([{"document": {}}] if any(w["fields"]["slug"]["stringValue"] == slug for w in self.saved) else [{"readTime": "x"}])
+            if url.endswith("/files"):
+                return Resp({"$id": "f1"})
+            assert url.endswith("projects/p1/databases/(default)/documents:commit") and kw["headers"]["Authorization"] == "Bearer t1"
+            self.saved.append(kw["json"]["writes"][0]["update"])
+            return Resp({})
+
+    monkeypatch.setenv("ARTICLESHUBB_EMAIL", "me@x.test")
+    monkeypatch.setenv("ARTICLESHUBB_PASSWORD", "pw")
+    monkeypatch.setattr(sy, "fetch_image", lambda s, u: b"png")
+    web = Session()
+    p = sy.ArticlesHubb(web)
+    post = {"title": "How to Fix XML", "html": "<p>Text</p>", "cover_url": "https://x.test/c.png"}
+    assert p.available() and p.can_post_today()
+    res = p.publish(post)
+    assert res.success and res.url == "https://articleshubb.web.app/post/how-to-fix-xml"
+    f = web.saved[0]["fields"]
+    assert f["authorId"]["stringValue"] == "u1" and f["imageFileId"]["stringValue"] == "f1" and f["content"]["stringValue"] == "<p>Text</p>"
+    again = p.publish(post)
+    assert again.success and again.url != res.url  # the same title gets its own address
+    monkeypatch.setattr(sy, "fetch_image", lambda s, u: None)
+    assert p.publish({**post, "title": "Other"}).success and "c.png" in web.saved[-1]["fields"]["content"]["stringValue"]
+    bad = sy.ArticlesHubb(Session("other"))
+    assert not bad.can_post_today() and "INVALID_LOGIN" in bad.publish(post).reason

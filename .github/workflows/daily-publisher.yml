@@ -113,6 +113,8 @@ jobs:
           WHIZ_API_KEY: ${{ secrets.WHIZ_API_KEY }}
           WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
           MATAROA_API_KEY: ${{ secrets.MATAROA_API_KEY }}
+          ARTICLESHUBB_EMAIL: ${{ secrets.ARTICLESHUBB_EMAIL }}
+          ARTICLESHUBB_PASSWORD: ${{ secrets.ARTICLESHUBB_PASSWORD }}
           NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
@@ -164,6 +166,8 @@ jobs:
           WHIZ_API_KEY: ${{ secrets.WHIZ_API_KEY }}
           WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
           MATAROA_API_KEY: ${{ secrets.MATAROA_API_KEY }}
+          ARTICLESHUBB_EMAIL: ${{ secrets.ARTICLESHUBB_EMAIL }}
+          ARTICLESHUBB_PASSWORD: ${{ secrets.ARTICLESHUBB_PASSWORD }}
           NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
