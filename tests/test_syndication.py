@@ -490,6 +490,14 @@ def test_a1articles_sends_what_the_create_page_sends(monkeypatch):
     d = sent[0]
     assert d["slug"] == "t" and d["_token"] == "t2" and d["post_status"] == "now" and d["type"] == "news" and d["category"] == "1" and d["thumb"] == "/upload/c.jpg"
     assert d["entries[0][body]"] == '%#p>Tool <a href##"https://denwix.com/x/">x</a></p>'
+    now = sy.datetime.now(sy.timezone.utc)
+    for days, status, free in ((2, 404, False), (2, 200, True), (31, 404, True)):  # the next one waits for the approval
+        at = (now - sy.timedelta(days=days)).isoformat()
+        monkeypatch.setattr(sy, "read_json", lambda *a, at=at: {"articles": [{"destinations": {"a1articles": {"url": res.url, "at": at}}}, {"destinations": {}}]})
+        gone = Resp()
+        gone.status_code = status
+        monkeypatch.setattr(sy.requests, "get", lambda url, gone=gone, **kw: gone)
+        assert p.can_post_today() is free
     monkeypatch.setenv("BOOKMARK_PASSWORD_2", "other")
     bad = sy.A1Articles(Session())
     assert not bad.can_post_today() and "login refused" in bad.publish(post).reason and len(sent) == 1

@@ -1885,7 +1885,8 @@
       ],
       "story": "",
       "at": "2027-01-02T10:47:38+00:00",
-      "problem": "sent https://denwix.com/blog/js-minifier-benchmark/ but the story was not found on the site"
+      "problem": "the text form was not taken (empty text field, tags over 40 characters)",
+      "refused": true
     }
   ],
   "sites": {

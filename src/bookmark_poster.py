@@ -319,7 +319,7 @@ def pick_category(select, page: dict) -> str:
     options = [o for o in options if o[0] not in ("", "0")]
     seo = re.search(r"seo|search engine|keyword|backlink|meta|schema|sitemap|serp|crawl|robots", page["url"] + " " + page["name"], re.I)
     wanted = [r"search engine|^seo\b"] if seo else []
-    for rx in wanted + [r"technolog|^tech\b", r"internet|web", r"software|computer", r"search engine|^seo\b", r"business"]:
+    for rx in wanted + [r"technolog", r"internet|web", r"software|computer", r"search engine|^seo\b", r"business"]:
         for value, text in options:
             if re.search(rx, text, re.I):
                 return value
@@ -500,11 +500,19 @@ class StepSite(Site):
                 if phase != "1" and key == "url":
                     continue
                 data[e["name"]] = pick_category(e, page) if e.name == "select" else values.get(key, "")
+            if form.find("textarea", attrs={"name": "bodytext"}):  # the real text field; another one can match first
+                data["bodytext"] = text["description"]
+            tags = fields.get("tags")
+            room = int(tags.get("maxlength") or 0) if tags is not None else 0
+            while room and "," in data[tags["name"]] and len(data[tags["name"]]) > room:
+                data[tags["name"]] = data[tags["name"]].rsplit(",", 1)[0]
             titled = titled or "title" in fields
             r, soup = self.open("POST", urljoin(at, form.get("action") or at), data=data, headers={"Referer": at})
             at, form = r.url, self.step(soup)
             if form is None:
                 break
+        if titled and phase == "2" and "/submit" in urlparse(r.url).path:  # no preview came: the text was not taken
+            raise SiteProblem(f"the text was not taken: {self.complaint(soup)}")
         if not titled:
             raise SiteProblem(f"the site did not ask for the text: {self.complaint(soup)}")
         time.sleep(self.wait)
@@ -518,53 +526,12 @@ class StepSite(Site):
     @staticmethod
     def complaint(soup) -> str:
         box = soup.select_one(".alert, .error, .submit_error, .text-danger")
-        return " ".join((box or soup).get_text(" ").split())[:200]
-
-
-class TwoStepSite(Site):
-    """Sites with /story/submitarticle: the address is sent first, the next page asks for the text."""
-    needed = {"url"}
-
-    @staticmethod
-    def story_form(soup):
-        return next((f for f in soup.find_all("form") if any(e["name"].startswith("Story[") for e in form_fields(f))), None)
-
-    def post(self, page: dict, text: dict) -> str:
-        at, form, _ = self.submit_form()
-        values = {"url": page["url"], "title": text["title"], "description": text["description"], "tags": ", ".join(text["tags"])}
-        seen, titled = [], False
-        while form is not None and len(seen) < 3:
-            names = {e["name"] for e in form_fields(form)}
-            if names in seen:
-                raise SiteProblem(f"the site did not take the form: {self.complaint(form)}")
-            seen.append(names)
-            if CAPTCHA.search(str(form)):
-                raise Blocked("the submit form has a captcha, this site cannot be automated")
-            fields, data = map_form(form), defaults(form)
-            if len(seen) > 1 and not {"title", "description"} <= set(fields):
-                raise SiteProblem(f"the second form is not understood: {outline(form)[:900]}")
-            for key, e in fields.items():
-                data[e["name"]] = pick_category(e, page) if e.name == "select" else values[key]
-            titled = titled or "title" in fields
-            multipart = "multipart" in (form.get("enctype") or "")
-            body = {"files": {k: (None, v) for k, v in data.items()}} if multipart else {"data": data}
-            r, soup = self.open("POST", urljoin(at, form.get("action") or at), headers={"Referer": at}, **body)
-            at, form = r.url, self.story_form(soup)
-        if not titled:
-            raise SiteProblem(f"the site did not ask for the text: {StepSite.complaint(soup)}")
-        return self.live_story(page["url"], text["title"])
-
-    @staticmethod
-    def complaint(form) -> str:
-        said = [" ".join(e.get_text(" ").split()) for e in form.select(".invalid-feedback, .help-block, .error-summary, .alert")]
-        return (" / ".join(t for t in said if t) or outline(form))[:400]
-
-
-KINDS = {"steps": StepSite, "two-step": TwoStepSite}
+        words = " ".join((box or soup).get_text(" ").split())
+        return words[:200] if box else words[:80] + " ... " + words[300:1100]
 
 
 def site_for(account: dict, session: requests.Session | None = None) -> Site:
-    return KINDS.get(account.get("kind"), Site)(account, session)
+    return (StepSite if account.get("kind") == "steps" else Site)(account, session)
 
 
 def waits(site, name: str, history: list[dict], now: datetime) -> str:

@@ -16,12 +16,13 @@ import os
 import re
 import secrets
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import markdown as md_lib
 import requests
 from bs4 import BeautifulSoup, NavigableString, Tag
 
+from .common import HISTORY_PATH, parse_iso, read_json
 from .medium_publisher import PublishResult
 
 log = logging.getLogger("syndication")
@@ -1133,7 +1134,19 @@ class A1Articles(Platform):
         problem = self.login()
         if problem:
             print(f"::warning::a1articles: {problem} (tried again in the next run)")
-        return not problem
+            return False
+        last = self.last_article()
+        if last and datetime.now(timezone.utc) - parse_iso(last["at"]) < timedelta(days=30) \
+                and requests.get(last["url"], timeout=TIMEOUT, headers=UA).status_code == 404:
+            print(f"::notice::a1articles: waiting, the article of {last['at'][:10]} is not approved yet")
+            return False
+        return True
+
+    @staticmethod
+    def last_article() -> dict:
+        """The newest article sent there. The site shows it to visitors only after its own approval."""
+        sent = [d for a in read_json(HISTORY_PATH, {}).get("articles", []) if (d := (a.get("destinations") or {}).get("a1articles") or {}).get("url")]
+        return max(sent, key=lambda d: d["at"], default={})
 
     def cover(self, src: str, token: str, kind: str) -> str:
         """Puts the cover in the site's own picture store (it takes jpg, png and gif); returns its path there."""
@@ -1184,7 +1197,7 @@ class A1Articles(Platform):
         url = answer["url"]
         page = requests.get(url, timeout=TIMEOUT, headers=UA)  # without the login: what visitors see
         if not (page.ok and BeautifulSoup(page.text, "html.parser").find("a", href=post.get("tool_url") or True)):
-            print(f"::warning::a1articles: saved, but visitors do not see the article yet: {url}")
+            print(f"::notice::a1articles: saved, it waits for the site's approval: {url}")
         return PublishResult(True, "published", url=url)  # saved for good: a retry would make a copy
 
 
