@@ -441,3 +441,55 @@ def test_leaflet_saves_one_document_with_three_tool_links(monkeypatch):
     assert sent["collection"] == "site.standard.document" and sent["record"]["site"] == "https://leaflet.pub/p/did:plc:me"
     assert json.dumps(sent).count(f'"uri": "{url}"') == 3 and sent["record"]["coverImage"]["$type"] == "blob"
     assert sent["record"]["content"]["pages"][0]["blocks"][0]["block"]["$type"] == "pub.leaflet.blocks.image"
+
+
+def test_a1articles_sends_what_the_create_page_sends(monkeypatch):
+    from io import BytesIO
+
+    from PIL import Image
+    buf = BytesIO()
+    Image.new("RGB", (40, 20)).save(buf, "WEBP")
+    create = ('<form action="https://www.a1articles.com/create" method="POST"><input type="hidden" name="_token" value="t2"><div class="question-post-form" data-type="news">'
+              '<input name="headline"><select name="category"><option value="1">News</option></select><input type="file" class="uploadaimage preview" data-target="preview">'
+              '<input type="submit" class="PostAction" data-post-t="now"></div></form>')
+    sent = []
+
+    class Resp:
+        def __init__(self, text="", data=None, content=b""):
+            self.text, self.data, self.content, self.ok, self.status_code = text, data, content, True, 200
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return self.data
+
+    class Session:
+        def get(self, url, **kw):
+            if url.endswith("/login"):
+                return Resp('<form><input type="hidden" name="_token" value="t1"><input type="email" name="user_email"><input type="password" name="user_password"></form>')
+            return Resp(create) if "create" in url else Resp(content=buf.getvalue())
+
+        def post(self, url, **kw):
+            if url.endswith("/login"):
+                good = kw["data"] == {"_token": "t1", "user_email": "me@x.test", "user_password": "pw"}
+                return Resp('<form action="/logout">' if good else "no")
+            if url.endswith("/upload-a-image"):
+                assert kw["params"] == {"type": "preview"} and kw["files"]["file"][1][:2] == b"\xff\xd8"
+                return Resp(data={"path": "/upload/c.jpg"})
+            sent.append(kw["data"])
+            return Resp(data={"status": "success", "url": "https://www.a1articles.com/news/a"})
+    monkeypatch.setenv("A1ARTICLES_EMAIL", "me@x.test")
+    monkeypatch.setenv("BOOKMARK_PASSWORD_2", "pw")
+    monkeypatch.setattr(sy.requests, "get", lambda url, **kw: Resp('<a href="https://denwix.com/x/">x</a>'))
+    post = {"title": "T", "description": "D", "tags": ["a", "b"], "html": '<p>Tool <a href="https://denwix.com/x/">x</a></p>', "cover_url": "https://x.test/c.webp"}
+    p = sy.A1Articles(Session())
+    assert p.available() and p.can_post_today()
+    res = p.publish(post)
+    assert res.success and res.url.endswith("/news/a")
+    d = sent[0]
+    assert d["_token"] == "t2" and d["post_status"] == "now" and d["type"] == "news" and d["category"] == "1" and d["thumb"] == "/upload/c.jpg"
+    assert d["entries[0][body]"] == '%#p>Tool <a href##"https://denwix.com/x/">x</a></p>'
+    monkeypatch.setenv("BOOKMARK_PASSWORD_2", "other")
+    bad = sy.A1Articles(Session())
+    assert not bad.can_post_today() and "login refused" in bad.publish(post).reason and len(sent) == 1

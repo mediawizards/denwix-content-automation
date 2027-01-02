@@ -115,6 +115,8 @@ jobs:
           MATAROA_API_KEY: ${{ secrets.MATAROA_API_KEY }}
           ARTICLESHUBB_EMAIL: ${{ secrets.ARTICLESHUBB_EMAIL }}
           ARTICLESHUBB_PASSWORD: ${{ secrets.ARTICLESHUBB_PASSWORD }}
+          A1ARTICLES_EMAIL: ${{ secrets.A1ARTICLES_EMAIL }}
+          BOOKMARK_PASSWORD_2: ${{ secrets.BOOKMARK_PASSWORD_2 }}
           NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
@@ -168,6 +170,8 @@ jobs:
           MATAROA_API_KEY: ${{ secrets.MATAROA_API_KEY }}
           ARTICLESHUBB_EMAIL: ${{ secrets.ARTICLESHUBB_EMAIL }}
           ARTICLESHUBB_PASSWORD: ${{ secrets.ARTICLESHUBB_PASSWORD }}
+          A1ARTICLES_EMAIL: ${{ secrets.A1ARTICLES_EMAIL }}
+          BOOKMARK_PASSWORD_2: ${{ secrets.BOOKMARK_PASSWORD_2 }}
           NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}

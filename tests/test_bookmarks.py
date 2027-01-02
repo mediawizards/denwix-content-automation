@@ -253,11 +253,9 @@ def test_weekly_site_gets_one_try_a_week(go, monkeypatch, capsys):
 
 
 def test_second_group_has_its_own_password(monkeypatch):
-    conf = {"username": "me", "more_sites": [{"site": "a.example", "login": "in"}, {"site": "www.c.example", "user_secret": "C_MAIL"}]}
+    conf = {"username": "me", "more_sites": [{"site": "a.example", "login": "in"}]}
     monkeypatch.setenv("BOOKMARK_PASSWORD_2", "two")
     assert [(a["site"], a["user"], a["password"], a["login"]) for a in bp.all_accounts(conf)] == [("a.example", "me", "two", "in")]
-    monkeypatch.setenv("C_MAIL", "m@x.test")
-    assert bp.all_accounts(conf)[1]["user"] == "m@x.test" and bp.all_accounts(conf)[1]["base"] == "https://www.c.example/"
 
 
 class Steps:
@@ -347,3 +345,43 @@ def test_one_story_every_two_days():
     assert [bp.rested([sent], a, tz, day(n)) for n in (0, 1, 2)] == [False, False, True]
     assert bp.rested([{**sent, "refused": True}], a, tz, day(0))  # never saved by the site: the next run tries again
     assert bp.rested([sent], {"site": "b"}, tz, day(0))  # the old sites keep their own pace
+
+
+@pytest.mark.parametrize("password", ["pw", "wrong"])
+def test_address_first_then_the_text(go, monkeypatch, capsys, password):
+    monkeypatch.delenv("BOOKMARK_ACCOUNTS")
+    monkeypatch.setenv("BOOKMARK_PASSWORD_2", password)
+    monkeypatch.setitem(CONF["publishing"]["bookmarks"], "username", "me")
+    monkeypatch.setitem(CONF["publishing"]["bookmarks"], "more_sites", [
+        {"site": "y.example", "login": "in/login", "submit": "story/submit", "lists": ["story/all"], "kind": "two-step", "per_day": 1, "every_days": 2}])
+    sent, inside = [], []
+    login = ('<form method="post" action="/in/login"><input type="hidden" name="_csrf" value="c"><input type="text" name="LoginForm[identity]">'
+             '<input type="password" name="LoginForm[password]"><div class="invalid-feedback">%s</div></form>')
+    first = '<form method="post" action="/story/submitarticle"><input type="hidden" name="_csrf" value="c"><input type="text" name="Story[link_url]"></form>'
+    second = ('<form method="post" action="/story/submitarticle"><input type="hidden" name="_csrf" value="c"><input type="text" name="Story[link_url]">'
+              '<input type="text" name="Story[title]"><textarea name="Story[description]"></textarea><select name="Story[category_id]">'
+              '<option value="">-</option><option value="3">Tech</option><option value="8">SEO</option></select></form>')
+
+    def request(method, url, data=None, **kw):
+        text = "<p>-</p>"
+        if url.endswith("/in/login"):
+            good = method == "POST" and data["LoginForm[password]"] == "pw"
+            inside.extend([1] if good else [])
+            text = "<p>hi</p>" if good else login % ("Wrong password." if method == "POST" else "")
+        elif url.endswith("/story/submit"):
+            text = first if inside else login % ""
+        elif url.endswith("/story/submitarticle"):
+            sent.append(data)
+            text = second if "Story[title]" not in data else "<p>saved</p>"
+        elif url.endswith("/story/all") and len(sent) > 1:
+            text = f'<a href="/story/tech/x">{sent[-1]["Story[title]"]}</a>'
+        elif url.endswith("/story/tech/x"):
+            text = f'<a href="{sent[-1]["Story[link_url]"]}">visit</a>'
+        return SimpleNamespace(status_code=200, text=text, url=url, headers={}, json=lambda: json.loads(text))
+    web = SimpleNamespace(headers={}, request=request)
+    assert bp.run(CONF, ai=AI(), make_site=lambda a: bp.site_for(a, web), sleep=lambda s: None, now=NOON) == 0
+    if password == "wrong":
+        assert not sent and "Wrong password." in capsys.readouterr().out
+        return
+    assert len(sent) == 2 and sent[1]["Story[description]"] and sent[1]["Story[category_id]"] in ("3", "8")
+    assert json.loads(bp.LOG_PATH.read_text(encoding="utf-8"))["posts"][0]["story"] == "https://y.example/story/tech/x"

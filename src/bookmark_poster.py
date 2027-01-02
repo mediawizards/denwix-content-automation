@@ -95,9 +95,7 @@ def all_accounts(conf: dict) -> list[dict]:
     shared = accounts("\n".join(f"{s} | {conf['username']} | {password}" for s in conf.get("sites", []) + conf.get("weekly_sites", []))) if password else []
     more, second = [], os.environ.get("BOOKMARK_PASSWORD_2", "").strip()
     for extra in conf.get("more_sites", []) if second else []:
-        user = os.environ.get(extra["user_secret"], "").strip() if extra.get("user_secret") else conf["username"]
-        if user:
-            more += [{**extra, **a} for a in accounts(f"{extra['site']} | {user} | {second}")]
+        more += [{**extra, **a} for a in accounts(f"{extra['site']} | {conf['username']} | {second}")]
     return own + [a for a in shared + more if a["site"] not in {o["site"] for o in own}]
 
 
@@ -321,7 +319,7 @@ def pick_category(select, page: dict) -> str:
     options = [o for o in options if o[0] not in ("", "0")]
     seo = re.search(r"seo|search engine|keyword|backlink|meta|schema|sitemap|serp|crawl|robots", page["url"] + " " + page["name"], re.I)
     wanted = [r"search engine|^seo\b"] if seo else []
-    for rx in wanted + [r"technolog", r"internet|web", r"software|computer", r"search engine|^seo\b", r"business"]:
+    for rx in wanted + [r"technolog|^tech\b", r"internet|web", r"software|computer", r"search engine|^seo\b", r"business"]:
         for value, text in options:
             if re.search(rx, text, re.I):
                 return value
@@ -331,6 +329,7 @@ def pick_category(select, page: dict) -> str:
 class Site:
     wait = 3
     inside = False
+    refusal = ""  # what the site said when the login failed
     page = None  # the last submit page, for the dry run
     needed = {"url", "title", "description"}
 
@@ -381,7 +380,9 @@ class Site:
         if not user:
             raise SiteProblem("no username field in the login form")
         data = {**defaults(form), user["name"]: self.a["user"], form.find("input", type="password")["name"]: self.a["password"]}
-        self.open("POST", urljoin(r.url, form.get("action") or r.url), data=data, headers={"Referer": r.url})
+        _, soup = self.open("POST", urljoin(r.url, form.get("action") or r.url), data=data, headers={"Referer": r.url})
+        said = [t for e in soup.select(".invalid-feedback, .help-block, .error-summary, .alert") if (t := " ".join(e.get_text(" ").split()))]
+        self.refusal = f" (the site says: {' / '.join(dict.fromkeys(said))[:200]})" if said and self.login_form(soup) else ""
 
     def submit_form(self) -> tuple[str, object, dict]:
         where = urljoin(self.a["base"], self.a.get("submit", "submit"))
@@ -391,7 +392,7 @@ class Site:
             r, soup = self.open("GET", where)
         self.page = soup
         if self.login_form(soup):
-            raise SiteProblem("login refused, check the username and password")
+            raise SiteProblem("login refused, check the username and password" + self.refusal)
         best, fields = None, {}
         for form in soup.find_all("form"):
             found = map_form(form)
@@ -519,8 +520,50 @@ class StepSite(Site):
         return " ".join((box or soup).get_text(" ").split())[:200]
 
 
+class TwoStepSite(Site):
+    """Sites with /story/submitarticle: the address is sent first, the next page asks for the text."""
+    needed = {"url"}
+
+    @staticmethod
+    def story_form(soup):
+        return next((f for f in soup.find_all("form") if any(e["name"].startswith("Story[") for e in form_fields(f))), None)
+
+    def post(self, page: dict, text: dict) -> str:
+        at, form, _ = self.submit_form()
+        values = {"url": page["url"], "title": text["title"], "description": text["description"], "tags": ", ".join(text["tags"])}
+        seen, titled = [], False
+        while form is not None and len(seen) < 3:
+            names = {e["name"] for e in form_fields(form)}
+            if names in seen:
+                raise SiteProblem(f"the site did not take the form: {self.complaint(form)}")
+            seen.append(names)
+            if CAPTCHA.search(str(form)):
+                raise Blocked("the submit form has a captcha, this site cannot be automated")
+            fields, data = map_form(form), defaults(form)
+            if len(seen) > 1 and not {"title", "description"} <= set(fields):
+                raise SiteProblem(f"the second form is not understood: {outline(form)[:900]}")
+            for key, e in fields.items():
+                data[e["name"]] = pick_category(e, page) if e.name == "select" else values[key]
+            titled = titled or "title" in fields
+            multipart = "multipart" in (form.get("enctype") or "")
+            body = {"files": {k: (None, v) for k, v in data.items()}} if multipart else {"data": data}
+            r, soup = self.open("POST", urljoin(at, form.get("action") or at), headers={"Referer": at}, **body)
+            at, form = r.url, self.story_form(soup)
+        if not titled:
+            raise SiteProblem(f"the site did not ask for the text: {StepSite.complaint(soup)}")
+        return self.live_story(page["url"], text["title"])
+
+    @staticmethod
+    def complaint(form) -> str:
+        said = [" ".join(e.get_text(" ").split()) for e in form.select(".invalid-feedback, .help-block, .error-summary, .alert")]
+        return (" / ".join(t for t in said if t) or outline(form))[:400]
+
+
+KINDS = {"steps": StepSite, "two-step": TwoStepSite}
+
+
 def site_for(account: dict, session: requests.Session | None = None) -> Site:
-    return (StepSite if account.get("kind") == "steps" else Site)(account, session)
+    return KINDS.get(account.get("kind"), Site)(account, session)
 
 
 def waits(site, name: str, history: list[dict], now: datetime) -> str:
@@ -622,10 +665,6 @@ def run(settings: dict, dry_run: bool = False, ai=None, make_site=site_for, slee
     accs = [a for a in all_accounts(conf) if only in ("", "all") or a["site"] in re.split(r"[\s,]+", only)]
     for a in accs:
         print(f"::add-mask::{a['password']}")
-        if "@" in a["user"]:
-            print(f"::add-mask::{a['user']}")
-    if not dry_run:
-        accs = [a for a in accs if not a.get("off")]  # "off": only its login and form are looked at, in a dry run
     state, archive = load_state()
     posts = state["posts"]
     all_pages = pages(read_json(TOOLS_PATH, {}), read_json(KEYWORDS_PATH, {}))

@@ -16,6 +16,7 @@ Add every secret here: https://github.com/mediawizards/denwix-content-automation
 | WordPress.com | needs 2 secrets | `WPCOM_TOKEN`, `WPCOM_SITE` |
 | Write.as | needs 1-2 secrets | `WRITEAS_TOKEN`, optional `WRITEAS_COLLECTION` |
 | Mataroa | needs 1 secret, one article every 3 days | `MATAROA_API_KEY` |
+| A1Articles | needs 2 secrets, one article every 2 days | `A1ARTICLES_EMAIL`, `BOOKMARK_PASSWORD_2` |
 | ArticlesHubb | needs 2 secrets, one article a day | `ARTICLESHUBB_EMAIL`, `ARTICLESHUBB_PASSWORD` |
 | Leaflet (leaflet.pub) | nothing new: uses the Bluesky login, one article every 3 days | `BLUESKY_APP_PASSWORD` |
 | Ghost | needs your own Ghost site | `GHOST_ADMIN_URL`, `GHOST_ADMIN_KEY` |

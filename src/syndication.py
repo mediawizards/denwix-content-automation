@@ -1100,6 +1100,94 @@ def leaflet_blocks(html: str, upload) -> list[dict]:
     return out
 
 
+class A1Articles(Platform):
+    """a1articles.com: an open article site. Signs in with the owner's account and sends the article as the site's own
+    "Create" page does: one text entry, a cover from its picture upload, links stay normal (dofollow) links."""
+    name, needs = "a1articles", ("A1ARTICLES_EMAIL", "BOOKMARK_PASSWORD_2")
+    SITE = "https://www.a1articles.com"
+    inside = False
+
+    def page(self, path: str) -> BeautifulSoup:
+        resp = self.s.get(f"{self.SITE}/{path}", timeout=TIMEOUT, headers=UA)
+        resp.raise_for_status()
+        return BeautifulSoup(resp.text, "html.parser")
+
+    def login(self) -> str:
+        """Empty when signed in, otherwise the reason."""
+        if self.inside:
+            return ""
+        try:
+            soup = self.page("login")
+            form = next(f for f in soup.find_all("form") if f.find("input", type="password"))
+            if re.search("captcha|turnstile", str(form), re.I):
+                return "the login has a captcha, this site cannot be automated"
+            resp = self.s.post(f"{self.SITE}/login", timeout=TIMEOUT, headers={**UA, "Referer": f"{self.SITE}/login"}, data={
+                "_token": form.find("input", attrs={"name": "_token"})["value"],
+                "user_email": env("A1ARTICLES_EMAIL"), "user_password": env("BOOKMARK_PASSWORD_2")})
+            self.inside = resp.ok and "/logout" in resp.text
+        except (requests.RequestException, StopIteration, TypeError, KeyError) as exc:
+            return f"site not reachable or changed ({exc.__class__.__name__})"
+        return "" if self.inside else "login refused, check the email and password"
+
+    def can_post_today(self) -> bool:  # checked before the article is written: a dead login costs no Gemini quota
+        problem = self.login()
+        if problem:
+            print(f"::warning::a1articles: {problem} (tried again in the next run)")
+        return not problem
+
+    def cover(self, src: str, token: str, kind: str) -> str:
+        """Puts the cover in the site's own picture store (it takes jpg, png and gif); returns its path there."""
+        from io import BytesIO
+
+        from PIL import Image
+        pic = self.s.get(src, timeout=TIMEOUT, headers=UA)
+        pic.raise_for_status()
+        buf = BytesIO()
+        Image.open(BytesIO(pic.content)).convert("RGB").save(buf, "JPEG", quality=88)
+        resp = self.s.post(f"{self.SITE}/upload-a-image", params={"type": kind}, timeout=TIMEOUT, headers={**UA, "X-Requested-With": "XMLHttpRequest"},
+                           data={"_token": token}, files={"file": ("cover.jpg", buf.getvalue(), "image/jpeg")})
+        resp.raise_for_status()
+        answer = resp.json()
+        if not answer.get("path"):
+            raise ValueError(f"the picture was refused: {str(answer.get('error'))[:150]}")
+        return answer["path"]
+
+    def publish(self, post: dict) -> PublishResult:
+        problem = self.login()
+        if problem:
+            return PublishResult(False, "failed", f"a1articles: {problem}")
+        html = set_tool_links(post["html"], post.get("tool", ""), post["tool_url"]) if post.get("tool_url") else post["html"]
+        try:
+            soup = self.page("create?new=news")
+            form = next(f for f in soup.find_all("form") if f.find("input", attrs={"name": "headline"}))
+            token = form.find("input", attrs={"name": "_token"})["value"]
+            box, button, pick = form.select_one(".question-post-form"), form.select_one(".PostAction"), form.select_one("input.preview[data-target]")
+            category = next(o["value"] for o in form.find("select", attrs={"name": "category"}).find_all("option") if o.get("value"))
+            thumb = self.cover(post["cover_url"], token, pick["data-target"] if pick else "preview") if post.get("cover_url", "").startswith("https://") else ""
+        except (requests.RequestException, StopIteration, TypeError, KeyError, ValueError, OSError) as exc:
+            return PublishResult(False, "failed", f"a1articles: nothing sent, {exc.__class__.__name__}: {str(exc)[:200]}")
+        # the site's script sends the text with its first "=" and "<" written like this, and the server turns them back
+        body = html.replace("=", "##", 1).replace("<", "%#", 1)
+        data = {"post_status": (button.get("data-post-t") if button else "") or "", "published_at": "", "language": "", "slug": "",
+                "title": post["title"], "description": post["description"], "tags": ",".join(post["tags"]), "category": category,
+                "pagination": "0", "type": (box.get("data-type") if box else "") or "news", "ordertype": "", "thumb": thumb, "_token": token,
+                "entries[0][id]": "", "entries[0][type]": "text", "entries[0][title]": "", "entries[0][body]": body, "entries[0][source]": ""}
+        resp = self.s.post(form.get("action") or f"{self.SITE}/create", timeout=TIMEOUT, data=data,
+                           headers={**UA, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, */*"})
+        try:
+            answer = resp.json()
+        except ValueError:
+            answer = {}
+        if not resp.ok or not isinstance(answer, dict) or answer.get("status") == "error" or not answer.get("url"):
+            said = answer.get("message") or answer.get("errors") if isinstance(answer, dict) else ""
+            return PublishResult(False, "failed", f"a1articles: {str(said)[:250]}") if said else fail(resp, "a1articles")
+        url = answer["url"]
+        page = requests.get(url, timeout=TIMEOUT, headers=UA)  # without the login: what visitors see
+        if not (page.ok and BeautifulSoup(page.text, "html.parser").find("a", href=post.get("tool_url") or True)):
+            print(f"::warning::a1articles: saved, but visitors do not see the article yet: {url}")
+        return PublishResult(True, "published", url=url)  # saved for good: a retry would make a copy
+
+
 class Leaflet(Platform):
     """leaflet.pub blog posts. Leaflet has no posting API of its own: it shows the `site.standard.document` records in
     a Bluesky account's repository, so this uses the Bluesky login and needs no new secret. Links stay normal there.
@@ -1257,7 +1345,7 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, ArticlesHubb, Leaflet, Wix, Netlify, Bluesky]
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, ArticlesHubb, A1Articles, Leaflet, Wix, Netlify, Bluesky]
 SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})
