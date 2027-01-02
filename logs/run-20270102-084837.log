@@ -1,0 +1,16 @@
+2027-01-02T08:48:37Z INFO    [main] Run started (dry_run=False) log=run-20270102-084837.log
+2027-01-02T08:48:54Z INFO    [scanner] Discovered 234 relevant URLs
+2027-01-02T08:53:54Z INFO    [scanner] Scan done: 150 pages fetched, 178 tools, 56 site articles
+2027-01-02T08:53:54Z INFO    [main] Platform articles waiting: 11, this run writes up to 1
+2027-01-02T08:53:55Z INFO    [main] === Own articleshubb article for XML Formatter | angle: frequently misunderstood points, clarified
+2027-01-02T08:59:36Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T08:59:36Z WARNING [gemini] Draft 1 needs work: Yoast SEO: use the focus keyphrase naturally 3+ times so density is 0.5-3% (never stuffing) (density now 0.36%, 5 uses); readability: Flesch Reading Ease 46 (Hard), needs 60+; 17% of words have 3+ syllables; readability: 6 sentences run past 25 words (max 3)
+2027-01-02T09:01:11Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T09:01:11Z INFO    [gemini] Readability pass 1/2: readability: Flesch Reading Ease 49 (Hard), needs 60+; 17% of words have 3+ syllables
+2027-01-02T09:05:49Z INFO    [gemini] Gemini gemini-3.8-flash answered (attempt 1)
+2027-01-02T09:05:56Z INFO    [cover] Cover image saved (59 KB)
+2027-01-02T09:06:05Z INFO    [checker] Pre-publish check PASSED (0 errors, 0 warnings)
+2027-01-02T09:06:06Z WARNING [syndication] articleshubb: cover not uploaded (HTTPError), it goes into the text
+2027-01-02T09:06:13Z INFO    [main] Own article on articleshubb: https://articleshubb.web.app/post/format-xml-files-without-losing-data-5-common-myths
+2027-01-02T09:06:33Z INFO    [scheduler] Articles to create this run: 0
+2027-01-02T09:06:33Z INFO    [main] Nothing to do this run
