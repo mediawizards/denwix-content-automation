@@ -603,6 +603,37 @@ class Mataroa(Platform):
 WIX_API = "https://www.wixapis.com"
 
 
+def set_tool_links(html: str, name: str, url: str, want: int = 3) -> str:
+    """Exactly `want` links to the tool: extra ones become plain text; missing ones go on other mentions of its name,
+    spread over the article, then on the screenshots."""
+    soup = BeautifulSoup(html, "html.parser")
+    links = [a for a in soup.find_all("a", href=True) if a["href"].rstrip("/") == url.rstrip("/")]
+    while len(links) > want:
+        links.pop(len(links) // 2).unwrap()  # the first and the last one stay
+    missing = want - len(links)
+    if missing > 0 and name:
+        word = re.compile(r"(?<![\w-])" + re.escape(name) + r"(?![\w-])", re.I)
+        skip = {"a", "code", "pre", "h1", "h2", "h3", "h4", "figcaption", "th"}
+        taken = {id(b) for a in links if (b := a.find_parent(["p", "li", "td"]))}
+        spots = []
+        for t in soup.find_all(string=word):
+            block = t.find_parent(["p", "li", "td"])
+            if block and id(block) not in taken and not any(x.name in skip for x in t.parents):
+                taken.add(id(block))
+                spots.append(t)
+        step = max(1, len(spots) // missing)
+        for t in spots[::step][:missing]:
+            m = word.search(t)
+            a = soup.new_tag("a", href=url)
+            a.string = m[0]
+            before, after = str(t)[:m.start()], str(t)[m.end():]
+            t.replace_with(NavigableString(before), a, NavigableString(after))
+            missing -= 1
+    for img in [i for i in soup.find_all("img") if not i.find_parent("a")][:max(0, missing)]:
+        img.wrap(soup.new_tag("a", href=url))
+    return str(soup)
+
+
 class ArticlesHubb(Platform):
     """articleshubb.web.app: an open guest-post site on Firebase. Signs in with the owner's own account and saves the
     post exactly as the site's "Create Post" form does. Links stay normal (dofollow) links there."""
@@ -679,6 +710,8 @@ class ArticlesHubb(Platform):
             slug = f"{slug}-{datetime.now(timezone.utc):%Y%m%d}"
         fid, image = self.upload(post.get("cover_url", ""))
         content = post["html"]
+        if post.get("tool_url"):  # owner 2027-01-02: 3 backlinks to the tool in every article
+            content = set_tool_links(content, post.get("tool", ""), post["tool_url"])
         if not fid and post.get("cover_url", "").startswith("https://"):
             content = to_html(f"![{re.sub(r'[][]', '', post['title'])}]({post['cover_url']})") + content
         text = {"title": post["title"], "slug": slug, "content": content, "authorId": self.auth["uid"],

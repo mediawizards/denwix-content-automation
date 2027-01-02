@@ -106,9 +106,9 @@ class DuplicateDetector:
             if any(title_similarity(tool.get("name", ""), c[0].get("name", "")) >= same_day for c in chosen):
                 continue  # e.g. "PNG to JPG" and "JPG to PNG" on the same day
             free = [a for a in angles if a not in self.used_angles(tool["url"])]
-            if not free:
-                log.info("All angles used for %s; skipping", tool.get("name"))
-                continue
+            if not free:  # every angle had its turn: a new round, so the daily articles never stop (the text must still be new)
+                log.info("All angles used for %s; new round", tool.get("name"))
+                free = angles
             chosen.append((tool, rng.choice(free)))
         if len(chosen) < n:
             log.warning("Only %d of %d requested topics available (cooldown/duplicates)", len(chosen), n)

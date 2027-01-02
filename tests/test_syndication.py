@@ -372,3 +372,15 @@ def test_articleshubb_posts_like_the_site_form(monkeypatch):
     assert p.publish({**post, "title": "Other"}).success and "c.png" in web.saved[-1]["fields"]["content"]["stringValue"]
     bad = sy.ArticlesHubb(Session("other"))
     assert not bad.can_post_today() and "INVALID_LOGIN" in bad.publish(post).reason
+
+
+def test_every_articleshubb_article_has_three_tool_links():
+    url = "https://denwix.com/xml-formatter/"
+    link = f'<a href="{url}">XML Formatter</a>'
+    n = lambda html: sy.set_tool_links(html, "XML Formatter", url).count(f'href="{url}"')  # noqa: E731
+    plain = "<h2>XML Formatter</h2><p>The XML formatter helps.</p><p>Code <code>XML Formatter</code></p><p>An XML Formatter again.</p>"
+    assert n(f"<p>{link}</p>{plain}") == 3
+    assert n(f"<p>{link}</p>" * 5) == 3
+    assert n(f"<p>{link}</p><p>{link}</p><figure><img src='a.png'/></figure>") == 3
+    out = sy.set_tool_links(f"<p>{link}</p>{plain}", "XML Formatter", url)
+    assert "<h2>XML Formatter</h2>" in out and "<code>XML Formatter</code>" in out and ">XML formatter</a> helps." in out
