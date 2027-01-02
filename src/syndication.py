@@ -999,6 +999,180 @@ def fetch_image(session, url: str) -> bytes | None:
         return None
 
 
+# ---------------------------------------------------------------- Leaflet (blog on the owner's Bluesky account)
+def leaflet_text(el, skip: tuple = ()) -> dict:
+    """Plain text of an element plus its links, bold, italic and code as byte ranges (the AT Protocol way)."""
+    text, facets = "", []
+    kinds = {"strong": "bold", "b": "bold", "em": "italic", "i": "italic", "code": "code"}
+
+    def walk(node) -> None:
+        nonlocal text
+        if isinstance(node, NavigableString):
+            part = re.sub(r"\s+", " ", str(node))
+            text += part.lstrip() if not text or text.endswith((" ", "\n")) else part
+            return
+        if node.name in skip:
+            return
+        if node.name == "br":
+            text = text.rstrip() + "\n"
+            return
+        start = len(text.encode("utf-8"))
+        for child in node.children:
+            walk(child)
+        end = len(text.encode("utf-8"))
+        feature = {"$type": f"pub.leaflet.richtext.facet#{kinds[node.name]}"} if node.name in kinds else None
+        if node.name == "a" and str(node.get("href", "")).startswith("http"):
+            feature = {"$type": "pub.leaflet.richtext.facet#link", "uri": node["href"]}
+        if feature and end > start and node is not el:
+            facets.append({"index": {"byteStart": start, "byteEnd": end}, "features": [feature]})
+
+    walk(el)
+    text = text.rstrip()
+    size = len(text.encode("utf-8"))
+    for f in facets:
+        f["index"]["byteEnd"] = min(f["index"]["byteEnd"], size)
+    facets = sorted((f for f in facets if f["index"]["byteEnd"] > f["index"]["byteStart"]), key=lambda f: f["index"]["byteStart"])
+    return {"plaintext": text, **({"facets": facets} if facets else {})}
+
+
+def leaflet_blocks(html: str, upload) -> list[dict]:
+    """Article HTML to Leaflet blocks. `upload(src)` gives (blob, width, height), or None to leave the picture out."""
+    kind = "pub.leaflet.blocks."
+    out: list[dict] = []
+
+    def add(name: str, **fields) -> None:
+        out.append({"$type": "pub.leaflet.pages.linearDocument#block", "block": {"$type": kind + name, **fields}})
+
+    def items(lst, name: str) -> list[dict]:
+        rows = []
+        for li in lst.find_all("li", recursive=False):
+            row = {"$type": f"{kind}{name}#listItem", "content": {"$type": kind + "text", **leaflet_text(li, ("ul", "ol"))}}
+            sub = li.find(["ul", "ol"])
+            if sub:
+                sub_name = "orderedList" if sub.name == "ol" else "unorderedList"
+                kids = items(sub, sub_name)
+                if sub_name == name:
+                    row["children"] = kids
+                else:
+                    row[f"{sub_name}Children"] = {"$type": kind + sub_name, "children": kids}
+            rows.append(row)
+        return rows
+
+    def block(el) -> None:
+        if isinstance(el, NavigableString):
+            if el.strip():
+                add("text", plaintext=re.sub(r"\s+", " ", str(el)).strip())
+            return
+        if re.fullmatch(r"h[1-6]", el.name):
+            add("header", level=int(el.name[1]), **leaflet_text(el))
+        elif el.name in ("ul", "ol"):
+            name = "orderedList" if el.name == "ol" else "unorderedList"
+            add(name, children=items(el, name))
+        elif el.name == "table":
+            rows = [{"cells": [leaflet_text(c) for c in tr.find_all(["th", "td"])]} for tr in el.find_all("tr")]
+            add("table", rows=[r for r in rows if r["cells"]], headerRow=bool(el.find("th")), borders=True)
+        elif el.name == "pre":
+            lang = re.search(r"language-([\w+-]+)", " ".join((el.find("code") or el).get("class", [])))
+            add("code", plaintext=el.get_text().rstrip("\n"), **({"language": lang[1]} if lang else {}))
+        elif el.name == "blockquote":
+            add("blockquote", **leaflet_text(el))
+        elif el.name == "hr":
+            add("horizontalRule")
+        elif el.name == "img" or el.name == "figure" or el.find("img"):
+            for img in [el] if el.name == "img" else el.find_all("img"):
+                done = upload(img.get("src", ""))
+                if done:
+                    blob, width, height = done
+                    add("image", image=blob, alt=img.get("alt", "")[:300], aspectRatio={"width": width, "height": height})
+            words = leaflet_text(el) if el.name != "img" else {"plaintext": ""}
+            if words["plaintext"]:
+                add("text", **words, **({"textSize": "small"} if el.name == "figure" else {}))
+        elif el.name in ("div", "section", "article"):
+            for child in el.children:
+                block(child)
+        else:
+            words = leaflet_text(el)
+            if words["plaintext"]:
+                add("text", **words)
+
+    for top in BeautifulSoup(html, "html.parser").children:
+        block(top)
+    return out
+
+
+class Leaflet(Platform):
+    """leaflet.pub blog posts. Leaflet has no posting API of its own: it shows the `site.standard.document` records in
+    a Bluesky account's repository, so this uses the Bluesky login and needs no new secret. Links stay normal there.
+    Its terms (read 2027-01-02) have no rule against scripts or business content; every post still passes our checks."""
+    name = "leaflet"
+    COLLECTION = "site.standard.document"
+
+    def available(self) -> bool:
+        return bool(Bluesky.password())
+
+    def picture(self, src: str, auth: dict):
+        """Upload one picture to the account; Leaflet takes up to 1 MB, so a bigger one is saved smaller."""
+        from io import BytesIO
+
+        from PIL import Image
+        try:
+            resp = self.s.get(src, timeout=TIMEOUT, headers=UA)
+            if not resp.ok:
+                raise ValueError(f"HTTP {resp.status_code}")
+            data = resp.content
+            pic = Image.open(BytesIO(data))
+            size, mime = pic.size, Image.MIME[pic.format]
+            if len(data) > 950_000:
+                pic = pic.convert("RGB")
+                pic.thumbnail((1600, 1600))
+                buf = BytesIO()
+                pic.save(buf, "WEBP", quality=82)
+                data, size, mime = buf.getvalue(), pic.size, "image/webp"
+            blob = self.s.post(f"{Bluesky.API}/com.atproto.repo.uploadBlob", timeout=TIMEOUT, data=data,
+                               headers={**auth, "Content-Type": mime})
+            if not blob.ok:
+                raise ValueError(f"upload HTTP {blob.status_code}")
+            return blob.json()["blob"], *size
+        except (requests.RequestException, OSError, ValueError, KeyError) as exc:
+            log.warning("leaflet: picture left out (%s): %s", exc, src)
+            return None
+
+    def record(self, post: dict, auth: dict, did: str) -> dict:
+        html = set_tool_links(post["html"], post.get("tool", ""), post["tool_url"]) if post.get("tool_url") else post["html"]
+        now = datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
+        blocks = leaflet_blocks(html, lambda src: self.picture(src, auth))
+        rec = {"$type": self.COLLECTION, "site": f"https://leaflet.pub/p/{did}", "title": post["title"][:300],
+               "description": post["description"][:500], "publishedAt": now, "tags": [t[:50] for t in post["tags"] if t],
+               "textContent": BeautifulSoup(html, "html.parser").get_text(" ", strip=True),
+               "content": {"$type": "pub.leaflet.content", "pages": [
+                   {"$type": "pub.leaflet.pages.linearDocument", "id": secrets.token_hex(8), "blocks": blocks}]}}
+        cover = self.picture(post["cover_url"], auth) if post.get("cover_url", "").startswith("https://") else None
+        if cover:
+            rec["coverImage"] = cover[0]
+            blocks.insert(0, {"$type": "pub.leaflet.pages.linearDocument#block", "block": {
+                "$type": "pub.leaflet.blocks.image", "image": cover[0], "alt": post["title"][:300],
+                "aspectRatio": {"width": cover[1], "height": cover[2]}}})
+        return rec
+
+    def publish(self, post: dict) -> PublishResult:
+        auth, did, sess = Bluesky(self.s)._session()
+        if not auth:
+            return fail(sess, "leaflet login (Bluesky)")
+        resp = self.s.post(f"{Bluesky.API}/com.atproto.repo.createRecord", timeout=TIMEOUT, headers=auth,
+                           json={"repo": did, "collection": self.COLLECTION, "record": self.record(post, auth, did)})
+        if not resp.ok:
+            return fail(resp, "leaflet")
+        uri = resp.json()["uri"]
+        url = f"https://leaflet.pub/p/{did}/{uri.rsplit('/', 1)[-1]}"
+        for _ in range(6):  # Leaflet picks the record up from the network within seconds
+            page = self.s.get(url, timeout=TIMEOUT, headers=UA)
+            if page.ok and BeautifulSoup(page.text, "html.parser").find("a", href=post.get("tool_url") or True):
+                return PublishResult(True, "published", url=url, post_id=uri)
+            time.sleep(10)
+        print(f"::warning::leaflet: saved, but the page does not show the article yet: {url}")
+        return PublishResult(True, "published", url=url, post_id=uri)  # saved for good: a retry would make a copy
+
+
 # ---------------------------------------------------------------- Bluesky (link post with card)
 class Bluesky(Platform):
     """App password from BLUESKY_APP_PASSWORD or BSKY_API_KEY; handle from BLUESKY_HANDLE (default denwix.bsky.social)."""
@@ -1083,7 +1257,7 @@ class Bluesky(Platform):
         return fail(resp, "bluesky edit")
 
 
-PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, ArticlesHubb, Wix, Netlify, Bluesky]
+PLATFORMS = [Telegraph, Blogger, WordPressCom, Ghost, Tumblr, WriteAs, Paragraph, Hashnode, ZyVOP, Whiz, Mataroa, ArticlesHubb, Leaflet, Wix, Netlify, Bluesky]
 SECRET_NAMES = sorted({n for p in PLATFORMS for n in p.needs} | {"WRITEAS_COLLECTION", "HASHNODE_PUBLICATION_ID", "NETLIFY_TOKEN", "NETLIFY_AUTH_TOKEN", "NETLIFY_SITE_ID",
                                                                  "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "BSKY_API_KEY", "BSKY_HANDLE",
                                                                  "TUMBLR_CONSUMER_KEY", "TUMBLR_API_KEY", "OAUTH_CONSUMER_KEY"})

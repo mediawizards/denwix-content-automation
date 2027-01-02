@@ -68,7 +68,7 @@ def test_platforms_enable_only_with_secrets(settings, monkeypatch):
         monkeypatch.delenv(n, raising=False)
     assert [p.name for p in sy.enabled_platforms(settings)] == ["telegraph"]  # needs no secret
     monkeypatch.setenv("BSKY_API_KEY", "t")
-    assert [p.name for p in sy.enabled_platforms(settings)] == ["telegraph", "bluesky"]
+    assert [p.name for p in sy.enabled_platforms(settings)] == ["telegraph", "leaflet", "bluesky"]  # both use the Bluesky login
 
 
 def test_telegraph_opens_account_without_secret(monkeypatch):
@@ -379,3 +379,65 @@ def test_every_articleshubb_article_has_three_tool_links():
     assert n(f"<p>{link}</p><p>{link}</p><figure><img src='a.png'/></figure>") == 3
     out = sy.set_tool_links(f"<p>{link}</p>{plain}", "XML Formatter", url)
     assert "<h2>XML Formatter</h2>" in out and "<code>XML Formatter</code>" in out and ">XML formatter</a> helps." in out
+
+
+def test_leaflet_blocks_keep_links_lists_tables_and_pictures():
+    html = ('<h2>Why “JSON”?</h2><p>Ünïcode: <a href="https://denwix.com/x/"><strong>the tool</strong></a> is <em>free</em>.</p>'
+            '<ul><li>One<ol><li>Deep</li></ol></li><li><code>two</code></li></ul><table><tr><th>A</th></tr><tr><td>1</td></tr></table>'
+            '<pre><code class="language-js">let a;\n</code></pre><figure><img src="a.png" alt="Shot"/><figcaption>Figure 1</figcaption></figure>'
+            '<figure><img src="gone.png"/></figure><hr/>')
+    b = [x["block"] for x in sy.leaflet_blocks(html, lambda src: ({"ref": src}, 8, 4) if src == "a.png" else None)]
+    assert [x["$type"].rsplit(".", 1)[1] for x in b] == ["header", "text", "unorderedList", "table", "code", "image", "text", "horizontalRule"]
+    raw = b[1]["plaintext"].encode("utf-8")
+    cut = {f["features"][0]["$type"].split("#")[1]: raw[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode() for f in b[1]["facets"]}
+    assert b[1]["plaintext"] == "Ünïcode: the tool is free." and cut == {"bold": "the tool", "link": "the tool", "italic": "free"}
+    first = b[2]["children"][0]
+    assert first["content"]["plaintext"] == "One" and first["orderedListChildren"]["children"][0]["content"]["plaintext"] == "Deep"
+    assert b[3]["headerRow"] and b[3]["rows"][1]["cells"][0]["plaintext"] == "1" and b[4]["language"] == "js" and b[4]["plaintext"] == "let a;"
+    assert b[5]["aspectRatio"] == {"width": 8, "height": 4} and b[5]["alt"] == "Shot"
+
+
+def test_leaflet_saves_one_document_with_three_tool_links(monkeypatch):
+    from io import BytesIO
+
+    from PIL import Image
+    buf = BytesIO()
+    Image.new("RGB", (40, 20)).save(buf, "PNG")
+    url = "https://denwix.com/xml-formatter/"
+
+    class Resp:
+        ok, status_code = True, 200
+
+        def __init__(self, data=None, text="", content=b""):
+            self.data, self.text, self.content = data, text, content
+
+        def json(self):
+            return self.data
+
+    class Session:
+        saved = []
+
+        def get(self, u, **kw):
+            return Resp(text=f'<a href="{url}">x</a>') if "leaflet.pub" in u else Resp(content=buf.getvalue())
+
+        def post(self, u, **kw):
+            if u.endswith("createSession"):
+                return Resp({"accessJwt": "j", "did": "did:plc:me"})
+            if u.endswith("uploadBlob"):
+                assert kw["headers"]["Content-Type"] == "image/png"
+                return Resp({"blob": {"$type": "blob", "size": 1}})
+            self.saved.append(kw["json"])
+            return Resp({"uri": "at://did:plc:me/site.standard.document/3abc"})
+
+    monkeypatch.setenv("BLUESKY_APP_PASSWORD", "pw")
+    web = Session()
+    p = sy.Leaflet(web)
+    link = f'<a href="{url}">XML Formatter</a>'
+    post = {"title": "Fix XML", "description": "D", "tags": ["xml"], "tool": "XML Formatter", "tool_url": url, "cover_url": "https://x.test/c.png",
+            "html": f"<p>{link}</p><p>An XML Formatter helps.</p><p>The XML formatter again.</p>"}
+    res = p.publish(post)
+    assert p.available() and res.success and res.url == "https://leaflet.pub/p/did:plc:me/3abc" and len(web.saved) == 1
+    sent = web.saved[0]
+    assert sent["collection"] == "site.standard.document" and sent["record"]["site"] == "https://leaflet.pub/p/did:plc:me"
+    assert json.dumps(sent).count(f'"uri": "{url}"') == 3 and sent["record"]["coverImage"]["$type"] == "blob"
+    assert sent["record"]["content"]["pages"][0]["blocks"][0]["block"]["$type"] == "pub.leaflet.blocks.image"
